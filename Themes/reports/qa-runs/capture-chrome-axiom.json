@@ -1,0 +1,912 @@
+{
+  "routes": {
+    "404": {
+      "url": "http://127.0.0.1:4173/axiom/404",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "404 · AXIOM",
+        "heading": "404 · Sayfa bulunamadı",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "home": {
+      "url": "http://127.0.0.1:4173/axiom/",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "mobile": {
+          "passedRules": 26,
+          "review": [],
+          "violations": []
+        },
+        "desktop": {
+          "passedRules": 26,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Hassas makine parçaları · AXIOM",
+        "heading": "Hassas makine parçaları",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "products": {
+      "url": "http://127.0.0.1:4173/axiom/products",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "mobile": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        },
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Ürünler · AXIOM",
+        "heading": "Tüm ürünler",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "product": {
+      "url": "http://127.0.0.1:4173/axiom/products/steel-ball-bearing",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "mobile": {
+          "passedRules": 30,
+          "review": [],
+          "violations": []
+        },
+        "desktop": {
+          "passedRules": 31,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Bilyalı rulman · AXIOM",
+        "heading": "Bilyalı rulman",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "cart": {
+      "url": "http://127.0.0.1:4173/axiom/cart",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "mobile": {
+          "passedRules": 29,
+          "review": [],
+          "violations": []
+        },
+        "desktop": {
+          "passedRules": 30,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "cart · AXIOM",
+        "heading": "Sepetim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "checkout": {
+      "url": "http://127.0.0.1:4173/axiom/checkout",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "mobile": {
+          "passedRules": 31,
+          "review": [],
+          "violations": []
+        },
+        "desktop": {
+          "passedRules": 31,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "checkout · AXIOM",
+        "heading": "Ödeme",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "categories/0": {
+      "url": "http://127.0.0.1:4173/axiom/categories/0",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Rulman · AXIOM",
+        "heading": "Rulman",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "collections/0": {
+      "url": "http://127.0.0.1:4173/axiom/collections/0",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Bakım stoğu · AXIOM",
+        "heading": "Bakım stoğu",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "products?search=a": {
+      "url": "http://127.0.0.1:4173/axiom/products?search=a",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Ürünler · AXIOM",
+        "heading": "Arama · a",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "order-confirmation": {
+      "url": "http://127.0.0.1:4173/axiom/order-confirmation",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 30,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "order-confirmation · AXIOM",
+        "heading": "Sipariş onayı",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "login": {
+      "url": "http://127.0.0.1:4173/axiom/login",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "login · AXIOM",
+        "heading": "Giriş yap",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "register": {
+      "url": "http://127.0.0.1:4173/axiom/register",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "register · AXIOM",
+        "heading": "Hesap oluştur",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "forgot-password": {
+      "url": "http://127.0.0.1:4173/axiom/forgot-password",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "forgot-password · AXIOM",
+        "heading": "Şifremi unuttum",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "account": {
+      "url": "http://127.0.0.1:4173/axiom/account",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "account · AXIOM",
+        "heading": "Hesabım",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "orders": {
+      "url": "http://127.0.0.1:4173/axiom/orders",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 28,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "orders · AXIOM",
+        "heading": "Siparişlerim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "orders/123": {
+      "url": "http://127.0.0.1:4173/axiom/orders/123",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 30,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "orders · AXIOM",
+        "heading": "Sipariş detayı",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "addresses": {
+      "url": "http://127.0.0.1:4173/axiom/addresses",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "addresses · AXIOM",
+        "heading": "Adreslerim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "wishlist": {
+      "url": "http://127.0.0.1:4173/axiom/wishlist",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "wishlist · AXIOM",
+        "heading": "Favorileriniz boş",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "about": {
+      "url": "http://127.0.0.1:4173/axiom/about",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 26,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "about · AXIOM",
+        "heading": "Hakkımızda",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "contact": {
+      "url": "http://127.0.0.1:4173/axiom/contact",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 26,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "contact · AXIOM",
+        "heading": "İletişim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "faq": {
+      "url": "http://127.0.0.1:4173/axiom/faq",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 26,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "faq · AXIOM",
+        "heading": "Sık sorulan sorular",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "blog": {
+      "url": "http://127.0.0.1:4173/axiom/blog",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 26,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "blog · AXIOM",
+        "heading": "Yazılar",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "blog/0": {
+      "url": "http://127.0.0.1:4173/axiom/blog/0",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 26,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Bakım listesinde tekil kodlar · AXIOM",
+        "heading": "Bakım listesinde tekil kodlar",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "privacy": {
+      "url": "http://127.0.0.1:4173/axiom/privacy",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "privacy · AXIOM",
+        "heading": "Gizlilik politikası",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "terms": {
+      "url": "http://127.0.0.1:4173/axiom/terms",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "terms · AXIOM",
+        "heading": "Kullanım koşulları",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "shipping": {
+      "url": "http://127.0.0.1:4173/axiom/shipping",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "shipping · AXIOM",
+        "heading": "Teslimat ve iade",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "empty": {
+      "url": "http://127.0.0.1:4173/axiom/empty",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "empty · AXIOM",
+        "heading": "Burada henüz ürün yok",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "maintenance": {
+      "url": "http://127.0.0.1:4173/axiom/maintenance",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "maintenance · AXIOM",
+        "heading": "Kısa bir ara",
+        "h1": 1,
+        "description": true
+      }
+    }
+  },
+  "checks": [
+    "320px drawer and Escape",
+    "navigate products/",
+    "navigate cart",
+    "cart item initial quantity 10",
+    "cart quantities 10/11/10",
+    "navigate checkout",
+    "navigate order-confirmation",
+    "demo order submitted",
+    "pagination",
+    "mobile filter",
+    "navigate wishlist",
+    "wishlist",
+    "language and currency controls"
+  ],
+  "screens": [
+    {
+      "file": "mobile-home.jpg",
+      "url": "http://127.0.0.1:4173/axiom/",
+      "width": 390,
+      "height": 844,
+      "sha256": "fc6036ab4719af40b6b10c6af5098d413aa6ec87b9b0e51eb84e75d7706a2747",
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-home.jpg",
+      "url": "http://127.0.0.1:4173/axiom/",
+      "width": 1440,
+      "height": 960,
+      "sha256": "bdcfd36c86fa3780845944903bbd64f199a68fde4b588237d19c02f2084b8743",
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-products.jpg",
+      "url": "http://127.0.0.1:4173/axiom/products",
+      "width": 390,
+      "height": 844,
+      "sha256": "e6ea1e1a41ca97d0ce0b151fe4bc2c890d4ee33c168bb13ee0ce47eef59b8ebb",
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-products.jpg",
+      "url": "http://127.0.0.1:4173/axiom/products",
+      "width": 1440,
+      "height": 960,
+      "sha256": "dedd7d9660fb104dbe95dbfd8a361e9790d7f740889903e50015f518d05aba3c",
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-product.jpg",
+      "url": "http://127.0.0.1:4173/axiom/products/steel-ball-bearing",
+      "width": 390,
+      "height": 844,
+      "sha256": "a8fc9e4ce1a97930fe2a532c8f4f7e82070950092f9744f7282038bdd2cfce72",
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-product.jpg",
+      "url": "http://127.0.0.1:4173/axiom/products/steel-ball-bearing",
+      "width": 1440,
+      "height": 960,
+      "sha256": "fea2d68175b1f4611fa408f1acb57f3ec68f2ddde7bef469441d903a48f62500",
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-cart.jpg",
+      "url": "http://127.0.0.1:4173/axiom/cart",
+      "width": 390,
+      "height": 844,
+      "sha256": "223cb134e134e22dc2008ab021156050b0f33d4d82aa415d7c1d5573edf26206",
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-cart.jpg",
+      "url": "http://127.0.0.1:4173/axiom/cart",
+      "width": 1440,
+      "height": 960,
+      "sha256": "aaa0a1d9efa704ed116488e3efe26d0b3b190a2298404ab1a30e5ed854e935dc",
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-checkout.jpg",
+      "url": "http://127.0.0.1:4173/axiom/checkout",
+      "width": 390,
+      "height": 844,
+      "sha256": "0b6a6c1fe61239317004657fca549f4669d658185fd1963e1bcdef4de84ddbdc",
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-checkout.jpg",
+      "url": "http://127.0.0.1:4173/axiom/checkout",
+      "width": 1440,
+      "height": 960,
+      "sha256": "281cc5e81b66a6962b252226854d13f59038eca38c7c18994ab459e2bc7430cc",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "status": "PASS"
+}

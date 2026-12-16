@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://esniva.com.tr/sitemap.xml

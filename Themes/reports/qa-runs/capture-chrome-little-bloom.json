@@ -1,0 +1,912 @@
+{
+  "routes": {
+    "404": {
+      "url": "http://127.0.0.1:4173/little-bloom/404",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 24,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "404 · little bloom",
+        "heading": "404 · Sayfa bulunamadı",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "home": {
+      "url": "http://127.0.0.1:4173/little-bloom/",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "mobile": {
+          "passedRules": 26,
+          "review": [],
+          "violations": []
+        },
+        "desktop": {
+          "passedRules": 26,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Oyun zamanı! · little bloom",
+        "heading": "Oyun zamanı!",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "products": {
+      "url": "http://127.0.0.1:4173/little-bloom/products",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "mobile": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        },
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Ürünler · little bloom",
+        "heading": "Tüm ürünler",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "product": {
+      "url": "http://127.0.0.1:4173/little-bloom/products/plush-rabbit",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "mobile": {
+          "passedRules": 28,
+          "review": [],
+          "violations": []
+        },
+        "desktop": {
+          "passedRules": 28,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Pelüş tavşan · little bloom",
+        "heading": "Pelüş tavşan",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "cart": {
+      "url": "http://127.0.0.1:4173/little-bloom/cart",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "mobile": {
+          "passedRules": 29,
+          "review": [],
+          "violations": []
+        },
+        "desktop": {
+          "passedRules": 29,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "cart · little bloom",
+        "heading": "Sepetim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "checkout": {
+      "url": "http://127.0.0.1:4173/little-bloom/checkout",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "mobile": {
+          "passedRules": 31,
+          "review": [],
+          "violations": []
+        },
+        "desktop": {
+          "passedRules": 31,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "checkout · little bloom",
+        "heading": "Ödeme",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "categories/0": {
+      "url": "http://127.0.0.1:4173/little-bloom/categories/0",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Pelüşler · little bloom",
+        "heading": "Pelüşler",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "collections/0": {
+      "url": "http://127.0.0.1:4173/little-bloom/collections/0",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "İlk yıl · little bloom",
+        "heading": "İlk yıl",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "products?search=a": {
+      "url": "http://127.0.0.1:4173/little-bloom/products?search=a",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Ürünler · little bloom",
+        "heading": "Arama · a",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "order-confirmation": {
+      "url": "http://127.0.0.1:4173/little-bloom/order-confirmation",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 29,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "order-confirmation · little bloom",
+        "heading": "Sipariş onayı",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "login": {
+      "url": "http://127.0.0.1:4173/little-bloom/login",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "login · little bloom",
+        "heading": "Giriş yap",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "register": {
+      "url": "http://127.0.0.1:4173/little-bloom/register",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "register · little bloom",
+        "heading": "Hesap oluştur",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "forgot-password": {
+      "url": "http://127.0.0.1:4173/little-bloom/forgot-password",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "forgot-password · little bloom",
+        "heading": "Şifremi unuttum",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "account": {
+      "url": "http://127.0.0.1:4173/little-bloom/account",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 24,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "account · little bloom",
+        "heading": "Hesabım",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "orders": {
+      "url": "http://127.0.0.1:4173/little-bloom/orders",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "orders · little bloom",
+        "heading": "Siparişlerim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "orders/123": {
+      "url": "http://127.0.0.1:4173/little-bloom/orders/123",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 29,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "orders · little bloom",
+        "heading": "Sipariş detayı",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "addresses": {
+      "url": "http://127.0.0.1:4173/little-bloom/addresses",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 24,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "addresses · little bloom",
+        "heading": "Adreslerim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "wishlist": {
+      "url": "http://127.0.0.1:4173/little-bloom/wishlist",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 24,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "wishlist · little bloom",
+        "heading": "Favorileriniz boş",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "about": {
+      "url": "http://127.0.0.1:4173/little-bloom/about",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "about · little bloom",
+        "heading": "Hakkımızda",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "contact": {
+      "url": "http://127.0.0.1:4173/little-bloom/contact",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 26,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "contact · little bloom",
+        "heading": "İletişim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "faq": {
+      "url": "http://127.0.0.1:4173/little-bloom/faq",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "faq · little bloom",
+        "heading": "Sık sorulan sorular",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "blog": {
+      "url": "http://127.0.0.1:4173/little-bloom/blog",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "blog · little bloom",
+        "heading": "Yazılar",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "blog/0": {
+      "url": "http://127.0.0.1:4173/little-bloom/blog/0",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Hikâyeyi birlikte kurmak · little bloom",
+        "heading": "Hikâyeyi birlikte kurmak",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "privacy": {
+      "url": "http://127.0.0.1:4173/little-bloom/privacy",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 24,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "privacy · little bloom",
+        "heading": "Gizlilik politikası",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "terms": {
+      "url": "http://127.0.0.1:4173/little-bloom/terms",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 24,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "terms · little bloom",
+        "heading": "Kullanım koşulları",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "shipping": {
+      "url": "http://127.0.0.1:4173/little-bloom/shipping",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 24,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "shipping · little bloom",
+        "heading": "Teslimat ve iade",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "empty": {
+      "url": "http://127.0.0.1:4173/little-bloom/empty",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 24,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "empty · little bloom",
+        "heading": "Burada henüz ürün yok",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "maintenance": {
+      "url": "http://127.0.0.1:4173/little-bloom/maintenance",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 24,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "maintenance · little bloom",
+        "heading": "Kısa bir ara",
+        "h1": 1,
+        "description": true
+      }
+    }
+  },
+  "checks": [
+    "320px drawer and Escape",
+    "navigate products/",
+    "navigate cart",
+    "cart item initial quantity 1",
+    "cart quantities 1/2/1",
+    "navigate checkout",
+    "navigate order-confirmation",
+    "demo order submitted",
+    "pagination",
+    "mobile filter",
+    "navigate wishlist",
+    "wishlist",
+    "language and currency controls"
+  ],
+  "screens": [
+    {
+      "file": "mobile-home.jpg",
+      "url": "http://127.0.0.1:4173/little-bloom/",
+      "width": 390,
+      "height": 844,
+      "sha256": "f932b8d1a7f985db7fca3fd58525d1017b87bca3b08928dbac589d41e4e273d6",
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-home.jpg",
+      "url": "http://127.0.0.1:4173/little-bloom/",
+      "width": 1440,
+      "height": 960,
+      "sha256": "0a70d936bcc4aa6053304cdd4069235c96b2516ba96306631dd182a757273fe9",
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-products.jpg",
+      "url": "http://127.0.0.1:4173/little-bloom/products",
+      "width": 390,
+      "height": 844,
+      "sha256": "96973c9f27288b7af70c4fd254e1a2e18db376070d1221aafe1787904895eb22",
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-products.jpg",
+      "url": "http://127.0.0.1:4173/little-bloom/products",
+      "width": 1440,
+      "height": 960,
+      "sha256": "1f5d691eaeb35669c4e29199dc9f2006a1ca02f594447730b3a7c2e764383f41",
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-product.jpg",
+      "url": "http://127.0.0.1:4173/little-bloom/products/plush-rabbit",
+      "width": 390,
+      "height": 844,
+      "sha256": "99f0cb76d29803a9e772d09346151e46751bc409fb4e97d2049c659864f6756e",
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-product.jpg",
+      "url": "http://127.0.0.1:4173/little-bloom/products/plush-rabbit",
+      "width": 1440,
+      "height": 960,
+      "sha256": "a70677564c63be7f87712a92e633018efa808af8630f6b64c67f00703eb92839",
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-cart.jpg",
+      "url": "http://127.0.0.1:4173/little-bloom/cart",
+      "width": 390,
+      "height": 844,
+      "sha256": "93257a5f4aefebbd648daec3f46886fe36119deb4fe68d64c4e6d12c2ac5f45c",
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-cart.jpg",
+      "url": "http://127.0.0.1:4173/little-bloom/cart",
+      "width": 1440,
+      "height": 960,
+      "sha256": "2424cc321b9999bc311d263129b4752564323681e4709925cd948784282adc22",
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-checkout.jpg",
+      "url": "http://127.0.0.1:4173/little-bloom/checkout",
+      "width": 390,
+      "height": 844,
+      "sha256": "26b2d5694717b6f6b38150a6e02e8b9e37cdff591eac5594519e619089c8fab7",
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-checkout.jpg",
+      "url": "http://127.0.0.1:4173/little-bloom/checkout",
+      "width": 1440,
+      "height": 960,
+      "sha256": "84630fced02537598ab029f2a9c625d723b2889cc13f734b19447be14d819ca5",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "status": "PASS"
+}

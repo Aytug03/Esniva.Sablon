@@ -1,0 +1,17 @@
+[
+  {
+    "MODE": "PRE_LAUNCH",
+    "pages": 104,
+    "status": "PASS"
+  },
+  {
+    "MODE": "LAUNCH",
+    "pages": 104,
+    "status": "PASS"
+  },
+  {
+    "MODE": "POST_LAUNCH",
+    "pages": 104,
+    "status": "PASS"
+  }
+]

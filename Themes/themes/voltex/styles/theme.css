@@ -1,0 +1,655 @@
+.shop[data-id="voltex"] {
+  .mast {
+    background: #10141d;
+    color: #fff;
+  }
+  .logo {
+    font-size: 34px;
+    font-weight: 700;
+  }
+  .logo svg {
+    color: #709bff;
+  }
+  .primary {
+    color: #f1f5ff;
+  }
+  .hero {
+    background: #070a12;
+    color: white;
+    grid-template-columns: 43% 57%;
+    min-height: clamp(410px, 35vw, 700px);
+  }
+  .pitch {
+    padding-right: 0;
+    z-index: 1;
+  }
+  .pitch h1 {
+    font-size: clamp(55px, 6vw, 126px);
+    letter-spacing: -0.06em;
+  }
+  .pitch p {
+    color: #d8deeb;
+  }
+  .hero picture:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, #070a12, transparent 32%);
+  }
+  .eyebrow {
+    letter-spacing: 0.12em;
+  }
+  .hero .eyebrow {
+    color: #abc8ff;
+  }
+  .device {
+    position: absolute;
+    bottom: 14px;
+    right: 5vw;
+    font-size: 13px;
+    background: #121a2eec;
+    padding: 10px 14px;
+    border-radius: 6px;
+  }
+  .cats a {
+    background: #f3f5fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    flex-wrap: wrap;
+    padding: 12px 6px;
+  }
+  .cats picture {
+    width: 52px;
+    border-radius: 8px;
+  }
+  .item {
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .item-info {
+    padding: 14px;
+  }
+  .item-info strong {
+    font-size: 19px;
+  }
+  .item-img {
+    border-radius: 0;
+  }
+  @media (max-width: 760px) {
+    .hero {
+      grid-template-columns: 1fr;
+    }
+    .hero picture {
+      grid-row: 1;
+      min-height: 260px;
+      height: 64vw;
+    }
+    .hero picture:after {
+      background: linear-gradient(0deg, #070a12, transparent 30%);
+    }
+    .pitch {
+      padding: 12px 22px 38px;
+    }
+    .pitch h1 {
+      font-size: 46px;
+    }
+    .device {
+      top: 12px;
+      bottom: auto;
+    }
+    .cats a {
+      flex-direction: column;
+      font-size: 12px;
+    }
+    .item-info strong {
+      font-size: 15px;
+    }
+  }
+}
+.shop[data-id="voltex"] {
+  .buy {
+    padding: clamp(16px, 2.4vw, 40px);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+  }
+  .buy .price {
+    color: var(--brand);
+    font-size: 27px;
+  }
+  .buy .eyebrow {
+    color: var(--brand);
+  }
+  .filter-set {
+    padding: 0 16px 16px;
+    background: var(--soft);
+    border-radius: 10px;
+  }
+  .spec-table tr:nth-child(odd) {
+    background: var(--soft);
+  }
+  .listing h1 {
+    font-size: clamp(32px, 3.5vw, 60px);
+  }
+}
+
+.shop[data-id="voltex"] {
+  .spec-table td.higher {
+    color: #08733c;
+    font-weight: 700;
+  }
+  .spec-table td.lower {
+    color: #bd2332;
+    font-weight: 700;
+  }
+  .spec-table .under,
+  .pair-selection .under {
+    margin-inline-start: 0.8rem;
+    font-size: 0.85em;
+  }
+  .pair-selection a {
+    text-decoration: underline;
+  }
+}
+
+.shop[data-id="voltex"] {
+  .mast {
+    border-bottom: 0;
+  }
+  .vx-deals {
+    display: flex;
+    align-items: stretch;
+    height: 44px;
+    background: #111e39;
+    color: #f5f8ff;
+    box-shadow:
+      inset 0 1px #263b60,
+      inset 0 -1px #294577;
+    white-space: nowrap;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .vx-deals > strong,
+  .vx-deals > button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+  }
+  .vx-deals > strong {
+    background: #2057df;
+    color: white;
+    gap: 7px;
+    letter-spacing: 0.08em;
+    font-size: 12px;
+    padding: 0 22px 0 max(22px, 4.5vw);
+  }
+  .vx-deals > button {
+    width: 46px;
+    color: #cde0ff;
+    border-left: 1px solid #334872;
+  }
+  .vx-deals > button:hover {
+    background: #244577;
+  }
+  .vx-rail {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+    mask-image: linear-gradient(
+      90deg,
+      transparent,
+      black 16px,
+      black calc(100% - 16px),
+      transparent
+    );
+  }
+  .vx-run {
+    display: flex;
+    flex: none;
+    min-width: 100%;
+    justify-content: space-around;
+  }
+  .vx-run a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-left: 24px;
+    color: inherit;
+    scroll-margin: 24px;
+  }
+  .vx-run a::after {
+    content: "";
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: #7193c9;
+    margin-left: 14px;
+  }
+  .vx-run a:hover {
+    text-decoration: underline;
+  }
+  .vx-run a:focus-visible,
+  .vx-deals > button:focus-visible {
+    outline: 2px solid white;
+    outline-offset: -3px;
+  }
+  .vx-run b {
+    color: #b6d7ff;
+    background: #213d70;
+    border-radius: 4px;
+    padding: 3px 7px;
+    font-size: 12px;
+  }
+  .vx-run del {
+    font-size: 12px;
+    color: #abbad4;
+  }
+  .vx-run span {
+    color: #80edcd;
+    font-weight: 800;
+  }
+  @media (max-width: 650px) {
+    .vx-deals {
+      font-size: 12px;
+      height: 42px;
+    }
+    .vx-deals > strong {
+      font-size: 10px;
+      padding: 0 9px;
+      gap: 3px;
+    }
+    .vx-run a {
+      gap: 6px;
+      padding-left: 14px;
+    }
+    .vx-run del {
+      display: none;
+    }
+    .vx-deals > button {
+      width: 36px;
+    }
+  }
+}
+
+.shop[data-id="voltex"] {
+  .vx-locate {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    border: 1px solid #bcd0ff;
+    background: #f2f6ff;
+    color: #1648bb;
+    border-radius: 8px;
+    font-weight: 700;
+    padding: 10px 14px;
+    min-height: 42px;
+  }
+  .vx-locate:hover,
+  .vx-locate:focus-visible {
+    background: #2057df;
+    color: white;
+  }
+  .vx-branches {
+    display: grid;
+    gap: 12px;
+    font-size: 14px;
+  }
+  .vx-branches > p {
+    color: #505d75;
+    line-height: 1.5;
+    margin: 0 0 5px;
+  }
+  .vx-branches article {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    border: 1px solid #dce4f2;
+    border-radius: 12px;
+    flex-wrap: wrap;
+  }
+  .vx-branches article > svg {
+    color: #2057df;
+  }
+  .vx-branches article div {
+    flex: 1;
+    min-width: 140px;
+  }
+  .vx-branches strong {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 4px;
+  }
+  .vx-branches address {
+    color: #505d75;
+    font-style: normal;
+    line-height: 1.45;
+  }
+  .vx-branches a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #1648bb;
+    font-weight: 700;
+    min-height: 36px;
+  }
+  .vx-branches a:hover {
+    text-decoration: underline;
+  }
+}
+
+.shop[data-id="voltex"] {
+  .vx-rating,
+  .vx-stars {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 13px;
+    color: #506078;
+    flex-wrap: wrap;
+  }
+  .vx-rating svg {
+    flex: none;
+  }
+  .vx-rating b {
+    color: #152342;
+  }
+  button.vx-rating {
+    color: #1648bb;
+    margin: 0 0 12px;
+    min-height: 32px;
+  }
+  button.vx-rating:hover {
+    text-decoration: underline;
+  }
+  .vx-reviews {
+    border-top: 1px solid var(--line);
+    padding: clamp(24px, 4vw, 56px) 0;
+    scroll-margin-top: 24px;
+    font-size: 15px;
+  }
+  .vx-reviews:focus {
+    outline: none;
+    box-shadow: none;
+  }
+  .vx-reviews h2 {
+    font-size: clamp(26px, 3vw, 40px);
+    margin-bottom: 28px;
+  }
+  .vx-reviews h3 {
+    font-size: 23px;
+  }
+  .vx-columns {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: clamp(24px, 6vw, 100px);
+    align-items: start;
+  }
+  .vx-overview {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: clamp(16px, 4vw, 48px);
+    margin-bottom: 22px;
+  }
+  .vx-overview strong {
+    font-size: 42px;
+    letter-spacing: -0.04em;
+  }
+  .vx-stars {
+    gap: 2px;
+    margin: 6px 0;
+  }
+  .vx-bar {
+    display: grid;
+    grid-template-columns: 28px 1fr 22px;
+    align-items: center;
+    gap: 7px;
+    font-size: 13px;
+    color: #42516b;
+    line-height: 2;
+  }
+  .vx-bar span + span,
+  .vx-bar i {
+    display: block;
+    height: 7px;
+    border-radius: 8px;
+    background: #e9edf5;
+  }
+  .vx-bar i {
+    background: #f1a112;
+  }
+  .vx-reviews form {
+    display: grid;
+    gap: 16px;
+    background: #f5f7fc;
+    border: 1px solid #dee5f1;
+    padding: clamp(16px, 2.5vw, 34px);
+    border-radius: 16px;
+  }
+  .vx-reviews fieldset {
+    padding: 0;
+    border: 0;
+    margin: 0;
+  }
+  .vx-reviews legend,
+  .vx-reviews form > label {
+    font-weight: 650;
+    font-size: 14px;
+    padding: 0;
+  }
+  .vx-reviews fieldset label {
+    display: inline-grid;
+    position: relative;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    cursor: pointer;
+  }
+  .vx-reviews fieldset input {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+  }
+  .vx-reviews fieldset label:focus-within {
+    outline: 2px solid #2156cb;
+    border-radius: 6px;
+  }
+  .vx-reviews form > label :is(input, textarea) {
+    display: block;
+    background: white;
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #c7d0e0;
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 6px;
+    resize: vertical;
+  }
+  .vx-reviews small,
+  .vx-reviews time {
+    color: #53617a;
+    font-size: 13px;
+  }
+  .vx-reviews article {
+    border-top: 1px solid var(--line);
+    padding: 22px 0;
+  }
+  .vx-reviews article header {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .vx-reviews article p {
+    white-space: pre-wrap;
+    line-height: 1.65;
+  }
+  .vx-reviews article button {
+    color: #344f89;
+    text-decoration: underline;
+    font-size: 14px;
+    padding: 6px;
+  }
+  .vx-reviews [role="status"]:empty {
+    display: none;
+  }
+  .vx-reviews [role="status"] {
+    font-size: 14px;
+    color: #21477d;
+  }
+  @media (max-width: 760px) {
+    .vx-columns {
+      grid-template-columns: 1fr;
+    }
+    .vx-rating {
+      font-size: 12px;
+    }
+  }
+}
+
+.shop[data-id="voltex"] .vx-sale {
+  .section-top button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 650;
+    color: #184bc2;
+    min-height: 38px;
+  }
+  .section-top button:hover {
+    text-decoration: underline;
+  }
+  .section-top button[aria-expanded="true"] svg {
+    transform: rotate(180deg);
+  }
+  .vx-offer {
+    position: relative;
+  }
+  .vx-offer > span {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 1;
+    pointer-events: none;
+    font-size: 12px;
+    font-weight: 800;
+    background: #174fda;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 6px;
+    line-height: 1.4;
+  }
+  .item {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+  .item-link {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+  .item-info {
+    flex: 1;
+    grid-template-rows: auto auto auto auto 1fr;
+  }
+  .item-info strong {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 3px 10px;
+    align-self: end;
+    color: #1444b8;
+    margin-top: 6px;
+  }
+  .item-info del {
+    font-size: 14px;
+    color: #626e82;
+    font-weight: 500;
+  }
+  @media (max-width: 760px) {
+    .section-top {
+      gap: 4px 12px;
+      margin-bottom: 14px;
+    }
+    .section-top h2 {
+      font-size: 26px;
+    }
+    .vx-offer > span {
+      top: 8px;
+      left: 6px;
+      padding: 4px 6px;
+      font-size: 10px;
+    }
+    .item-info strong {
+      font-size: 16px;
+      flex-direction: column;
+    }
+    .item-info del {
+      font-size: 12px;
+    }
+  }
+}
+
+.shop[data-id="voltex"] .bar .bag:has(.vx-cart-price) {
+  flex: none;
+  gap: 5px;
+  white-space: nowrap;
+  span {
+    display: inline-grid;
+    place-items: center;
+    background: #245ddc;
+    color: white;
+    border-radius: 20px;
+    min-width: 19px;
+    height: 19px;
+    padding-inline: 4px;
+    font-weight: 700;
+  }
+  .vx-cart-price {
+    font-size: 15px;
+    font-weight: 750;
+    font-variant-numeric: tabular-nums;
+    margin-left: 3px;
+  }
+}
+@media (max-width: 520px) {
+  .shop[data-id="voltex"] .bar .bag:has(.vx-cart-price) {
+    gap: 3px;
+    .vx-cart-price {
+      font-size: 12px;
+      margin-left: 1px;
+    }
+    span {
+      font-size: 11px;
+      min-width: 17px;
+      height: 17px;
+    }
+  }
+}
+@media (max-width: 400px) {
+  .shop[data-id="voltex"] .bar:has(.vx-cart-price) {
+    gap: 2px;
+    flex-wrap: wrap;
+    .actions {
+      flex: none;
+      margin-left: auto;
+    }
+    .logo svg {
+      display: none;
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "verdant",
+  "name": "Verdant",
+  "version": "1.0.0-alpha.1",
+  "author": "Esniva Technologies",
+  "description": "Quick add · Pack sizes · Nutrition",
+  "industry": "Organic grocery",
+  "compatibility": {
+    "foundation": "0.1.0",
+    "themeCode": "modern",
+    "manifest": "provisional/1"
+  },
+  "sections": [
+    "categories",
+    "hero",
+    "products",
+    "collections",
+    "journal",
+    "newsletter",
+    "custom"
+  ],
+  "templates": [
+    "home",
+    "products",
+    "category",
+    "collection",
+    "product",
+    "search",
+    "cart",
+    "checkout",
+    "order-confirmation",
+    "login",
+    "register",
+    "forgot-password",
+    "account",
+    "orders",
+    "order",
+    "addresses",
+    "wishlist",
+    "about",
+    "contact",
+    "faq",
+    "blog",
+    "article",
+    "privacy",
+    "terms",
+    "shipping",
+    "404",
+    "empty",
+    "maintenance"
+  ],
+  "locales": ["tr-TR", "en-US"],
+  "previews": ["desktop-home.jpg", "mobile-home.jpg"],
+  "dependencies": [
+    "react",
+    "react-dom",
+    "lucide-react",
+    "@fontsource-variable/fraunces",
+    "@fontsource-variable/plus-jakarta-sans"
+  ],
+  "license": "Private • Esniva Technologies / demo media review required",
+  "defaults": {
+    "themeCode": "modern",
+    "primaryColor": "#145437",
+    "backgroundColor": "#fffef9",
+    "textColor": "#123e2c",
+    "font": "serif"
+  }
+}

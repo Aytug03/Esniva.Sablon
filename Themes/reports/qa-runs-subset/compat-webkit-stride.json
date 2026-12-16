@@ -1,0 +1,87 @@
+{
+  "routes": {
+    "home": {
+      "url": "http://127.0.0.1:4173/stride/",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "RİTMİNİ BUL · STRIDE",
+        "heading": "RİTMİNİ\nBUL",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "products": {
+      "url": "http://127.0.0.1:4173/stride/products",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "Ürünler · STRIDE",
+        "heading": "Tüm ürünler",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "product": {
+      "url": "http://127.0.0.1:4173/stride/products/lime-running-shoe",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "Limon yeşili koşu ayakkabısı · STRIDE",
+        "heading": "Limon yeşili koşu ayakkabısı",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "cart": {
+      "url": "http://127.0.0.1:4173/stride/cart",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "cart · STRIDE",
+        "heading": "Sepetim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "checkout": {
+      "url": "http://127.0.0.1:4173/stride/checkout",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "checkout · STRIDE",
+        "heading": "Ödeme",
+        "h1": 1,
+        "description": true
+      }
+    }
+  },
+  "checks": [
+    "320px drawer and Escape",
+    "navigate products/",
+    "navigate cart",
+    "cart item initial quantity 1",
+    "cart quantities 1/2/1",
+    "navigate checkout",
+    "navigate order-confirmation",
+    "demo order submitted"
+  ],
+  "screens": [],
+  "errors": [],
+  "status": "PASS"
+}

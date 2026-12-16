@@ -1,0 +1,119 @@
+.shop[data-id="lumea"] {
+  .mast {
+    border-bottom: none;
+  }
+  .logo {
+    font-size: 42px;
+    letter-spacing: -0.06em;
+  }
+  .hero {
+    background: #f7e5e5;
+    min-height: clamp(480px, 42vw, 800px);
+    grid-template-columns: 54% 46%;
+  }
+  .hero img {
+    object-position: center 51%;
+  }
+  .ritual {
+    text-align: center;
+    padding: 5vw 4vw;
+  }
+  .ritual > a {
+    font-size: 14px;
+    border-bottom: 1px solid;
+  }
+  .pitch {
+    padding: 0 0 20px;
+  }
+  .pitch h1 {
+    font-size: clamp(54px, 6.4vw, 118px);
+    line-height: 1.14;
+    margin-block: 26px 38px;
+    font-style: italic;
+  }
+  .stamp {
+    position: absolute;
+    right: calc(46% - 54px);
+    top: 15%;
+    background: #fffaf2;
+    color: #73243a;
+    width: 108px;
+    border-radius: 50%;
+    text-align: center;
+    padding-top: 35px;
+    aspect-ratio: 1;
+    letter-spacing: 0.15em;
+    font-size: 12px;
+    transform: rotate(-12deg);
+  }
+  .item-info {
+    text-align: center;
+  }
+  .item-info h3 {
+    justify-content: center;
+  }
+  .item-img {
+    border-radius: 45% 45% 4px 4px;
+  }
+  .cats picture {
+    border-radius: 50%;
+  }
+  @media (max-width: 760px) {
+    .hero {
+      grid-template-columns: 1fr;
+    }
+    .hero picture {
+      grid-row: 1;
+      height: 82vw;
+    }
+    .ritual {
+      padding: 28px 18px;
+    }
+    .pitch h1 {
+      font-size: 46px;
+      margin-block: 12px 20px;
+    }
+    .stamp {
+      right: 18px;
+      top: 20px;
+      width: 78px;
+      font-size: 10px;
+      padding-top: 23px;
+    }
+  }
+}
+.shop[data-id="lumea"] {
+  .buy .eyebrow {
+    background: #f8e1e5;
+    border-radius: 99px;
+    display: inline-flex;
+    padding: 7px 16px;
+    color: #6c2436;
+  }
+  .buy .spec-table th {
+    font-weight: 500;
+  }
+  .thumbs button {
+    border-radius: 50%;
+    overflow: hidden;
+  }
+  .thumbs img {
+    border-radius: 50%;
+  }
+  .buy h1 {
+    line-height: 1.18;
+  }
+  .listing > .section-top {
+    padding-block: 20px;
+  }
+  .listing h1 {
+    font-style: italic;
+  }
+  .visual {
+    border-radius: 48% 48% 10px 10px;
+    aspect-ratio: 1;
+  }
+  .thumbs {
+    justify-content: center;
+  }
+}

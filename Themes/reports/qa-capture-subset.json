@@ -1,0 +1,940 @@
+{
+  "run": "capture",
+  "date": "2026-12-13T20:32:22.565Z",
+  "base": "http://127.0.0.1:4173",
+  "status": "PASS",
+  "themes": {
+    "stride": {
+      "routes": {
+        "404": {
+          "url": "http://127.0.0.1:4173/stride/404",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "desktop": {
+              "passedRules": 24,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "404 · STRIDE",
+            "heading": "404 · Sayfa bulunamadı",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "home": {
+          "url": "http://127.0.0.1:4173/stride/",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "mobile": {
+              "passedRules": 26,
+              "review": [
+                "color-contrast"
+              ],
+              "violations": []
+            },
+            "desktop": {
+              "passedRules": 26,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "RİTMİNİ BUL · STRIDE",
+            "heading": "RİTMİNİ\nBUL",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "products": {
+          "url": "http://127.0.0.1:4173/stride/products",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "mobile": {
+              "passedRules": 25,
+              "review": [],
+              "violations": []
+            },
+            "desktop": {
+              "passedRules": 27,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "Ürünler · STRIDE",
+            "heading": "Tüm ürünler",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "product": {
+          "url": "http://127.0.0.1:4173/stride/products/lime-running-shoe",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "mobile": {
+              "passedRules": 28,
+              "review": [],
+              "violations": []
+            },
+            "desktop": {
+              "passedRules": 28,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "Limon yeşili koşu ayakkabısı · STRIDE",
+            "heading": "Limon yeşili koşu ayakkabısı",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "cart": {
+          "url": "http://127.0.0.1:4173/stride/cart",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "mobile": {
+              "passedRules": 29,
+              "review": [],
+              "violations": []
+            },
+            "desktop": {
+              "passedRules": 29,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "cart · STRIDE",
+            "heading": "Sepetim",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "checkout": {
+          "url": "http://127.0.0.1:4173/stride/checkout",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "mobile": {
+              "passedRules": 31,
+              "review": [],
+              "violations": []
+            },
+            "desktop": {
+              "passedRules": 31,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "checkout · STRIDE",
+            "heading": "Ödeme",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "categories/0": {
+          "url": "http://127.0.0.1:4173/stride/categories/0",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "desktop": {
+              "passedRules": 27,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "Koşu · STRIDE",
+            "heading": "Koşu",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "collections/0": {
+          "url": "http://127.0.0.1:4173/stride/collections/0",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "desktop": {
+              "passedRules": 27,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "Yol koşusu · STRIDE",
+            "heading": "Yol koşusu",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "products?search=a": {
+          "url": "http://127.0.0.1:4173/stride/products?search=a",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "desktop": {
+              "passedRules": 27,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "Ürünler · STRIDE",
+            "heading": "Arama · a",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "order-confirmation": {
+          "url": "http://127.0.0.1:4173/stride/order-confirmation",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "desktop": {
+              "passedRules": 29,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "order-confirmation · STRIDE",
+            "heading": "Sipariş onayı",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "login": {
+          "url": "http://127.0.0.1:4173/stride/login",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "desktop": {
+              "passedRules": 27,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "login · STRIDE",
+            "heading": "Giriş yap",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "register": {
+          "url": "http://127.0.0.1:4173/stride/register",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "desktop": {
+              "passedRules": 27,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "register · STRIDE",
+            "heading": "Hesap oluştur",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "forgot-password": {
+          "url": "http://127.0.0.1:4173/stride/forgot-password",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "desktop": {
+              "passedRules": 27,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "forgot-password · STRIDE",
+            "heading": "Şifremi unuttum",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "account": {
+          "url": "http://127.0.0.1:4173/stride/account",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "desktop": {
+              "passedRules": 24,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "account · STRIDE",
+            "heading": "Hesabım",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "orders": {
+          "url": "http://127.0.0.1:4173/stride/orders",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "desktop": {
+              "passedRules": 27,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "orders · STRIDE",
+            "heading": "Siparişlerim",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "orders/123": {
+          "url": "http://127.0.0.1:4173/stride/orders/123",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "desktop": {
+              "passedRules": 29,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "orders · STRIDE",
+            "heading": "Sipariş detayı",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "addresses": {
+          "url": "http://127.0.0.1:4173/stride/addresses",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "desktop": {
+              "passedRules": 24,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "addresses · STRIDE",
+            "heading": "Adreslerim",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "wishlist": {
+          "url": "http://127.0.0.1:4173/stride/wishlist",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "desktop": {
+              "passedRules": 24,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "wishlist · STRIDE",
+            "heading": "Favorileriniz boş",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "about": {
+          "url": "http://127.0.0.1:4173/stride/about",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "desktop": {
+              "passedRules": 25,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "about · STRIDE",
+            "heading": "Hakkımızda",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "contact": {
+          "url": "http://127.0.0.1:4173/stride/contact",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "desktop": {
+              "passedRules": 26,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "contact · STRIDE",
+            "heading": "İletişim",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "faq": {
+          "url": "http://127.0.0.1:4173/stride/faq",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "desktop": {
+              "passedRules": 25,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "faq · STRIDE",
+            "heading": "Sık sorulan sorular",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "blog": {
+          "url": "http://127.0.0.1:4173/stride/blog",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "desktop": {
+              "passedRules": 25,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "blog · STRIDE",
+            "heading": "Yazılar",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "blog/0": {
+          "url": "http://127.0.0.1:4173/stride/blog/0",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "desktop": {
+              "passedRules": 25,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "Parkuru okumak · STRIDE",
+            "heading": "Parkuru okumak",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "privacy": {
+          "url": "http://127.0.0.1:4173/stride/privacy",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "desktop": {
+              "passedRules": 24,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "privacy · STRIDE",
+            "heading": "Gizlilik politikası",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "terms": {
+          "url": "http://127.0.0.1:4173/stride/terms",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "desktop": {
+              "passedRules": 24,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "terms · STRIDE",
+            "heading": "Kullanım koşulları",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "shipping": {
+          "url": "http://127.0.0.1:4173/stride/shipping",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "desktop": {
+              "passedRules": 24,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "shipping · STRIDE",
+            "heading": "Teslimat ve iade",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "empty": {
+          "url": "http://127.0.0.1:4173/stride/empty",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "desktop": {
+              "passedRules": 24,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "empty · STRIDE",
+            "heading": "Burada henüz ürün yok",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "maintenance": {
+          "url": "http://127.0.0.1:4173/stride/maintenance",
+          "widths": [
+            320,
+            375,
+            390,
+            430,
+            768,
+            1024,
+            1280,
+            1920,
+            2560,
+            1440
+          ],
+          "axe": {
+            "desktop": {
+              "passedRules": 24,
+              "review": [],
+              "violations": []
+            }
+          },
+          "meta": {
+            "title": "maintenance · STRIDE",
+            "heading": "Kısa bir ara",
+            "h1": 1,
+            "description": true
+          }
+        }
+      },
+      "checks": [
+        "320px drawer and Escape",
+        "navigate products/",
+        "navigate cart",
+        "cart item initial quantity 1",
+        "cart quantities 1/2/1",
+        "navigate checkout",
+        "navigate order-confirmation",
+        "demo order submitted",
+        "pagination",
+        "mobile filter",
+        "navigate wishlist",
+        "wishlist",
+        "language and currency controls"
+      ],
+      "screens": [
+        {
+          "file": "mobile-home.jpg",
+          "url": "http://127.0.0.1:4173/stride/",
+          "width": 390,
+          "height": 844,
+          "sha256": "5f467005607748efbf7f3f099591e195deac3973099fa626968227ff0fcea0be",
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-home.jpg",
+          "url": "http://127.0.0.1:4173/stride/",
+          "width": 1440,
+          "height": 960,
+          "sha256": "447bd17099674eb06e83648232d04a59f0d8a1660aafac9312434efe8839197d",
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-products.jpg",
+          "url": "http://127.0.0.1:4173/stride/products",
+          "width": 390,
+          "height": 844,
+          "sha256": "c090832be0f41ef98f80dd270bb56b6122157b585a2c263f0d35bdbbdbaefd1b",
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-products.jpg",
+          "url": "http://127.0.0.1:4173/stride/products",
+          "width": 1440,
+          "height": 960,
+          "sha256": "dac6a742f6fc06c764be577d062aef27eedb7381e7f32b985490d45a8d322ca5",
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-product.jpg",
+          "url": "http://127.0.0.1:4173/stride/products/lime-running-shoe",
+          "width": 390,
+          "height": 844,
+          "sha256": "33bdb16138e36e5ab8f428d8590e85f2b156f92c34e517c99c6e04ebb6f1e2ce",
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-product.jpg",
+          "url": "http://127.0.0.1:4173/stride/products/lime-running-shoe",
+          "width": 1440,
+          "height": 960,
+          "sha256": "71444c0b345472c0cfc6988b933470f34a81b9656068f734b25584c582853201",
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-cart.jpg",
+          "url": "http://127.0.0.1:4173/stride/cart",
+          "width": 390,
+          "height": 844,
+          "sha256": "d575c9c4c5375477e364a55cf6dcc0f47f66f6f2ec6b7931ccd32dca3ff7ff3b",
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-cart.jpg",
+          "url": "http://127.0.0.1:4173/stride/cart",
+          "width": 1440,
+          "height": 960,
+          "sha256": "914496b180d76425fdc0d0692e971bfefd2fbc8b64ae3be9829bf5da3f2d1cd3",
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-checkout.jpg",
+          "url": "http://127.0.0.1:4173/stride/checkout",
+          "width": 390,
+          "height": 844,
+          "sha256": "8e8b8bb39f781de246113a5313edb5e80bfbd032d26fefb0c3b2d42f84621e66",
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-checkout.jpg",
+          "url": "http://127.0.0.1:4173/stride/checkout",
+          "width": 1440,
+          "height": 960,
+          "sha256": "77f4e42de2e3af3b006c444540e72a6c7965e04bdac73e0ab336bf4260fdba87",
+          "status": "PASS"
+        }
+      ],
+      "errors": [],
+      "status": "PASS"
+    }
+  },
+  "widths": [
+    320,
+    375,
+    390,
+    430,
+    768,
+    1024,
+    1280,
+    1920,
+    2560,
+    1440
+  ],
+  "axeVersion": "4.14.1",
+  "browsers": {
+    "chrome": {
+      "version": "158.0.8127.108"
+    }
+  }
+}

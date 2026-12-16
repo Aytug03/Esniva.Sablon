@@ -1,0 +1,142 @@
+.shop[data-id="verdant"] {
+  .logo {
+    font-size: 38px;
+  }
+  .finder form {
+    border-radius: 32px;
+    background: #f0f4ed;
+  }
+  .cats {
+    margin-block: 18px;
+  }
+  .cats a {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #dee6dc;
+    border-radius: 12px;
+    padding: 9px 4px;
+  }
+  .cats picture {
+    width: 48px;
+    border-radius: 50%;
+  }
+  .hero {
+    max-width: calc(var(--container) - 2 * var(--gutter));
+    width: calc(100% - 2 * var(--gutter));
+    margin: auto;
+    border-radius: 22px;
+    background: #fce18a;
+    grid-template-columns: 47% 53%;
+  }
+  .pitch {
+    padding: 3vw 0 3vw 4vw;
+  }
+  .pitch h1 {
+    font-size: clamp(44px, 5vw, 96px);
+  }
+  .pitch .btn {
+    border-radius: 36px;
+  }
+  .harvest {
+    position: absolute;
+    bottom: 18px;
+    right: 22px;
+    background: white;
+    font-weight: 650;
+    font-size: 13px;
+    padding: 10px 16px;
+    border-radius: 50px;
+  }
+  .block {
+    margin-block: 38px;
+  }
+  .item {
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 10px;
+  }
+  .item-info {
+    padding-bottom: 48px;
+  }
+  .item-info strong {
+    font-size: 18px;
+    position: absolute;
+    bottom: 15px;
+  }
+  .quick {
+    border-radius: 50%;
+  }
+  @media (max-width: 760px) {
+    .hero {
+      grid-template-columns: 1fr;
+    }
+    .hero picture {
+      min-height: 200px;
+      height: 54vw;
+    }
+    .pitch {
+      padding: 23px 20px;
+    }
+    .pitch p {
+      display: none;
+    }
+    .cats a {
+      flex-direction: column;
+      gap: 4px;
+      padding-block: 5px;
+      font-size: 12px;
+    }
+    .cats picture {
+      width: 40px;
+    }
+    .item-info strong {
+      font-size: 14px;
+    }
+    .quick {
+      min-width: 35px;
+      min-height: 35px;
+      right: 6px;
+    }
+    .pitch h1 {
+      font-size: 36px;
+    }
+  }
+}
+.shop[data-id="verdant"] {
+  .price {
+    color: var(--brand);
+    font-size: 28px;
+  }
+  .buy .purchase {
+    background: #eef4e9;
+    padding: 16px;
+    border-radius: 20px;
+    color: #163a22;
+  }
+  .buy fieldset button {
+    border-radius: 10px;
+  }
+  .spec-table th {
+    width: 40%;
+  }
+  .tools {
+    background: var(--soft);
+    padding-inline: 14px;
+    border-radius: 12px;
+    border: none;
+  }
+  .tools select {
+    background: transparent;
+  }
+  .listing h1 {
+    font-size: clamp(30px, 3vw, 64px);
+  }
+  @media (min-width: 961px) {
+    .detail {
+      grid-template-columns: 1fr 1.2fr;
+      gap: 5vw;
+    }
+  }
+}

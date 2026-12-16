@@ -1,0 +1,68 @@
+{
+  "id": "axiom",
+  "name": "AXIOM",
+  "version": "1.0.0-alpha.1",
+  "author": "Esniva Technologies",
+  "description": "SKU search · Bulk orders · Quote drafts",
+  "industry": "Industrial & B2B",
+  "compatibility": {
+    "foundation": "0.1.0",
+    "themeCode": "default",
+    "manifest": "provisional/1"
+  },
+  "sections": [
+    "categories",
+    "hero",
+    "products",
+    "collections",
+    "journal",
+    "newsletter",
+    "custom"
+  ],
+  "templates": [
+    "home",
+    "products",
+    "category",
+    "collection",
+    "product",
+    "search",
+    "cart",
+    "checkout",
+    "order-confirmation",
+    "login",
+    "register",
+    "forgot-password",
+    "account",
+    "orders",
+    "order",
+    "addresses",
+    "wishlist",
+    "about",
+    "contact",
+    "faq",
+    "blog",
+    "article",
+    "privacy",
+    "terms",
+    "shipping",
+    "404",
+    "empty",
+    "maintenance"
+  ],
+  "locales": ["tr-TR", "en-US"],
+  "previews": ["desktop-home.jpg", "mobile-home.jpg"],
+  "dependencies": [
+    "react",
+    "react-dom",
+    "lucide-react",
+    "@fontsource-variable/ibm-plex-sans"
+  ],
+  "license": "Private • Esniva Technologies / demo media review required",
+  "defaults": {
+    "themeCode": "default",
+    "primaryColor": "#123b66",
+    "backgroundColor": "#ffffff",
+    "textColor": "#12263d",
+    "font": "sans-serif"
+  }
+}

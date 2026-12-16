@@ -1,0 +1,139 @@
+.shop[data-id="stride"] {
+  .mast {
+    background: #111;
+    color: #fff;
+    border-color: #303030;
+  }
+  .logo {
+    font-style: italic;
+    font-weight: 700;
+    letter-spacing: -0.045em;
+    transform: skewX(-9deg);
+  }
+  .primary {
+    font-weight: 650;
+    text-transform: uppercase;
+  }
+  .hero {
+    background: #101110;
+    display: flex;
+    color: #fff;
+    min-height: clamp(530px, 45vw, 850px);
+    padding-bottom: 58px;
+  }
+  .hero picture {
+    position: absolute;
+    inset: 0 0 58px 38%;
+    z-index: -1;
+  }
+  .hero picture:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, #101110, transparent 40%);
+  }
+  .pitch {
+    max-width: 50%;
+    padding: 4vw 0 4vw 6vw;
+  }
+  .pitch h1 {
+    font-size: 9.2vw;
+    line-height: 1.02;
+    transform: skew(-8deg);
+    letter-spacing: -0.045em;
+  }
+  .hero .eyebrow {
+    color: #d0ff47;
+  }
+  .hero .btn,
+  .race {
+    background: var(--accent);
+    color: #111;
+  }
+  .race {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 58px;
+    font-weight: 750;
+    text-transform: uppercase;
+  }
+  .item-info h3 {
+    text-transform: uppercase;
+    font-weight: 750;
+  }
+  .item-img {
+    border-bottom: 4px solid var(--ink);
+  }
+  @media (max-width: 760px) {
+    .block .section-top h2 {
+      font-size: clamp(21px, 5.8vw, 30px);
+    }
+    .hero {
+      align-items: end;
+      min-height: clamp(550px, 141vw, 750px);
+    }
+    .hero picture {
+      inset: 0 0 30% 0;
+    }
+    .hero picture:after {
+      background: linear-gradient(
+        0deg,
+        #101110 3%,
+        #101110ab 30%,
+        transparent 68%
+      );
+    }
+    .pitch {
+      padding: 14px 24px 30px;
+      width: 88%;
+      max-width: 88%;
+    }
+    .pitch h1 {
+      font-size: 17vw;
+      min-block-size: 2.04em;
+      white-space: pre-line;
+    }
+    .race {
+      font-size: 12px;
+    }
+  }
+}
+.shop[data-id="stride"] {
+  .buy .price {
+    font-size: 24px;
+    font-weight: 800;
+  }
+  .buy h1,
+  .listing h1 {
+    text-transform: uppercase;
+  }
+  .buy .purchase .btn {
+    background: var(--accent);
+    color: #0b0e08;
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+  .thumbs [aria-pressed="true"] {
+    border-width: 3px;
+  }
+  .buy legend {
+    font-weight: 800;
+  }
+  .listing > .section-top {
+    background: #121212;
+    color: #fff;
+    padding: 18px 22px;
+  }
+  .listing > .section-top span {
+    color: #d8ff77;
+  }
+  .filter-set summary {
+    text-transform: uppercase;
+    font-weight: 750;
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "browser": "158.0.8127.108",
+  "date": "2026-12-13T20:31:29.887Z",
+  "tests": [
+    {
+      "name": "Showcase",
+      "status": "PASS"
+    },
+    {
+      "name": "Voltex comparison",
+      "status": "PASS"
+    },
+    {
+      "name": "Axiom MOQ, quote, bulk basket",
+      "status": "PASS"
+    },
+    {
+      "name": "Aurel variants, gallery and lookbook",
+      "status": "PASS"
+    },
+    {
+      "name": "Verdant quick add and back navigation",
+      "status": "PASS"
+    },
+    {
+      "name": "aurel English catalogue and search",
+      "status": "PASS"
+    },
+    {
+      "name": "voltex English catalogue and search",
+      "status": "PASS"
+    },
+    {
+      "name": "forma English catalogue and search",
+      "status": "PASS"
+    },
+    {
+      "name": "lumea English catalogue and search",
+      "status": "PASS"
+    },
+    {
+      "name": "verdant English catalogue and search",
+      "status": "PASS"
+    },
+    {
+      "name": "velora English catalogue and search",
+      "status": "PASS"
+    },
+    {
+      "name": "stride English catalogue and search",
+      "status": "PASS"
+    },
+    {
+      "name": "little-bloom English catalogue and search",
+      "status": "PASS"
+    },
+    {
+      "name": "nexora English catalogue and search",
+      "status": "PASS"
+    },
+    {
+      "name": "axiom English catalogue and search",
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

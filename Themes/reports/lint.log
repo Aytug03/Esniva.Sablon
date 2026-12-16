@@ -1,0 +1,3 @@
+npm notice run esniva-collection@1.0.0-alpha.1 lint
+npm notice run eslint themes showcase *.tsx
+PASS (exit 0)

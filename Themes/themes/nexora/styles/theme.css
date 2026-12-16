@@ -1,0 +1,195 @@
+.shop[data-id="nexora"] {
+  .mast {
+    color: white;
+    background: var(--brand);
+  }
+  .logo {
+    font-weight: 850;
+    letter-spacing: -0.065em;
+  }
+  .logo:after {
+    content: "";
+    background: var(--accent);
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    align-self: flex-end;
+  }
+  .finder form {
+    background: white;
+  }
+  .finder button {
+    background: #ff973e;
+    border-radius: 10px;
+  }
+  .bar .bag {
+    background: #ff963e;
+    color: #121d35;
+    padding-inline: 14px;
+    border-radius: 12px;
+  }
+  .hero {
+    width: min(calc(100% - 2 * var(--gutter)), 1480px);
+    margin: 25px auto;
+    grid-template-columns: 2fr 1fr;
+    gap: 18px;
+  }
+  .big-deal,
+  .mini-deals a {
+    display: grid;
+    grid-template-columns: 52% 48%;
+    background: #c0e4ff;
+    align-items: center;
+    border-radius: 16px;
+    overflow: hidden;
+  }
+  .big-deal {
+    min-height: clamp(350px, 29vw, 550px);
+    align-self: stretch;
+  }
+  .pitch {
+    padding: 3vw 0 3vw 3vw;
+  }
+  .pitch h1 {
+    font-size: clamp(38px, 4vw, 84px);
+  }
+  .mini-deals {
+    display: grid;
+    gap: 16px;
+    align-self: stretch;
+  }
+  .mini-deals a {
+    background: #ffe2be;
+    font-size: clamp(16px, 1.6vw, 29px);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+  }
+  .mini-deals a:last-child {
+    background: #dbdefe;
+  }
+  .mini-deals span {
+    padding: 20px;
+  }
+  .cats a {
+    padding: 14px;
+    background: white;
+    border-radius: 12px;
+  }
+  .cats picture {
+    width: 70px;
+    border-radius: 50%;
+  }
+  .block {
+    margin-block: 32px;
+  }
+  .item {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #1126540a;
+    overflow: hidden;
+  }
+  .item-info {
+    padding: 14px 14px 46px;
+  }
+  .item-info strong {
+    font-size: 18px;
+  }
+  .quick {
+    background: var(--accent);
+    color: #111;
+  }
+  @media (max-width: 760px) {
+    .hero {
+      grid-template-columns: 1fr;
+      margin-block: 16px;
+      gap: 12px;
+    }
+    .big-deal {
+      min-height: 264px;
+    }
+    .pitch {
+      padding: 16px 4px 16px 14px;
+    }
+    .pitch h1 {
+      font-size: clamp(23px, 6.6vw, 38px);
+    }
+    .pitch .btn {
+      font-size: 12px;
+      padding: 9px;
+      gap: 5px;
+    }
+    .pitch .eyebrow {
+      letter-spacing: 0;
+      font-size: 11px;
+    }
+    .hero picture {
+      min-height: 0;
+    }
+    .mini-deals {
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .mini-deals a {
+      font-size: 13px;
+      min-height: 112px;
+      grid-template-columns: 58% 42%;
+    }
+    .mini-deals span {
+      padding: 9px;
+    }
+    .cats a {
+      font-size: 12px;
+      padding: 9px;
+    }
+    .cats picture {
+      width: 48px;
+    }
+    .item-info strong {
+      font-size: 15px;
+    }
+    .bar .bag {
+      padding-inline: 6px;
+    }
+  }
+}
+.shop[data-id="nexora"] {
+  .gallery,
+  .buy {
+    padding: clamp(14px, 2.4vw, 36px);
+    border-radius: 14px;
+    background: white;
+    border: 1px solid var(--line);
+  }
+  .buy .price {
+    font-size: 28px;
+    font-weight: 850;
+  }
+  .buy .purchase .btn {
+    background: var(--accent);
+    color: #111e3c;
+  }
+  .thumbs button {
+    border-radius: 8px;
+  }
+  .thumbs img {
+    border-radius: 6px;
+  }
+  .listing h1,
+  .buy h1 {
+    font-size: clamp(27px, 2.6vw, 58px);
+  }
+  .filter-set {
+    background: white;
+    border-radius: 12px;
+    padding: 12px 16px;
+  }
+  .item .save {
+    background: white;
+  }
+  @media (min-width: 961px) {
+    .detail {
+      gap: 24px;
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+}

@@ -1,0 +1,37 @@
+vite v8.4.2 building client environment for production...
+transforming...
+Ô£ô 2213 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/shop.css  178.72 kB Ôöé gzip: 131.21 kB
+dist/shop.js   257.38 kB Ôöé gzip:  81.49 kB
+
+[MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use client" in "../node_modules/lucide-react/dist/esm/context.mjs" may not be preserved when bundling.
+   Ôò¡ÔöÇ[ ../node_modules/lucide-react/dist/esm/context.mjs:2:1 ]
+   Ôöé
+ 2 Ôöé "use client";
+   Ôöé ÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔö¼ÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇ  
+   Ôöé       Ôò░ÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇ module level directive may not be preserved
+   Ôöé 
+   Ôöé Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+ÔöÇÔöÇÔöÇÔò»
+
+[MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use client" in "../node_modules/lucide-react/dist/esm/Icon.mjs" may not be preserved when bundling.
+   Ôò¡ÔöÇ[ ../node_modules/lucide-react/dist/esm/Icon.mjs:2:1 ]
+   Ôöé
+ 2 Ôöé "use client";
+   Ôöé ÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔö¼ÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇ  
+   Ôöé       Ôò░ÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇ module level directive may not be preserved
+   Ôöé 
+   Ôöé Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+ÔöÇÔöÇÔöÇÔò»
+
+Ô£ô built in 1.39s
+vite v8.4.2 building ssr environment for production...
+transforming...
+Ô£ô 4 modules transformed.
+rendering chunks...
+computing gzip size...
+renderer/server.js  50.14 kB Ôöé gzip: 13.66 kB
+
+Ô£ô built in 52ms

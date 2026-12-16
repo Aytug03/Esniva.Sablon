@@ -1,0 +1,57 @@
+aurel mobile { performance: 96, accessibility: 100, 'best-practices': 100, seo: 58 } LCP 2669 CLS 0 {
+  performance: [ 'largest-contentful-paint', 'speed-index' ],
+  accessibility: [],
+  'best-practices': [],
+  seo: [ 'is-crawlable', 'robots-txt' ]
+}
+aurel desktop {
+  performance: 100,
+  accessibility: 100,
+  'best-practices': 100,
+  seo: 58
+} LCP 433 CLS 0.0005089048122371541 {
+  performance: [],
+  accessibility: [],
+  'best-practices': [],
+  seo: [ 'is-crawlable', 'robots-txt' ]
+}
+voltex mobile { performance: 98, accessibility: 100, 'best-practices': 100, seo: 58 } LCP 2487 CLS 0.000241324837235098 {
+  performance: [ 'largest-contentful-paint' ],
+  accessibility: [],
+  'best-practices': [],
+  seo: [ 'is-crawlable', 'robots-txt' ]
+}
+voltex desktop {
+  performance: 100,
+  accessibility: 100,
+  'best-practices': 100,
+  seo: 58
+} LCP 584 CLS 0.0006309126463961645 {
+  performance: [],
+  accessibility: [],
+  'best-practices': [],
+  seo: [ 'is-crawlable', 'robots-txt' ]
+}
+forma mobile { performance: 89, accessibility: 100, 'best-practices': 100, seo: 58 } LCP 3761 CLS 0.0007924797156555275 {
+  performance: [ 'largest-contentful-paint' ],
+  accessibility: [],
+  'best-practices': [],
+  seo: [ 'is-crawlable', 'robots-txt' ]
+}
+forma desktop {
+  performance: 100,
+  accessibility: 100,
+  'best-practices': 100,
+  seo: 58
+} LCP 673 CLS 0.0006133866665890682 {
+  performance: [ 'largest-contentful-paint' ],
+  accessibility: [],
+  'best-practices': [],
+  seo: [ 'is-crawlable', 'robots-txt' ]
+}
+lumea mobile { performance: 96, accessibility: 100, 'best-practices': 100, seo: 58 } LCP 2859 CLS 0.001391102621401795 {
+  performance: [ 'largest-contentful-paint' ],
+  accessibility: [],
+  'best-practices': [],
+  seo: [ 'is-crawlable', 'robots-txt' ]
+}

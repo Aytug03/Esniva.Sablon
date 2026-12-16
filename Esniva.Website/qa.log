@@ -1,0 +1,53 @@
+http://127.0.0.1:4390
+0 /
+10 /developers
+20 /pricing
+30 /developers/integrations
+40 /en/demo
+50 /en/pricing
+60 /platform/catalog
+70 /solutions/b2b
+80 /themes/nexora
+90 /en/developers/ui
+100 /en/platform/payments
+110 /en/themes/aurel
+browserType.launch: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=C:\Users\aytuo\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{596fac92-8e7e-4db4-ae8c-b7d240295a3c}\Temp\playwright_chromiumdev_profile-rT3FSL --remote-debugging-pipe --no-startup-window
+<launched> pid=16148
+[pid=16148][err] [1214/013103.191:ERROR:third_party\crashpad\crashpad\util\win\registration_protocol_win.cc:136] TransactNamedPipe: Boru sonland─▒. (0x6D)
+Call log:
+  - <launching> C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=C:\Users\aytuo\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{596fac92-8e7e-4db4-ae8c-b7d240295a3c}\Temp\playwright_chromiumdev_profile-rT3FSL --remote-debugging-pipe --no-startup-window
+  - <launched> pid=16148
+  - [pid=16148][err] [1214/013103.191:ERROR:third_party\crashpad\crashpad\util\win\registration_protocol_win.cc:136] TransactNamedPipe: Boru sonland─▒. (0x6D)
+  - [pid=16148] <gracefully close start>
+  - [pid=16148] <kill>
+  - [pid=16148] <will force kill>
+  - [pid=16148] taskkill stderr: ERROR: Kullan´┐¢c´┐¢ ad´┐¢ veya parola hatal´┐¢.
+  - [pid=16148] <process did exit: exitCode=0, signal=null>
+  - [pid=16148] starting temporary directories cleanup
+  - [pid=16148] finished temporary directories cleanup
+  - [pid=16148] <gracefully close end>
+
+    at C:\Users\aytuo\Downloads\Themes\Esniva.Website\tests\browser.mjs:55:18
+1200 50 [
+  'Error: browserType.launch: Target page, context or browser has been closed\n' +
+    'Browser logs:\n' +
+    '\n' +
+    '<launching> C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=C:\\Users\\aytuo\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{596fac92-8e7e-4db4-ae8c-b7d240295a3c}\\Temp\\playwright_chromiumdev_profile-rT3FSL --remote-debugging-pipe --no-startup-window\n' +
+    '<launched> pid=16148\n' +
+    '[pid=16148][err] [1214/013103.191:ERROR:third_party\\crashpad\\crashpad\\util\\win\\registration_protocol_win.cc:136] TransactNamedPipe: Boru sonland─▒. (0x6D)\n' +
+    'Call log:\n' +
+    '\x1B[2m  - <launching> C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=C:\\Users\\aytuo\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{596fac92-8e7e-4db4-ae8c-b7d240295a3c}\\Temp\\playwright_chromiumdev_profile-rT3FSL --remote-debugging-pipe --no-startup-window\x1B[22m\n' +
+    '\x1B[2m  - <launched> pid=16148\x1B[22m\n' +
+    '\x1B[2m  - [pid=16148][err] [1214/013103.191:ERROR:third_party\\crashpad\\crashpad\\util\\win\\registration_protocol_win.cc:136] TransactNamedPipe: Boru sonland─▒. (0x6D)\x1B[22m\n' +
+    '\x1B[2m  - [pid=16148] <gracefully close start>\x1B[22m\n' +
+    '\x1B[2m  - [pid=16148] <kill>\x1B[22m\n' +
+    '\x1B[2m  - [pid=16148] <will force kill>\x1B[22m\n' +
+    '\x1B[2m  - [pid=16148] taskkill stderr: ERROR: Kullan´┐¢c´┐¢ ad´┐¢ veya parola hatal´┐¢.\x1B[22m\n' +
+    '\x1B[2m  - [pid=16148] <process did exit: exitCode=0, signal=null>\x1B[22m\n' +
+    '\x1B[2m  - [pid=16148] starting temporary directories cleanup\x1B[22m\n' +
+    '\x1B[2m  - [pid=16148] finished temporary directories cleanup\x1B[22m\n' +
+    '\x1B[2m  - [pid=16148] <gracefully close end>\x1B[22m\n'
+]

@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "screens": 100,
+  "layouts": 2800,
+  "axe": 330,
+  "violations": 0,
+  "compatibilityChecks": 40,
+  "products": 300,
+  "files": 480
+}

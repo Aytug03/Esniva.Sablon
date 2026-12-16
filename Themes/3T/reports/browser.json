@@ -1,0 +1,87 @@
+{
+  "report": [
+    {
+      "width": 390,
+      "loadMs": 276.90000000596046,
+      "ana": 0,
+      "katalog": 0,
+      "urun/3t-001-kupe": 0,
+      "bayi": 0,
+      "yonetim": 0
+    },
+    {
+      "width": 1440,
+      "loadMs": 80.09999999403954,
+      "ana": 0,
+      "katalog": 0,
+      "urun/3t-001-kupe": 0,
+      "bayi": 0,
+      "yonetim": 0
+    },
+    {
+      "width": 360,
+      "loadMs": 103.30000001192093,
+      "ana": 0,
+      "katalog": 0,
+      "urun/3t-001-kupe": 0,
+      "bayi": 0,
+      "yonetim": 0
+    },
+    {
+      "width": 430,
+      "loadMs": 134.5,
+      "ana": 0,
+      "katalog": 0,
+      "urun/3t-001-kupe": 0,
+      "bayi": 0,
+      "yonetim": 0
+    },
+    {
+      "width": 768,
+      "loadMs": 106.59999999403954,
+      "ana": 0,
+      "katalog": 0,
+      "urun/3t-001-kupe": 0,
+      "bayi": 0,
+      "yonetim": 0
+    },
+    {
+      "width": 1024,
+      "loadMs": 127.60000002384186,
+      "ana": 0,
+      "katalog": 0,
+      "urun/3t-001-kupe": 0,
+      "bayi": 0,
+      "yonetim": 0
+    },
+    {
+      "width": 1280,
+      "loadMs": 117.59999999403954,
+      "ana": 0,
+      "katalog": 0,
+      "urun/3t-001-kupe": 0,
+      "bayi": 0,
+      "yonetim": 0
+    },
+    {
+      "width": 1920,
+      "loadMs": 100.5,
+      "ana": 0,
+      "katalog": 0,
+      "urun/3t-001-kupe": 0,
+      "bayi": 0,
+      "yonetim": 0
+    },
+    {
+      "width": 2560,
+      "loadMs": 105.5,
+      "ana": 0,
+      "katalog": 0,
+      "urun/3t-001-kupe": 0,
+      "bayi": 0,
+      "yonetim": 0
+    }
+  ],
+  "axe": [],
+  "errors": []
+}

@@ -1,0 +1,119 @@
+.shop[data-id="forma"] {
+  .logo {
+    font-size: 42px;
+    font-weight: 720;
+    letter-spacing: -0.085em;
+  }
+  .hero {
+    grid-template-columns: 61% 39%;
+    max-width: 2000px;
+    margin: auto;
+    background: #eee8dc;
+  }
+  .hero picture {
+    min-height: clamp(440px, 43vw, 900px);
+  }
+  .room {
+    display: grid;
+    align-content: space-between;
+    align-self: stretch;
+    padding: 4vw;
+  }
+  .room > span {
+    font-size: 13px;
+  }
+  .pitch {
+    padding: 40px 0;
+  }
+  .pitch h1 {
+    font-size: 6vw;
+    letter-spacing: -0.07em;
+  }
+  .pitch .btn {
+    border-bottom: 1px solid;
+    background: none;
+    color: var(--ink);
+    padding-inline: 0;
+    gap: 30px;
+  }
+  .rooms {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    font-size: 13px;
+  }
+  .item-info h3 {
+    font-weight: 650;
+  }
+  .block .grid {
+    gap: 1.2vw;
+  }
+  @media (min-width: 961px) {
+    .block .grid .item:first-child {
+      grid-column: span 2;
+      grid-row: span 2;
+    }
+    .block .grid .item:first-child picture {
+      height: 100%;
+    }
+    .block .grid .item:nth-child(n + 4) {
+      grid-column: span 1;
+    }
+  }
+  @media (max-width: 760px) {
+    .hero {
+      grid-template-columns: 1fr;
+    }
+    .hero picture {
+      min-height: 320px;
+      height: 78vw;
+    }
+    .room {
+      padding: 22px;
+    }
+    .room > span {
+      display: none;
+    }
+    .rooms {
+      gap: 12px;
+    }
+    .pitch {
+      padding: 0 0 18px;
+    }
+    .pitch h1 {
+      font-size: 48px;
+    }
+  }
+}
+.shop[data-id="forma"] {
+  .buy .price {
+    font-size: 18px;
+  }
+  .buy details th {
+    font-weight: 500;
+  }
+  .buy p {
+    font-size: 17px;
+  }
+  .thumbs {
+    justify-content: center;
+  }
+  .buy h1 {
+    letter-spacing: -0.05em;
+  }
+  @media (min-width: 961px) {
+    .detail {
+      grid-template-columns: 1fr 1.15fr;
+    }
+    .gallery {
+      grid-column: 2;
+      grid-row: 1;
+    }
+    .visual {
+      aspect-ratio: 1;
+    }
+    .buy {
+      padding-top: 4vw;
+    }
+  }
+}

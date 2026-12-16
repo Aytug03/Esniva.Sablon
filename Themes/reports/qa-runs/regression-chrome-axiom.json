@@ -1,0 +1,194 @@
+{
+  "routes": {
+    "home": {
+      "url": "http://127.0.0.1:4173/axiom/",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "Hassas makine parçaları · AXIOM",
+        "heading": "Hassas makine parçaları",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "products": {
+      "url": "http://127.0.0.1:4173/axiom/products",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "Ürünler · AXIOM",
+        "heading": "Tüm ürünler",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "product": {
+      "url": "http://127.0.0.1:4173/axiom/products/steel-ball-bearing",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "Bilyalı rulman · AXIOM",
+        "heading": "Bilyalı rulman",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "cart": {
+      "url": "http://127.0.0.1:4173/axiom/cart",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "cart · AXIOM",
+        "heading": "Sepetim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "checkout": {
+      "url": "http://127.0.0.1:4173/axiom/checkout",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "checkout · AXIOM",
+        "heading": "Ödeme",
+        "h1": 1,
+        "description": true
+      }
+    }
+  },
+  "checks": [
+    "navigate products/",
+    "navigate cart",
+    "cart item initial quantity 10",
+    "navigate checkout"
+  ],
+  "screens": [
+    {
+      "file": "mobile-home.jpg",
+      "url": "http://127.0.0.1:4173/axiom/",
+      "width": 390,
+      "height": 844,
+      "sha256": "fc6036ab4719af40b6b10c6af5098d413aa6ec87b9b0e51eb84e75d7706a2747",
+      "referenceSha256": "fc6036ab4719af40b6b10c6af5098d413aa6ec87b9b0e51eb84e75d7706a2747",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-home.jpg",
+      "url": "http://127.0.0.1:4173/axiom/",
+      "width": 1440,
+      "height": 960,
+      "sha256": "bdcfd36c86fa3780845944903bbd64f199a68fde4b588237d19c02f2084b8743",
+      "referenceSha256": "bdcfd36c86fa3780845944903bbd64f199a68fde4b588237d19c02f2084b8743",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-products.jpg",
+      "url": "http://127.0.0.1:4173/axiom/products",
+      "width": 390,
+      "height": 844,
+      "sha256": "e6ea1e1a41ca97d0ce0b151fe4bc2c890d4ee33c168bb13ee0ce47eef59b8ebb",
+      "referenceSha256": "e6ea1e1a41ca97d0ce0b151fe4bc2c890d4ee33c168bb13ee0ce47eef59b8ebb",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-products.jpg",
+      "url": "http://127.0.0.1:4173/axiom/products",
+      "width": 1440,
+      "height": 960,
+      "sha256": "dedd7d9660fb104dbe95dbfd8a361e9790d7f740889903e50015f518d05aba3c",
+      "referenceSha256": "dedd7d9660fb104dbe95dbfd8a361e9790d7f740889903e50015f518d05aba3c",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-product.jpg",
+      "url": "http://127.0.0.1:4173/axiom/products/steel-ball-bearing",
+      "width": 390,
+      "height": 844,
+      "sha256": "a8fc9e4ce1a97930fe2a532c8f4f7e82070950092f9744f7282038bdd2cfce72",
+      "referenceSha256": "a8fc9e4ce1a97930fe2a532c8f4f7e82070950092f9744f7282038bdd2cfce72",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-product.jpg",
+      "url": "http://127.0.0.1:4173/axiom/products/steel-ball-bearing",
+      "width": 1440,
+      "height": 960,
+      "sha256": "fea2d68175b1f4611fa408f1acb57f3ec68f2ddde7bef469441d903a48f62500",
+      "referenceSha256": "fea2d68175b1f4611fa408f1acb57f3ec68f2ddde7bef469441d903a48f62500",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-cart.jpg",
+      "url": "http://127.0.0.1:4173/axiom/cart",
+      "width": 390,
+      "height": 844,
+      "sha256": "223cb134e134e22dc2008ab021156050b0f33d4d82aa415d7c1d5573edf26206",
+      "referenceSha256": "223cb134e134e22dc2008ab021156050b0f33d4d82aa415d7c1d5573edf26206",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-cart.jpg",
+      "url": "http://127.0.0.1:4173/axiom/cart",
+      "width": 1440,
+      "height": 960,
+      "sha256": "38277ec7cb94e744f8026a0b131e61a0bf4cc830cd86a225047128b679b45fe1",
+      "referenceSha256": "aaa0a1d9efa704ed116488e3efe26d0b3b190a2298404ab1a30e5ed854e935dc",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-checkout.jpg",
+      "url": "http://127.0.0.1:4173/axiom/checkout",
+      "width": 390,
+      "height": 844,
+      "sha256": "0b6a6c1fe61239317004657fca549f4669d658185fd1963e1bcdef4de84ddbdc",
+      "referenceSha256": "0b6a6c1fe61239317004657fca549f4669d658185fd1963e1bcdef4de84ddbdc",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-checkout.jpg",
+      "url": "http://127.0.0.1:4173/axiom/checkout",
+      "width": 1440,
+      "height": 960,
+      "sha256": "b1e941fd97c7a803d7ac328dd02f2b54c5dae9b53297b9f36513ede8d483b9cd",
+      "referenceSha256": "281cc5e81b66a6962b252226854d13f59038eca38c7c18994ab459e2bc7430cc",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "status": "PASS"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "little-bloom",
+  "name": "little bloom",
+  "version": "1.0.0-alpha.1",
+  "author": "Esniva Technologies",
+  "description": "Age groups · Gifts · Safety notes",
+  "industry": "Baby & toys",
+  "compatibility": {
+    "foundation": "0.1.0",
+    "themeCode": "minimal",
+    "manifest": "provisional/1"
+  },
+  "sections": [
+    "hero",
+    "categories",
+    "products",
+    "collections",
+    "journal",
+    "newsletter",
+    "custom"
+  ],
+  "templates": [
+    "home",
+    "products",
+    "category",
+    "collection",
+    "product",
+    "search",
+    "cart",
+    "checkout",
+    "order-confirmation",
+    "login",
+    "register",
+    "forgot-password",
+    "account",
+    "orders",
+    "order",
+    "addresses",
+    "wishlist",
+    "about",
+    "contact",
+    "faq",
+    "blog",
+    "article",
+    "privacy",
+    "terms",
+    "shipping",
+    "404",
+    "empty",
+    "maintenance"
+  ],
+  "locales": ["tr-TR", "en-US"],
+  "previews": ["desktop-home.jpg", "mobile-home.jpg"],
+  "dependencies": [
+    "react",
+    "react-dom",
+    "lucide-react",
+    "@fontsource-variable/nunito"
+  ],
+  "license": "Private • Esniva Technologies / demo media review required",
+  "defaults": {
+    "themeCode": "minimal",
+    "primaryColor": "#355e53",
+    "backgroundColor": "#fffcf4",
+    "textColor": "#274a42",
+    "font": "sans-serif"
+  }
+}

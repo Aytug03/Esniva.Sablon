@@ -1,0 +1,25 @@
+npm notice run esniva-collection@1.0.0-alpha.1 test
+npm notice run tsx --test tests/*.test.tsx
+✔ registry is bijective (1.5326ms)
+11:22:03 PM [vite] (ssr) Error when evaluating SSR module /themes/aurel/index.ts: Vite module runner has been closed.
+      at SSRCompatModuleRunner.getModuleInformation (C:\Users\bulut\Desktop\Themes\node_modules\vite\dist\node\module-runner.js:1520:26)
+      at SSRCompatModuleRunner.cachedModule (C:\Users\bulut\Desktop\Themes\node_modules\vite\dist\node\module-runner.js:1502:18)
+      at SSRCompatModuleRunner.import (C:\Users\bulut\Desktop\Themes\node_modules\vite\dist\node\module-runner.js:1436:34)
+      at instantiateModule (C:\Users\bulut\Desktop\Themes\node_modules\vite\dist\node\chunks\node.js:15957:29)
+      at async <anonymous> (C:\Users\bulut\Desktop\Themes\tests\collection.test.tsx:21:15)
+ℹ Error: A resource generated asynchronous activity after the test ended. This activity created the error "Error: Vite module runner has been closed." which triggered an uncaughtException event, caught by the test runner.
+✖ tests\collection.test.tsx (2434.8316ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 1
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2448.1498
+
+✖ failing tests:
+
+test at tests\collection.test.tsx:1:1
+✖ tests\collection.test.tsx (2434.8316ms)
+  'test failed'

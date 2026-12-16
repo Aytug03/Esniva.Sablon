@@ -1,0 +1,912 @@
+{
+  "routes": {
+    "404": {
+      "url": "http://127.0.0.1:4173/forma/404",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 24,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "404 · forma",
+        "heading": "404 · Sayfa bulunamadı",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "home": {
+      "url": "http://127.0.0.1:4173/forma/",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "mobile": {
+          "passedRules": 26,
+          "review": [],
+          "violations": []
+        },
+        "desktop": {
+          "passedRules": 26,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Evin sakin hâli · forma",
+        "heading": "Evin sakin hâli",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "products": {
+      "url": "http://127.0.0.1:4173/forma/products",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "mobile": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        },
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Ürünler · forma",
+        "heading": "Tüm ürünler",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "product": {
+      "url": "http://127.0.0.1:4173/forma/products/walnut-lounge-chair",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "mobile": {
+          "passedRules": 28,
+          "review": [],
+          "violations": []
+        },
+        "desktop": {
+          "passedRules": 28,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Ceviz dinlenme koltuğu · forma",
+        "heading": "Ceviz dinlenme koltuğu",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "cart": {
+      "url": "http://127.0.0.1:4173/forma/cart",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "mobile": {
+          "passedRules": 29,
+          "review": [],
+          "violations": []
+        },
+        "desktop": {
+          "passedRules": 29,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "cart · forma",
+        "heading": "Sepetim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "checkout": {
+      "url": "http://127.0.0.1:4173/forma/checkout",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "mobile": {
+          "passedRules": 31,
+          "review": [],
+          "violations": []
+        },
+        "desktop": {
+          "passedRules": 31,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "checkout · forma",
+        "heading": "Ödeme",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "categories/0": {
+      "url": "http://127.0.0.1:4173/forma/categories/0",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Berjer · forma",
+        "heading": "Berjer",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "collections/0": {
+      "url": "http://127.0.0.1:4173/forma/collections/0",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Salon · forma",
+        "heading": "Salon",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "products?search=a": {
+      "url": "http://127.0.0.1:4173/forma/products?search=a",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Ürünler · forma",
+        "heading": "Arama · a",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "order-confirmation": {
+      "url": "http://127.0.0.1:4173/forma/order-confirmation",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 29,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "order-confirmation · forma",
+        "heading": "Sipariş onayı",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "login": {
+      "url": "http://127.0.0.1:4173/forma/login",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "login · forma",
+        "heading": "Giriş yap",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "register": {
+      "url": "http://127.0.0.1:4173/forma/register",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "register · forma",
+        "heading": "Hesap oluştur",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "forgot-password": {
+      "url": "http://127.0.0.1:4173/forma/forgot-password",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "forgot-password · forma",
+        "heading": "Şifremi unuttum",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "account": {
+      "url": "http://127.0.0.1:4173/forma/account",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 24,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "account · forma",
+        "heading": "Hesabım",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "orders": {
+      "url": "http://127.0.0.1:4173/forma/orders",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "orders · forma",
+        "heading": "Siparişlerim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "orders/123": {
+      "url": "http://127.0.0.1:4173/forma/orders/123",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 29,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "orders · forma",
+        "heading": "Sipariş detayı",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "addresses": {
+      "url": "http://127.0.0.1:4173/forma/addresses",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 24,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "addresses · forma",
+        "heading": "Adreslerim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "wishlist": {
+      "url": "http://127.0.0.1:4173/forma/wishlist",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 24,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "wishlist · forma",
+        "heading": "Favorileriniz boş",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "about": {
+      "url": "http://127.0.0.1:4173/forma/about",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "about · forma",
+        "heading": "Hakkımızda",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "contact": {
+      "url": "http://127.0.0.1:4173/forma/contact",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 26,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "contact · forma",
+        "heading": "İletişim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "faq": {
+      "url": "http://127.0.0.1:4173/forma/faq",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "faq · forma",
+        "heading": "Sık sorulan sorular",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "blog": {
+      "url": "http://127.0.0.1:4173/forma/blog",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "blog · forma",
+        "heading": "Yazılar",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "blog/0": {
+      "url": "http://127.0.0.1:4173/forma/blog/0",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Pencerenin yanındaki koltuk · forma",
+        "heading": "Pencerenin yanındaki koltuk",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "privacy": {
+      "url": "http://127.0.0.1:4173/forma/privacy",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 24,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "privacy · forma",
+        "heading": "Gizlilik politikası",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "terms": {
+      "url": "http://127.0.0.1:4173/forma/terms",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 24,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "terms · forma",
+        "heading": "Kullanım koşulları",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "shipping": {
+      "url": "http://127.0.0.1:4173/forma/shipping",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 24,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "shipping · forma",
+        "heading": "Teslimat ve iade",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "empty": {
+      "url": "http://127.0.0.1:4173/forma/empty",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 24,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "empty · forma",
+        "heading": "Burada henüz ürün yok",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "maintenance": {
+      "url": "http://127.0.0.1:4173/forma/maintenance",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 24,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "maintenance · forma",
+        "heading": "Kısa bir ara",
+        "h1": 1,
+        "description": true
+      }
+    }
+  },
+  "checks": [
+    "320px drawer and Escape",
+    "navigate products/",
+    "navigate cart",
+    "cart item initial quantity 1",
+    "cart quantities 1/2/1",
+    "navigate checkout",
+    "navigate order-confirmation",
+    "demo order submitted",
+    "pagination",
+    "mobile filter",
+    "navigate wishlist",
+    "wishlist",
+    "language and currency controls"
+  ],
+  "screens": [
+    {
+      "file": "mobile-home.jpg",
+      "url": "http://127.0.0.1:4173/forma/",
+      "width": 390,
+      "height": 844,
+      "sha256": "c52f26283ae13e391136e9c8d67d468070c4a9262a43aa7d9fa5a0eb9ef83039",
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-home.jpg",
+      "url": "http://127.0.0.1:4173/forma/",
+      "width": 1440,
+      "height": 960,
+      "sha256": "db5d989b795673259a0936610ae2d6f30b3fd5bb414c921b7e1b0dca4d7e1ae5",
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-products.jpg",
+      "url": "http://127.0.0.1:4173/forma/products",
+      "width": 390,
+      "height": 844,
+      "sha256": "d073a96fd98090f542438a456a394deddee9a9c173ce4b33a2900585b213acaa",
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-products.jpg",
+      "url": "http://127.0.0.1:4173/forma/products",
+      "width": 1440,
+      "height": 960,
+      "sha256": "98d796e57ccd0bb72772b9641190413ba2b3fcaead6f1e57900637c55e4c3ba0",
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-product.jpg",
+      "url": "http://127.0.0.1:4173/forma/products/walnut-lounge-chair",
+      "width": 390,
+      "height": 844,
+      "sha256": "577e236d9f85ee78ca324381a54c9f852328e3e2051b2c51e1886a678efc146a",
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-product.jpg",
+      "url": "http://127.0.0.1:4173/forma/products/walnut-lounge-chair",
+      "width": 1440,
+      "height": 960,
+      "sha256": "1daf198a2b16aa2d5435ad6ce9eff8a25b4f365e94a71e3dddd8c8a4804bd1c1",
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-cart.jpg",
+      "url": "http://127.0.0.1:4173/forma/cart",
+      "width": 390,
+      "height": 844,
+      "sha256": "01bf591d2b1a82e5eb1c2c9ac2c77549e5e985c4ce6ba04218f52ea569677048",
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-cart.jpg",
+      "url": "http://127.0.0.1:4173/forma/cart",
+      "width": 1440,
+      "height": 960,
+      "sha256": "06eb9c9712eb8ce943ecadc0d55e9872b76d892240bc6ccc613c7a91e94a8a64",
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-checkout.jpg",
+      "url": "http://127.0.0.1:4173/forma/checkout",
+      "width": 390,
+      "height": 844,
+      "sha256": "992fc84507ca727287b41adc8387c828a4fdb732b1a53d8ce0a399f740526078",
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-checkout.jpg",
+      "url": "http://127.0.0.1:4173/forma/checkout",
+      "width": 1440,
+      "height": 960,
+      "sha256": "f616f0c663fd8b9ff7a697c1e12923084b2e5688cb32e7de60e0bc8c852f2e24",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "status": "PASS"
+}

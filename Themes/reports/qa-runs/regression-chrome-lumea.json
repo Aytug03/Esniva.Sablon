@@ -1,0 +1,194 @@
+{
+  "routes": {
+    "home": {
+      "url": "http://127.0.0.1:4173/lumea/",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "Işıltı ritüeli · Luméa",
+        "heading": "Işıltı ritüeli",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "products": {
+      "url": "http://127.0.0.1:4173/lumea/products",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "Ürünler · Luméa",
+        "heading": "Tüm ürünler",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "product": {
+      "url": "http://127.0.0.1:4173/lumea/products/rose-water-serum",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "Gül suyu serumu · Luméa",
+        "heading": "Gül suyu serumu",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "cart": {
+      "url": "http://127.0.0.1:4173/lumea/cart",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "cart · Luméa",
+        "heading": "Sepetim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "checkout": {
+      "url": "http://127.0.0.1:4173/lumea/checkout",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "checkout · Luméa",
+        "heading": "Ödeme",
+        "h1": 1,
+        "description": true
+      }
+    }
+  },
+  "checks": [
+    "navigate products/",
+    "navigate cart",
+    "cart item initial quantity 1",
+    "navigate checkout"
+  ],
+  "screens": [
+    {
+      "file": "mobile-home.jpg",
+      "url": "http://127.0.0.1:4173/lumea/",
+      "width": 390,
+      "height": 844,
+      "sha256": "8a737c3786122138cb7641d66d3a62c1b0a48e0526246a113d92542855294749",
+      "referenceSha256": "8a737c3786122138cb7641d66d3a62c1b0a48e0526246a113d92542855294749",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-home.jpg",
+      "url": "http://127.0.0.1:4173/lumea/",
+      "width": 1440,
+      "height": 960,
+      "sha256": "2b678b5d1c49ce319786e921f21e779545aae2cda946d24952bb6fa65c98f1ff",
+      "referenceSha256": "2b678b5d1c49ce319786e921f21e779545aae2cda946d24952bb6fa65c98f1ff",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-products.jpg",
+      "url": "http://127.0.0.1:4173/lumea/products",
+      "width": 390,
+      "height": 844,
+      "sha256": "69da628f3c6dd5bc347849d961600c00cca37088aa0ed409f718ef0bc9eeab79",
+      "referenceSha256": "69da628f3c6dd5bc347849d961600c00cca37088aa0ed409f718ef0bc9eeab79",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-products.jpg",
+      "url": "http://127.0.0.1:4173/lumea/products",
+      "width": 1440,
+      "height": 960,
+      "sha256": "2ac95e48328ba8319b3f44a42fabdeb6c036042c8b6c37779d922e42d8d7776e",
+      "referenceSha256": "2ac95e48328ba8319b3f44a42fabdeb6c036042c8b6c37779d922e42d8d7776e",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-product.jpg",
+      "url": "http://127.0.0.1:4173/lumea/products/rose-water-serum",
+      "width": 390,
+      "height": 844,
+      "sha256": "c852af946c2b69c1f1f69e5738a6b6c93d0d0981f2dbed6dccb1b7a539f66916",
+      "referenceSha256": "c852af946c2b69c1f1f69e5738a6b6c93d0d0981f2dbed6dccb1b7a539f66916",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-product.jpg",
+      "url": "http://127.0.0.1:4173/lumea/products/rose-water-serum",
+      "width": 1440,
+      "height": 960,
+      "sha256": "4700fbb18c27f96a92d67f46bdac37ee3abbb3cec17587d647391d7eed264ab5",
+      "referenceSha256": "4700fbb18c27f96a92d67f46bdac37ee3abbb3cec17587d647391d7eed264ab5",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-cart.jpg",
+      "url": "http://127.0.0.1:4173/lumea/cart",
+      "width": 390,
+      "height": 844,
+      "sha256": "ad114f14aeba76e2a2a81fba648ce1f5325e80163a7966a3c376fb4538679107",
+      "referenceSha256": "ad114f14aeba76e2a2a81fba648ce1f5325e80163a7966a3c376fb4538679107",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-cart.jpg",
+      "url": "http://127.0.0.1:4173/lumea/cart",
+      "width": 1440,
+      "height": 960,
+      "sha256": "3e8e2a061b60e9ad2ad47250779076922badba94e518b8b1ce8eb299bb349fb9",
+      "referenceSha256": "3e8e2a061b60e9ad2ad47250779076922badba94e518b8b1ce8eb299bb349fb9",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-checkout.jpg",
+      "url": "http://127.0.0.1:4173/lumea/checkout",
+      "width": 390,
+      "height": 844,
+      "sha256": "ab911f405d1d12caa85c5b23586b750e59002a41826e8b83af0b0410d4e836aa",
+      "referenceSha256": "ab911f405d1d12caa85c5b23586b750e59002a41826e8b83af0b0410d4e836aa",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-checkout.jpg",
+      "url": "http://127.0.0.1:4173/lumea/checkout",
+      "width": 1440,
+      "height": 960,
+      "sha256": "5eb9311f90d993bdab2b2d882a1bbe61e5a4b3bb93196b12be266aa93fd90b94",
+      "referenceSha256": "e9bd3b82dfe1872e39e8581080219399c34e3a560b35a408a0ec6d28d2dc2703",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "status": "PASS"
+}

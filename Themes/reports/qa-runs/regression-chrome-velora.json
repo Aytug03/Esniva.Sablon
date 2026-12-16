@@ -1,0 +1,194 @@
+{
+  "routes": {
+    "home": {
+      "url": "http://127.0.0.1:4173/velora/",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "Işığın izi · VELORA",
+        "heading": "Işığın izi",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "products": {
+      "url": "http://127.0.0.1:4173/velora/products",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "Ürünler · VELORA",
+        "heading": "Tüm ürünler",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "product": {
+      "url": "http://127.0.0.1:4173/velora/products/solitaire-gold-ring",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "Altın tektaş · VELORA",
+        "heading": "Altın tektaş",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "cart": {
+      "url": "http://127.0.0.1:4173/velora/cart",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "cart · VELORA",
+        "heading": "Sepetim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "checkout": {
+      "url": "http://127.0.0.1:4173/velora/checkout",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "checkout · VELORA",
+        "heading": "Ödeme",
+        "h1": 1,
+        "description": true
+      }
+    }
+  },
+  "checks": [
+    "navigate products/",
+    "navigate cart",
+    "cart item initial quantity 1",
+    "navigate checkout"
+  ],
+  "screens": [
+    {
+      "file": "mobile-home.jpg",
+      "url": "http://127.0.0.1:4173/velora/",
+      "width": 390,
+      "height": 844,
+      "sha256": "99b32b26b9f17114292336a18eebcabd7677d166cce8b4184a115d04a9badcd7",
+      "referenceSha256": "99b32b26b9f17114292336a18eebcabd7677d166cce8b4184a115d04a9badcd7",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-home.jpg",
+      "url": "http://127.0.0.1:4173/velora/",
+      "width": 1440,
+      "height": 960,
+      "sha256": "38caf7e707833839da107d01072eb69e6d4f0a1d821dec97e29e58f9a1faa387",
+      "referenceSha256": "38caf7e707833839da107d01072eb69e6d4f0a1d821dec97e29e58f9a1faa387",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-products.jpg",
+      "url": "http://127.0.0.1:4173/velora/products",
+      "width": 390,
+      "height": 844,
+      "sha256": "c241274f5e59221cf2e757c8b5e99353ebd4b3a563e1db1023c9d7683c321a4f",
+      "referenceSha256": "1e3d77bc5eb3cf7aa58a03e4d01d2b6eb322196aeb784af9e31609900f8a2534",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-products.jpg",
+      "url": "http://127.0.0.1:4173/velora/products",
+      "width": 1440,
+      "height": 960,
+      "sha256": "6ee6f9553f8c78b63795a955cb47e3e620255e51c8171c2ef3a17259d33f1f0a",
+      "referenceSha256": "cc5f350d8018be7f035a363611b8c56b5632cf71912a384cc8eeb1248bb570d6",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-product.jpg",
+      "url": "http://127.0.0.1:4173/velora/products/solitaire-gold-ring",
+      "width": 390,
+      "height": 844,
+      "sha256": "2b2e1d5561fe1a2b9b2c9572f5d8bbb81ef9a032650011c782f9f21bc62c5890",
+      "referenceSha256": "2b2e1d5561fe1a2b9b2c9572f5d8bbb81ef9a032650011c782f9f21bc62c5890",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-product.jpg",
+      "url": "http://127.0.0.1:4173/velora/products/solitaire-gold-ring",
+      "width": 1440,
+      "height": 960,
+      "sha256": "d08cbf7ea362156f6b84c722ded1e3cc2e6158813084322af9afe3c242c1dc29",
+      "referenceSha256": "2ce5f3f79b466d844554af8e46bdce0cb17af3c63907faa10108bceb47f15e6f",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-cart.jpg",
+      "url": "http://127.0.0.1:4173/velora/cart",
+      "width": 390,
+      "height": 844,
+      "sha256": "4aec05a1b8a2d9bf39f319a227a12b3589b8fec219fd0921436acc281e37c620",
+      "referenceSha256": "4aec05a1b8a2d9bf39f319a227a12b3589b8fec219fd0921436acc281e37c620",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-cart.jpg",
+      "url": "http://127.0.0.1:4173/velora/cart",
+      "width": 1440,
+      "height": 960,
+      "sha256": "735f8cc6b65535129806dcb8cfca225ce6d18d4717812ab59fc9178ec2031310",
+      "referenceSha256": "ec1ed89566eb191929f3c169e9ad478b8d96138251bf0a6d93faf17034d21b8b",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-checkout.jpg",
+      "url": "http://127.0.0.1:4173/velora/checkout",
+      "width": 390,
+      "height": 844,
+      "sha256": "403d31f3b0cdca199691f09cbe4febd7f6acc6ccf877e0d1ed6b0c5006c812fe",
+      "referenceSha256": "403d31f3b0cdca199691f09cbe4febd7f6acc6ccf877e0d1ed6b0c5006c812fe",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-checkout.jpg",
+      "url": "http://127.0.0.1:4173/velora/checkout",
+      "width": 1440,
+      "height": 960,
+      "sha256": "58c5d92e5541bf3d8b1653fa4ed90deded1c71083cb0581dc3b7e9a53a2757c6",
+      "referenceSha256": "58c5d92e5541bf3d8b1653fa4ed90deded1c71083cb0581dc3b7e9a53a2757c6",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "status": "PASS"
+}

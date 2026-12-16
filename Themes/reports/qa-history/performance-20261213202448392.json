@@ -1,0 +1,242 @@
+{
+  "run": "performance",
+  "date": "2026-12-13T20:24:48.392Z",
+  "base": "http://127.0.0.1:4173",
+  "status": "FAIL",
+  "themes": {
+    "aurel": {
+      "mobile": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 96,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 58
+        },
+        "metrics": {
+          "lcp": 2668.966775000001,
+          "cls": 0,
+          "tbt": 61.5,
+          "fcp": 917.6953000000001,
+          "speedIndex": 2212.762663928043
+        },
+        "misses": [
+          "seo",
+          "lcp"
+        ],
+        "findings": {
+          "performance": [
+            "largest-contentful-paint",
+            "speed-index"
+          ],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable",
+            "robots-txt"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:24:52.131Z",
+        "url": "http://127.0.0.1:4173/aurel/",
+        "file": "reports/qa-lhr/20261213202448392/aurel-mobile.json.gz"
+      },
+      "desktop": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 58
+        },
+        "metrics": {
+          "lcp": 432.717,
+          "cls": 0.0005089048122371541,
+          "tbt": 0,
+          "fcp": 252.71699999999998,
+          "speedIndex": 267.15886269326177
+        },
+        "misses": [
+          "seo"
+        ],
+        "findings": {
+          "performance": [],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable",
+            "robots-txt"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:25:00.187Z",
+        "url": "http://127.0.0.1:4173/aurel/",
+        "file": "reports/qa-lhr/20261213202448392/aurel-desktop.json.gz"
+      },
+      "status": "FAIL"
+    },
+    "voltex": {
+      "mobile": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 98,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 58
+        },
+        "metrics": {
+          "lcp": 2486.7425000000003,
+          "cls": 0.000241324837235098,
+          "tbt": 20.5,
+          "fcp": 911.7425000000001,
+          "speedIndex": 911.7425000000001
+        },
+        "misses": [
+          "seo"
+        ],
+        "findings": {
+          "performance": [
+            "largest-contentful-paint"
+          ],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable",
+            "robots-txt"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:25:06.831Z",
+        "url": "http://127.0.0.1:4173/voltex/",
+        "file": "reports/qa-lhr/20261213202448392/voltex-mobile.json.gz"
+      },
+      "desktop": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 58
+        },
+        "metrics": {
+          "lcp": 584.3550999999999,
+          "cls": 0.0006309126463961645,
+          "tbt": 0,
+          "fcp": 252.90339999999998,
+          "speedIndex": 268.658487165331
+        },
+        "misses": [
+          "seo"
+        ],
+        "findings": {
+          "performance": [],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable",
+            "robots-txt"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:25:13.321Z",
+        "url": "http://127.0.0.1:4173/voltex/",
+        "file": "reports/qa-lhr/20261213202448392/voltex-desktop.json.gz"
+      },
+      "status": "FAIL"
+    },
+    "forma": {
+      "mobile": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 89,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 58
+        },
+        "metrics": {
+          "lcp": 3760.7879000000007,
+          "cls": 0.0007924797156555275,
+          "tbt": 9,
+          "fcp": 910.7879,
+          "speedIndex": 910.7879
+        },
+        "misses": [
+          "performance",
+          "seo",
+          "lcp"
+        ],
+        "findings": {
+          "performance": [
+            "largest-contentful-paint"
+          ],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable",
+            "robots-txt"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:25:20.122Z",
+        "url": "http://127.0.0.1:4173/forma/",
+        "file": "reports/qa-lhr/20261213202448392/forma-mobile.json.gz"
+      },
+      "desktop": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 58
+        },
+        "metrics": {
+          "lcp": 672.9467999999998,
+          "cls": 0.0006133866665890682,
+          "tbt": 0,
+          "fcp": 252.9468,
+          "speedIndex": 252.9468
+        },
+        "misses": [
+          "seo"
+        ],
+        "findings": {
+          "performance": [
+            "largest-contentful-paint"
+          ],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable",
+            "robots-txt"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:25:26.201Z",
+        "url": "http://127.0.0.1:4173/forma/",
+        "file": "reports/qa-lhr/20261213202448392/forma-desktop.json.gz"
+      },
+      "status": "FAIL"
+    }
+  },
+  "targets": {
+    "categoryMinimum": 95,
+    "lcpMaxMs": 2500,
+    "clsMax": 0.1
+  },
+  "field": {
+    "status": "NOT_RUN",
+    "reason": "No production real-user monitoring. TBT is not INP."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "mode": "desktop",
+  "date": "2026-12-14T00:13:29.556Z",
+  "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 66
+  },
+  "lcpMs": 648.312375,
+  "cls": 0.0003635559495665878,
+  "fail": [
+    "is-crawlable",
+    "bf-cache",
+    "network-dependency-tree-insight"
+  ]
+}

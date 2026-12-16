@@ -1,0 +1,82 @@
+{
+  "aurel": {
+    "performance": 99,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66,
+    "lcp": 2.272,
+    "cls": 0.0001
+  },
+  "voltex": {
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66,
+    "lcp": 1.209,
+    "cls": 0.0002
+  },
+  "forma": {
+    "performance": 99,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66,
+    "lcp": 1.656,
+    "cls": 0.0008
+  },
+  "lumea": {
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66,
+    "lcp": 1.66,
+    "cls": 0.0016
+  },
+  "verdant": {
+    "performance": 98,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66,
+    "lcp": 2.416,
+    "cls": 0.0001
+  },
+  "velora": {
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66,
+    "lcp": 1.286,
+    "cls": 0.0004
+  },
+  "stride": {
+    "performance": 97,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66,
+    "lcp": 2.576,
+    "cls": 0.0036
+  },
+  "little-bloom": {
+    "performance": 99,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66,
+    "lcp": 2.206,
+    "cls": 0.0015
+  },
+  "nexora": {
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66,
+    "lcp": 1.285,
+    "cls": 0.0001
+  },
+  "axiom": {
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66,
+    "lcp": 1.356,
+    "cls": 0.0001
+  }
+}

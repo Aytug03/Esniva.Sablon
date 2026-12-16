@@ -1,0 +1,2 @@
+import {chromium} from 'playwright';import './scripts/server.ts';const b=await chromium.launch({channel:'chrome'});try{let p=await b.newPage({viewport:{width:1440,height:900}});p.on('pageerror',console.log);await p.goto('http://127.0.0.1:4392');await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(420);await p.screenshot({path:'previews/home.jpg'});await p.setViewportSize({width:390,height:844});await p.screenshot({path:'previews/mobile.jpg'})}finally{await b.close();process.exit()}
+

@@ -1,0 +1,141 @@
+.shop[data-id="little-bloom"] {
+  .logo {
+    font-weight: 950;
+    font-size: 36px;
+  }
+  .logo svg {
+    color: #ab552f;
+    stroke-width: 2.5;
+  }
+  .primary {
+    font-size: 16px;
+    font-weight: 750;
+  }
+  .hero {
+    background: #deedfa;
+    width: min(94%, 1500px);
+    margin: 20px auto;
+    border-radius: 36px;
+    padding: 3% 5%;
+    gap: 18px;
+    grid-template-columns: 1fr 45%;
+  }
+  .bunny {
+    position: relative;
+  }
+  .bunny picture {
+    height: clamp(340px, 32vw, 580px);
+    border-radius: 50% 42% 47% 38%;
+    overflow: hidden;
+  }
+  .bunny span {
+    position: absolute;
+    left: -6%;
+    top: 8%;
+    font-size: 100px;
+    line-height: 1;
+    color: #fdba68;
+  }
+  .pitch {
+    padding: 20px;
+  }
+  .pitch h1 {
+    font-size: clamp(50px, 6.3vw, 100px);
+    font-weight: 900;
+  }
+  .ages {
+    grid-column: 1/-1;
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .ages a {
+    padding: 12px 25px;
+    font-weight: 800;
+    background: white;
+    border-radius: 30px;
+  }
+  .ages a:nth-child(even) {
+    background: #ffe3b7;
+  }
+  .item-info {
+    padding: 12px 10px 55px;
+  }
+  .item-info h3 {
+    font-weight: 800;
+  }
+  .cats picture {
+    border-radius: 50%;
+  }
+  @media (max-width: 760px) {
+    .hero {
+      grid-template-columns: 1fr;
+      padding: 20px;
+      margin-block: 12px;
+      border-radius: 24px;
+    }
+    .bunny {
+      grid-row: 1;
+    }
+    .bunny picture {
+      height: 64vw;
+      min-height: 220px;
+    }
+    .bunny span {
+      font-size: 62px;
+      left: 0;
+    }
+    .pitch {
+      padding: 0;
+      text-align: center;
+    }
+    .pitch h1 {
+      font-size: 40px;
+    }
+    .pitch p {
+      display: none;
+    }
+    .ages {
+      gap: 6px;
+    }
+    .ages a {
+      padding: 10px 12px;
+      font-size: 13px;
+    }
+  }
+}
+.shop[data-id="little-bloom"] {
+  .buy .price {
+    font-weight: 850;
+  }
+  .buy .eyebrow {
+    display: inline-block;
+    background: #ffdcaa;
+    color: #294333;
+    border-radius: 28px;
+    padding: 6px 14px;
+  }
+  .thumbs {
+    justify-content: center;
+  }
+  .thumbs button,
+  .thumbs img {
+    border-radius: 16px;
+  }
+  .filter-set {
+    background: #e7f1fa;
+    padding: 10px 18px;
+    border-radius: 18px;
+    color: #214239;
+  }
+  .buy details {
+    padding: 12px;
+    background: var(--soft);
+    border-radius: 16px;
+    border: 0;
+  }
+  .buy h1 {
+    font-weight: 900;
+  }
+}

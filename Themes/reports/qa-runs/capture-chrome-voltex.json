@@ -1,0 +1,916 @@
+{
+  "routes": {
+    "404": {
+      "url": "http://127.0.0.1:4173/voltex/404",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "404 · Voltex",
+        "heading": "404 · Sayfa bulunamadı",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "home": {
+      "url": "http://127.0.0.1:4173/voltex/",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "mobile": {
+          "passedRules": 26,
+          "review": [
+            "color-contrast"
+          ],
+          "violations": []
+        },
+        "desktop": {
+          "passedRules": 26,
+          "review": [
+            "color-contrast"
+          ],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Sessizliğin gücü · Voltex",
+        "heading": "Sessizliğin gücü",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "products": {
+      "url": "http://127.0.0.1:4173/voltex/products",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "mobile": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        },
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Ürünler · Voltex",
+        "heading": "Tüm ürünler",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "product": {
+      "url": "http://127.0.0.1:4173/voltex/products/pulse-x1-over-ear-headphones",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "mobile": {
+          "passedRules": 30,
+          "review": [],
+          "violations": []
+        },
+        "desktop": {
+          "passedRules": 31,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Pulse X1 kulak üstü · Voltex",
+        "heading": "Pulse X1 kulak üstü",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "cart": {
+      "url": "http://127.0.0.1:4173/voltex/cart",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "mobile": {
+          "passedRules": 29,
+          "review": [],
+          "violations": []
+        },
+        "desktop": {
+          "passedRules": 30,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "cart · Voltex",
+        "heading": "Sepetim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "checkout": {
+      "url": "http://127.0.0.1:4173/voltex/checkout",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "mobile": {
+          "passedRules": 31,
+          "review": [],
+          "violations": []
+        },
+        "desktop": {
+          "passedRules": 31,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "checkout · Voltex",
+        "heading": "Ödeme",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "categories/0": {
+      "url": "http://127.0.0.1:4173/voltex/categories/0",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Kulaklık · Voltex",
+        "heading": "Kulaklık",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "collections/0": {
+      "url": "http://127.0.0.1:4173/voltex/collections/0",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Ses stüdyosu · Voltex",
+        "heading": "Ses stüdyosu",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "products?search=a": {
+      "url": "http://127.0.0.1:4173/voltex/products?search=a",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Ürünler · Voltex",
+        "heading": "Arama · a",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "order-confirmation": {
+      "url": "http://127.0.0.1:4173/voltex/order-confirmation",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 30,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "order-confirmation · Voltex",
+        "heading": "Sipariş onayı",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "login": {
+      "url": "http://127.0.0.1:4173/voltex/login",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "login · Voltex",
+        "heading": "Giriş yap",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "register": {
+      "url": "http://127.0.0.1:4173/voltex/register",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "register · Voltex",
+        "heading": "Hesap oluştur",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "forgot-password": {
+      "url": "http://127.0.0.1:4173/voltex/forgot-password",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "forgot-password · Voltex",
+        "heading": "Şifremi unuttum",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "account": {
+      "url": "http://127.0.0.1:4173/voltex/account",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "account · Voltex",
+        "heading": "Hesabım",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "orders": {
+      "url": "http://127.0.0.1:4173/voltex/orders",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 28,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "orders · Voltex",
+        "heading": "Siparişlerim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "orders/123": {
+      "url": "http://127.0.0.1:4173/voltex/orders/123",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 30,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "orders · Voltex",
+        "heading": "Sipariş detayı",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "addresses": {
+      "url": "http://127.0.0.1:4173/voltex/addresses",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "addresses · Voltex",
+        "heading": "Adreslerim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "wishlist": {
+      "url": "http://127.0.0.1:4173/voltex/wishlist",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "wishlist · Voltex",
+        "heading": "Favorileriniz boş",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "about": {
+      "url": "http://127.0.0.1:4173/voltex/about",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 26,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "about · Voltex",
+        "heading": "Hakkımızda",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "contact": {
+      "url": "http://127.0.0.1:4173/voltex/contact",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 26,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "contact · Voltex",
+        "heading": "İletişim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "faq": {
+      "url": "http://127.0.0.1:4173/voltex/faq",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 26,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "faq · Voltex",
+        "heading": "Sık sorulan sorular",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "blog": {
+      "url": "http://127.0.0.1:4173/voltex/blog",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 26,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "blog · Voltex",
+        "heading": "Yazılar",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "blog/0": {
+      "url": "http://127.0.0.1:4173/voltex/blog/0",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 26,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Kulaklıkta ilk dinleme · Voltex",
+        "heading": "Kulaklıkta ilk dinleme",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "privacy": {
+      "url": "http://127.0.0.1:4173/voltex/privacy",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "privacy · Voltex",
+        "heading": "Gizlilik politikası",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "terms": {
+      "url": "http://127.0.0.1:4173/voltex/terms",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "terms · Voltex",
+        "heading": "Kullanım koşulları",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "shipping": {
+      "url": "http://127.0.0.1:4173/voltex/shipping",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "shipping · Voltex",
+        "heading": "Teslimat ve iade",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "empty": {
+      "url": "http://127.0.0.1:4173/voltex/empty",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "empty · Voltex",
+        "heading": "Burada henüz ürün yok",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "maintenance": {
+      "url": "http://127.0.0.1:4173/voltex/maintenance",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "maintenance · Voltex",
+        "heading": "Kısa bir ara",
+        "h1": 1,
+        "description": true
+      }
+    }
+  },
+  "checks": [
+    "320px drawer and Escape",
+    "navigate products/",
+    "navigate cart",
+    "cart item initial quantity 1",
+    "cart quantities 1/2/1",
+    "navigate checkout",
+    "navigate order-confirmation",
+    "demo order submitted",
+    "pagination",
+    "mobile filter",
+    "navigate wishlist",
+    "wishlist",
+    "language and currency controls"
+  ],
+  "screens": [
+    {
+      "file": "mobile-home.jpg",
+      "url": "http://127.0.0.1:4173/voltex/",
+      "width": 390,
+      "height": 844,
+      "sha256": "46457521e0ba21c80e3ddf119f74c4639017f4c4e74eea173477cb6102e12975",
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-home.jpg",
+      "url": "http://127.0.0.1:4173/voltex/",
+      "width": 1440,
+      "height": 960,
+      "sha256": "bc1eb395429a0559d7d1caf8e524844900ac2d6f0f319840268111f6b11d5c07",
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-products.jpg",
+      "url": "http://127.0.0.1:4173/voltex/products",
+      "width": 390,
+      "height": 844,
+      "sha256": "9841d103439d1acd471dac5ddc3f21ea8f529dd8dfa5c8813c81b7f7b174bed1",
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-products.jpg",
+      "url": "http://127.0.0.1:4173/voltex/products",
+      "width": 1440,
+      "height": 960,
+      "sha256": "fc8f039f5308a3f371bd3de117223e104a50726aaa6acd4536395aa45215a8c4",
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-product.jpg",
+      "url": "http://127.0.0.1:4173/voltex/products/pulse-x1-over-ear-headphones",
+      "width": 390,
+      "height": 844,
+      "sha256": "8fbb3f9b7ceef94f2fb5375f61ff870beab4d6968160c74201fa5a82c3a3fff6",
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-product.jpg",
+      "url": "http://127.0.0.1:4173/voltex/products/pulse-x1-over-ear-headphones",
+      "width": 1440,
+      "height": 960,
+      "sha256": "1b02500b1117d0da6fa81cd81e2c717da6b4e71417864b53c77d021907d868ad",
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-cart.jpg",
+      "url": "http://127.0.0.1:4173/voltex/cart",
+      "width": 390,
+      "height": 844,
+      "sha256": "eeb36975bbef1794b3b05603b5ae553c71b3aca8d486b4a34196722ae3232df9",
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-cart.jpg",
+      "url": "http://127.0.0.1:4173/voltex/cart",
+      "width": 1440,
+      "height": 960,
+      "sha256": "f65d33e6ef7e8264e6efe27fabb0e23c2de007281eacf26477a71d8a2c6169f9",
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-checkout.jpg",
+      "url": "http://127.0.0.1:4173/voltex/checkout",
+      "width": 390,
+      "height": 844,
+      "sha256": "acb6b33e93055f0930035785ad7cdee691a985ab473d64bd27700222a2324144",
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-checkout.jpg",
+      "url": "http://127.0.0.1:4173/voltex/checkout",
+      "width": 1440,
+      "height": 960,
+      "sha256": "33d55ed48666270a10fbfceee6338897e674b8c2a2b84254546dd0394434884f",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "status": "PASS"
+}

@@ -1,0 +1,25 @@
+✔ localized route parity (1.2969ms)
+✔ Istanbul midnight (1.4394ms)
+✔ form demo (0.4132ms)
+✔ form contact (0.1097ms)
+✔ form partners (0.1036ms)
+✔ form newsletter (0.0675ms)
+✔ theme aurel (3.8439ms)
+✔ theme voltex (3.3765ms)
+✔ theme forma (1.732ms)
+✔ theme lumea (1.7531ms)
+✔ theme verdant (2.7118ms)
+✔ theme velora (1.4357ms)
+✔ theme stride (1.275ms)
+✔ theme little-bloom (1.4993ms)
+✔ theme nexora (1.3371ms)
+✔ theme axiom (1.2444ms)
+✔ lockfile integrity metadata (0.8648ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 188.1107

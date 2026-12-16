@@ -1,0 +1,737 @@
+{
+  "run": "performance",
+  "date": "2026-12-13T20:28:18.162Z",
+  "base": "http://127.0.0.1:4173",
+  "status": "FAIL",
+  "themes": {
+    "aurel": {
+      "mobile": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 99,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 66
+        },
+        "metrics": {
+          "lcp": 2272.45275,
+          "cls": 0.00006334221540414736,
+          "tbt": 27,
+          "fcp": 908.9811,
+          "speedIndex": 1389.1785477244891
+        },
+        "misses": [
+          "seo"
+        ],
+        "findings": {
+          "performance": [
+            "largest-contentful-paint"
+          ],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:28:20.614Z",
+        "url": "http://127.0.0.1:4173/aurel/",
+        "file": "reports/qa-lhr/20261213202818162/aurel-mobile.json.gz"
+      },
+      "desktop": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 66
+        },
+        "metrics": {
+          "lcp": 431.02570000000003,
+          "cls": 0.0005087464909091941,
+          "tbt": 0,
+          "fcp": 251.02570000000003,
+          "speedIndex": 261.6040267822654
+        },
+        "misses": [
+          "seo"
+        ],
+        "findings": {
+          "performance": [],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:28:27.075Z",
+        "url": "http://127.0.0.1:4173/aurel/",
+        "file": "reports/qa-lhr/20261213202818162/aurel-desktop.json.gz"
+      },
+      "status": "FAIL"
+    },
+    "voltex": {
+      "mobile": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 66
+        },
+        "metrics": {
+          "lcp": 1208.5504999999998,
+          "cls": 0.000241324837235098,
+          "tbt": 21,
+          "fcp": 908.5505,
+          "speedIndex": 908.5505
+        },
+        "misses": [
+          "seo"
+        ],
+        "findings": {
+          "performance": [],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:28:33.395Z",
+        "url": "http://127.0.0.1:4173/voltex/",
+        "file": "reports/qa-lhr/20261213202818162/voltex-mobile.json.gz"
+      },
+      "desktop": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 66
+        },
+        "metrics": {
+          "lcp": 577.66985,
+          "cls": 0.0006314698068962924,
+          "tbt": 0,
+          "fcp": 248.7799,
+          "speedIndex": 304.9936135449942
+        },
+        "misses": [
+          "seo"
+        ],
+        "findings": {
+          "performance": [],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:28:39.741Z",
+        "url": "http://127.0.0.1:4173/voltex/",
+        "file": "reports/qa-lhr/20261213202818162/voltex-desktop.json.gz"
+      },
+      "status": "FAIL"
+    },
+    "forma": {
+      "mobile": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 99,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 66
+        },
+        "metrics": {
+          "lcp": 1656.1010999999999,
+          "cls": 0.0008023448816021159,
+          "tbt": 80,
+          "fcp": 906.1011000000001,
+          "speedIndex": 1172.217809957259
+        },
+        "misses": [
+          "seo"
+        ],
+        "findings": {
+          "performance": [
+            "largest-contentful-paint",
+            "total-blocking-time"
+          ],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:28:46.254Z",
+        "url": "http://127.0.0.1:4173/forma/",
+        "file": "reports/qa-lhr/20261213202818162/forma-mobile.json.gz"
+      },
+      "desktop": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 66
+        },
+        "metrics": {
+          "lcp": 751.3929000000003,
+          "cls": 0.0006133866665890682,
+          "tbt": 0,
+          "fcp": 251.3929,
+          "speedIndex": 251.3929
+        },
+        "misses": [
+          "seo"
+        ],
+        "findings": {
+          "performance": [
+            "largest-contentful-paint"
+          ],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:28:52.533Z",
+        "url": "http://127.0.0.1:4173/forma/",
+        "file": "reports/qa-lhr/20261213202818162/forma-desktop.json.gz"
+      },
+      "status": "FAIL"
+    },
+    "lumea": {
+      "mobile": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 66
+        },
+        "metrics": {
+          "lcp": 1659.5483,
+          "cls": 0.00157053469865507,
+          "tbt": 25,
+          "fcp": 909.5482999999999,
+          "speedIndex": 909.5482999999999
+        },
+        "misses": [
+          "seo"
+        ],
+        "findings": {
+          "performance": [
+            "largest-contentful-paint"
+          ],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:28:58.849Z",
+        "url": "http://127.0.0.1:4173/lumea/",
+        "file": "reports/qa-lhr/20261213202818162/lumea-mobile.json.gz"
+      },
+      "desktop": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 66
+        },
+        "metrics": {
+          "lcp": 587.2255,
+          "cls": 0.0013714248479294497,
+          "tbt": 0,
+          "fcp": 247.2255,
+          "speedIndex": 247.2255
+        },
+        "misses": [
+          "seo"
+        ],
+        "findings": {
+          "performance": [],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:29:05.081Z",
+        "url": "http://127.0.0.1:4173/lumea/",
+        "file": "reports/qa-lhr/20261213202818162/lumea-desktop.json.gz"
+      },
+      "status": "FAIL"
+    },
+    "verdant": {
+      "mobile": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 98,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 66
+        },
+        "metrics": {
+          "lcp": 2416.12065,
+          "cls": 0.0001068269979065543,
+          "tbt": 14.5,
+          "fcp": 909.2118,
+          "speedIndex": 909.2118
+        },
+        "misses": [
+          "seo"
+        ],
+        "findings": {
+          "performance": [
+            "largest-contentful-paint"
+          ],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:29:11.222Z",
+        "url": "http://127.0.0.1:4173/verdant/",
+        "file": "reports/qa-lhr/20261213202818162/verdant-mobile.json.gz"
+      },
+      "desktop": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 99,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 66
+        },
+        "metrics": {
+          "lcp": 931.8495,
+          "cls": 0.02696045798223772,
+          "tbt": 0,
+          "fcp": 251.84949999999998,
+          "speedIndex": 251.84949999999998
+        },
+        "misses": [
+          "seo"
+        ],
+        "findings": {
+          "performance": [
+            "largest-contentful-paint"
+          ],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:29:17.498Z",
+        "url": "http://127.0.0.1:4173/verdant/",
+        "file": "reports/qa-lhr/20261213202818162/verdant-desktop.json.gz"
+      },
+      "status": "FAIL"
+    },
+    "velora": {
+      "mobile": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 66
+        },
+        "metrics": {
+          "lcp": 1286.4466,
+          "cls": 0.00041819546522020454,
+          "tbt": 14.5,
+          "fcp": 911.4466,
+          "speedIndex": 911.4466
+        },
+        "misses": [
+          "seo"
+        ],
+        "findings": {
+          "performance": [],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:29:24.043Z",
+        "url": "http://127.0.0.1:4173/velora/",
+        "file": "reports/qa-lhr/20261213202818162/velora-mobile.json.gz"
+      },
+      "desktop": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 66
+        },
+        "metrics": {
+          "lcp": 506.1857,
+          "cls": 0.0003424670516295224,
+          "tbt": 0,
+          "fcp": 365.6857,
+          "speedIndex": 365.6857
+        },
+        "misses": [
+          "seo"
+        ],
+        "findings": {
+          "performance": [],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:29:30.274Z",
+        "url": "http://127.0.0.1:4173/velora/",
+        "file": "reports/qa-lhr/20261213202818162/velora-desktop.json.gz"
+      },
+      "status": "FAIL"
+    },
+    "stride": {
+      "mobile": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 93,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 66
+        },
+        "metrics": {
+          "lcp": 2583.7533,
+          "cls": 0.1170421619564151,
+          "tbt": 23,
+          "fcp": 909.5021999999999,
+          "speedIndex": 1338.975572745902
+        },
+        "misses": [
+          "performance",
+          "seo",
+          "lcp",
+          "cls"
+        ],
+        "findings": {
+          "performance": [
+            "largest-contentful-paint",
+            "cumulative-layout-shift"
+          ],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:30:44.477Z",
+        "url": "http://127.0.0.1:4173/stride/",
+        "file": "reports/qa-lhr-subset/20261213203041953/stride-mobile.json.gz"
+      },
+      "desktop": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 66
+        },
+        "metrics": {
+          "lcp": 629.9757999999999,
+          "cls": 0.01346941558379542,
+          "tbt": 0,
+          "fcp": 249.9758,
+          "speedIndex": 332.6192569260397
+        },
+        "misses": [
+          "seo"
+        ],
+        "findings": {
+          "performance": [
+            "largest-contentful-paint"
+          ],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:30:51.715Z",
+        "url": "http://127.0.0.1:4173/stride/",
+        "file": "reports/qa-lhr-subset/20261213203041953/stride-desktop.json.gz"
+      },
+      "status": "FAIL",
+      "retested": "2026-12-13T20:30:41.953Z"
+    },
+    "little-bloom": {
+      "mobile": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 99,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 66
+        },
+        "metrics": {
+          "lcp": 2205.5445,
+          "cls": 0.001506540236709622,
+          "tbt": 12,
+          "fcp": 910.0445,
+          "speedIndex": 910.0445
+        },
+        "misses": [
+          "seo"
+        ],
+        "findings": {
+          "performance": [
+            "largest-contentful-paint"
+          ],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:29:49.290Z",
+        "url": "http://127.0.0.1:4173/little-bloom/",
+        "file": "reports/qa-lhr/20261213202818162/little-bloom-mobile.json.gz"
+      },
+      "desktop": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 66
+        },
+        "metrics": {
+          "lcp": 690.1741,
+          "cls": 0.006714754034969437,
+          "tbt": 0,
+          "fcp": 250.1741,
+          "speedIndex": 327.0608790468224
+        },
+        "misses": [
+          "seo"
+        ],
+        "findings": {
+          "performance": [
+            "largest-contentful-paint"
+          ],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:29:55.446Z",
+        "url": "http://127.0.0.1:4173/little-bloom/",
+        "file": "reports/qa-lhr/20261213202818162/little-bloom-desktop.json.gz"
+      },
+      "status": "FAIL"
+    },
+    "nexora": {
+      "mobile": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 66
+        },
+        "metrics": {
+          "lcp": 1285.2197999999999,
+          "cls": 0.00009056131632521671,
+          "tbt": 34,
+          "fcp": 910.2198000000001,
+          "speedIndex": 1383.5376799936914
+        },
+        "misses": [
+          "seo"
+        ],
+        "findings": {
+          "performance": [],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:30:01.605Z",
+        "url": "http://127.0.0.1:4173/nexora/",
+        "file": "reports/qa-lhr/20261213202818162/nexora-mobile.json.gz"
+      },
+      "desktop": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 66
+        },
+        "metrics": {
+          "lcp": 477.63390000000004,
+          "cls": 0.0008789417673730213,
+          "tbt": 0,
+          "fcp": 257.6339,
+          "speedIndex": 312.9040452362299
+        },
+        "misses": [
+          "seo"
+        ],
+        "findings": {
+          "performance": [],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:30:07.973Z",
+        "url": "http://127.0.0.1:4173/nexora/",
+        "file": "reports/qa-lhr/20261213202818162/nexora-desktop.json.gz"
+      },
+      "status": "FAIL"
+    },
+    "axiom": {
+      "mobile": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 66
+        },
+        "metrics": {
+          "lcp": 1356.0384,
+          "cls": 0.0001176200572072882,
+          "tbt": 84.5,
+          "fcp": 906.0383999999999,
+          "speedIndex": 1215.9762424667301
+        },
+        "misses": [
+          "seo"
+        ],
+        "findings": {
+          "performance": [
+            "total-blocking-time"
+          ],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:30:14.589Z",
+        "url": "http://127.0.0.1:4173/axiom/",
+        "file": "reports/qa-lhr/20261213202818162/axiom-mobile.json.gz"
+      },
+      "desktop": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 66
+        },
+        "metrics": {
+          "lcp": 610.287,
+          "cls": 0.0001538669539002615,
+          "tbt": 0,
+          "fcp": 250.28699999999998,
+          "speedIndex": 304.9772496937285
+        },
+        "misses": [
+          "seo"
+        ],
+        "findings": {
+          "performance": [
+            "largest-contentful-paint"
+          ],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:30:20.843Z",
+        "url": "http://127.0.0.1:4173/axiom/",
+        "file": "reports/qa-lhr/20261213202818162/axiom-desktop.json.gz"
+      },
+      "status": "FAIL"
+    }
+  },
+  "targets": {
+    "categoryMinimum": 95,
+    "lcpMaxMs": 2500,
+    "clsMax": 0.1
+  },
+  "field": {
+    "status": "NOT_RUN",
+    "reason": "No production real-user monitoring. TBT is not INP."
+  }
+}

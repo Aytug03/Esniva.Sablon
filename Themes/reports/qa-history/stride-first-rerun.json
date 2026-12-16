@@ -1,0 +1,94 @@
+{
+  "run": "performance",
+  "date": "2026-12-13T20:30:41.953Z",
+  "base": "http://127.0.0.1:4173",
+  "status": "FAIL",
+  "themes": {
+    "stride": {
+      "mobile": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 93,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 66
+        },
+        "metrics": {
+          "lcp": 2583.7533,
+          "cls": 0.1170421619564151,
+          "tbt": 23,
+          "fcp": 909.5021999999999,
+          "speedIndex": 1338.975572745902
+        },
+        "misses": [
+          "performance",
+          "seo",
+          "lcp",
+          "cls"
+        ],
+        "findings": {
+          "performance": [
+            "largest-contentful-paint",
+            "cumulative-layout-shift"
+          ],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:30:44.477Z",
+        "url": "http://127.0.0.1:4173/stride/",
+        "file": "reports/qa-lhr-subset/20261213203041953/stride-mobile.json.gz"
+      },
+      "desktop": {
+        "status": "FAIL",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 66
+        },
+        "metrics": {
+          "lcp": 629.9757999999999,
+          "cls": 0.01346941558379542,
+          "tbt": 0,
+          "fcp": 249.9758,
+          "speedIndex": 332.6192569260397
+        },
+        "misses": [
+          "seo"
+        ],
+        "findings": {
+          "performance": [
+            "largest-contentful-paint"
+          ],
+          "accessibility": [],
+          "best-practices": [],
+          "seo": [
+            "is-crawlable"
+          ]
+        },
+        "warnings": [],
+        "version": "13.8.0",
+        "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+        "fetchTime": "2026-12-13T20:30:51.715Z",
+        "url": "http://127.0.0.1:4173/stride/",
+        "file": "reports/qa-lhr-subset/20261213203041953/stride-desktop.json.gz"
+      },
+      "status": "FAIL"
+    }
+  },
+  "targets": {
+    "categoryMinimum": 95,
+    "lcpMaxMs": 2500,
+    "clsMax": 0.1
+  },
+  "field": {
+    "status": "NOT_RUN",
+    "reason": "No production real-user monitoring. TBT is not INP."
+  }
+}

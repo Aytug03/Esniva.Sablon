@@ -1,0 +1,1961 @@
+{
+  "run": "regression",
+  "date": "2026-12-13T20:32:54.731Z",
+  "base": "http://127.0.0.1:4173",
+  "status": "PASS",
+  "themes": {
+    "aurel": {
+      "routes": {
+        "home": {
+          "url": "http://127.0.0.1:4173/aurel/",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Kışın çizgileri · AUREL",
+            "heading": "Kışın çizgileri",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "products": {
+          "url": "http://127.0.0.1:4173/aurel/products",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Ürünler · AUREL",
+            "heading": "Tüm ürünler",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "product": {
+          "url": "http://127.0.0.1:4173/aurel/products/camel-trench-coat",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Deve tüyü trençkot · AUREL",
+            "heading": "Deve tüyü trençkot",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "cart": {
+          "url": "http://127.0.0.1:4173/aurel/cart",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "cart · AUREL",
+            "heading": "Sepetim",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "checkout": {
+          "url": "http://127.0.0.1:4173/aurel/checkout",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "checkout · AUREL",
+            "heading": "Ödeme",
+            "h1": 1,
+            "description": true
+          }
+        }
+      },
+      "checks": [
+        "navigate products/",
+        "navigate cart",
+        "cart item initial quantity 1",
+        "navigate checkout"
+      ],
+      "screens": [
+        {
+          "file": "mobile-home.jpg",
+          "url": "http://127.0.0.1:4173/aurel/",
+          "width": 390,
+          "height": 844,
+          "sha256": "f03aae088a84de4d1a7ee909a24ba95a2bc4a6e79efc94cdd28cc97783587f0f",
+          "referenceSha256": "f03aae088a84de4d1a7ee909a24ba95a2bc4a6e79efc94cdd28cc97783587f0f",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-home.jpg",
+          "url": "http://127.0.0.1:4173/aurel/",
+          "width": 1440,
+          "height": 960,
+          "sha256": "dd663b6e8896e545714b61604b7be02856bed5df811fccddfa2ef2c9c181c976",
+          "referenceSha256": "dd663b6e8896e545714b61604b7be02856bed5df811fccddfa2ef2c9c181c976",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-products.jpg",
+          "url": "http://127.0.0.1:4173/aurel/products",
+          "width": 390,
+          "height": 844,
+          "sha256": "0fe229e7aa60f0c1312987d3234824f8d2470931e869777763e0b2aac114a4bf",
+          "referenceSha256": "0fe229e7aa60f0c1312987d3234824f8d2470931e869777763e0b2aac114a4bf",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-products.jpg",
+          "url": "http://127.0.0.1:4173/aurel/products",
+          "width": 1440,
+          "height": 960,
+          "sha256": "73e9e263627aab7f08ae49a6ccbf808dcade57192de13149f24b0e8e017977ac",
+          "referenceSha256": "73e9e263627aab7f08ae49a6ccbf808dcade57192de13149f24b0e8e017977ac",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-product.jpg",
+          "url": "http://127.0.0.1:4173/aurel/products/camel-trench-coat",
+          "width": 390,
+          "height": 844,
+          "sha256": "5422beb876600316cef87dc76531220d385d1396d97ebc9a55b501c045108375",
+          "referenceSha256": "5422beb876600316cef87dc76531220d385d1396d97ebc9a55b501c045108375",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-product.jpg",
+          "url": "http://127.0.0.1:4173/aurel/products/camel-trench-coat",
+          "width": 1440,
+          "height": 960,
+          "sha256": "0e98ef1317af11561c7a4c3e1477860d15e8dc17f4c0b07d12e07b040018359c",
+          "referenceSha256": "0e98ef1317af11561c7a4c3e1477860d15e8dc17f4c0b07d12e07b040018359c",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-cart.jpg",
+          "url": "http://127.0.0.1:4173/aurel/cart",
+          "width": 390,
+          "height": 844,
+          "sha256": "1cf26b86a43bc0046a5648bb007a76ba630e780f13c0dc070a0a5040bc61ca5b",
+          "referenceSha256": "1cf26b86a43bc0046a5648bb007a76ba630e780f13c0dc070a0a5040bc61ca5b",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-cart.jpg",
+          "url": "http://127.0.0.1:4173/aurel/cart",
+          "width": 1440,
+          "height": 960,
+          "sha256": "a846401916bc3cc5133127cc3d47183681abdec6bf22c10b413183a0654f6073",
+          "referenceSha256": "a846401916bc3cc5133127cc3d47183681abdec6bf22c10b413183a0654f6073",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-checkout.jpg",
+          "url": "http://127.0.0.1:4173/aurel/checkout",
+          "width": 390,
+          "height": 844,
+          "sha256": "86b8d9cb8265d8962cf645881563ebd5ce3f5e8e8ac4701a7898b7ac24d6a24d",
+          "referenceSha256": "86b8d9cb8265d8962cf645881563ebd5ce3f5e8e8ac4701a7898b7ac24d6a24d",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-checkout.jpg",
+          "url": "http://127.0.0.1:4173/aurel/checkout",
+          "width": 1440,
+          "height": 960,
+          "sha256": "b0bf8003d0274c9c3070e7edc8741b4a0b373c16046bdb32080b759ea54f5fb3",
+          "referenceSha256": "b0bf8003d0274c9c3070e7edc8741b4a0b373c16046bdb32080b759ea54f5fb3",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        }
+      ],
+      "errors": [],
+      "status": "PASS"
+    },
+    "lumea": {
+      "routes": {
+        "home": {
+          "url": "http://127.0.0.1:4173/lumea/",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Işıltı ritüeli · Luméa",
+            "heading": "Işıltı ritüeli",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "products": {
+          "url": "http://127.0.0.1:4173/lumea/products",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Ürünler · Luméa",
+            "heading": "Tüm ürünler",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "product": {
+          "url": "http://127.0.0.1:4173/lumea/products/rose-water-serum",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Gül suyu serumu · Luméa",
+            "heading": "Gül suyu serumu",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "cart": {
+          "url": "http://127.0.0.1:4173/lumea/cart",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "cart · Luméa",
+            "heading": "Sepetim",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "checkout": {
+          "url": "http://127.0.0.1:4173/lumea/checkout",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "checkout · Luméa",
+            "heading": "Ödeme",
+            "h1": 1,
+            "description": true
+          }
+        }
+      },
+      "checks": [
+        "navigate products/",
+        "navigate cart",
+        "cart item initial quantity 1",
+        "navigate checkout"
+      ],
+      "screens": [
+        {
+          "file": "mobile-home.jpg",
+          "url": "http://127.0.0.1:4173/lumea/",
+          "width": 390,
+          "height": 844,
+          "sha256": "8a737c3786122138cb7641d66d3a62c1b0a48e0526246a113d92542855294749",
+          "referenceSha256": "8a737c3786122138cb7641d66d3a62c1b0a48e0526246a113d92542855294749",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-home.jpg",
+          "url": "http://127.0.0.1:4173/lumea/",
+          "width": 1440,
+          "height": 960,
+          "sha256": "2b678b5d1c49ce319786e921f21e779545aae2cda946d24952bb6fa65c98f1ff",
+          "referenceSha256": "2b678b5d1c49ce319786e921f21e779545aae2cda946d24952bb6fa65c98f1ff",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-products.jpg",
+          "url": "http://127.0.0.1:4173/lumea/products",
+          "width": 390,
+          "height": 844,
+          "sha256": "69da628f3c6dd5bc347849d961600c00cca37088aa0ed409f718ef0bc9eeab79",
+          "referenceSha256": "69da628f3c6dd5bc347849d961600c00cca37088aa0ed409f718ef0bc9eeab79",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-products.jpg",
+          "url": "http://127.0.0.1:4173/lumea/products",
+          "width": 1440,
+          "height": 960,
+          "sha256": "2ac95e48328ba8319b3f44a42fabdeb6c036042c8b6c37779d922e42d8d7776e",
+          "referenceSha256": "2ac95e48328ba8319b3f44a42fabdeb6c036042c8b6c37779d922e42d8d7776e",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-product.jpg",
+          "url": "http://127.0.0.1:4173/lumea/products/rose-water-serum",
+          "width": 390,
+          "height": 844,
+          "sha256": "c852af946c2b69c1f1f69e5738a6b6c93d0d0981f2dbed6dccb1b7a539f66916",
+          "referenceSha256": "c852af946c2b69c1f1f69e5738a6b6c93d0d0981f2dbed6dccb1b7a539f66916",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-product.jpg",
+          "url": "http://127.0.0.1:4173/lumea/products/rose-water-serum",
+          "width": 1440,
+          "height": 960,
+          "sha256": "4700fbb18c27f96a92d67f46bdac37ee3abbb3cec17587d647391d7eed264ab5",
+          "referenceSha256": "4700fbb18c27f96a92d67f46bdac37ee3abbb3cec17587d647391d7eed264ab5",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-cart.jpg",
+          "url": "http://127.0.0.1:4173/lumea/cart",
+          "width": 390,
+          "height": 844,
+          "sha256": "ad114f14aeba76e2a2a81fba648ce1f5325e80163a7966a3c376fb4538679107",
+          "referenceSha256": "ad114f14aeba76e2a2a81fba648ce1f5325e80163a7966a3c376fb4538679107",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-cart.jpg",
+          "url": "http://127.0.0.1:4173/lumea/cart",
+          "width": 1440,
+          "height": 960,
+          "sha256": "3e8e2a061b60e9ad2ad47250779076922badba94e518b8b1ce8eb299bb349fb9",
+          "referenceSha256": "3e8e2a061b60e9ad2ad47250779076922badba94e518b8b1ce8eb299bb349fb9",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-checkout.jpg",
+          "url": "http://127.0.0.1:4173/lumea/checkout",
+          "width": 390,
+          "height": 844,
+          "sha256": "ab911f405d1d12caa85c5b23586b750e59002a41826e8b83af0b0410d4e836aa",
+          "referenceSha256": "ab911f405d1d12caa85c5b23586b750e59002a41826e8b83af0b0410d4e836aa",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-checkout.jpg",
+          "url": "http://127.0.0.1:4173/lumea/checkout",
+          "width": 1440,
+          "height": 960,
+          "sha256": "5eb9311f90d993bdab2b2d882a1bbe61e5a4b3bb93196b12be266aa93fd90b94",
+          "referenceSha256": "e9bd3b82dfe1872e39e8581080219399c34e3a560b35a408a0ec6d28d2dc2703",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        }
+      ],
+      "errors": [],
+      "status": "PASS"
+    },
+    "forma": {
+      "routes": {
+        "home": {
+          "url": "http://127.0.0.1:4173/forma/",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Evin sakin hâli · forma",
+            "heading": "Evin sakin hâli",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "products": {
+          "url": "http://127.0.0.1:4173/forma/products",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Ürünler · forma",
+            "heading": "Tüm ürünler",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "product": {
+          "url": "http://127.0.0.1:4173/forma/products/walnut-lounge-chair",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Ceviz dinlenme koltuğu · forma",
+            "heading": "Ceviz dinlenme koltuğu",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "cart": {
+          "url": "http://127.0.0.1:4173/forma/cart",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "cart · forma",
+            "heading": "Sepetim",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "checkout": {
+          "url": "http://127.0.0.1:4173/forma/checkout",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "checkout · forma",
+            "heading": "Ödeme",
+            "h1": 1,
+            "description": true
+          }
+        }
+      },
+      "checks": [
+        "navigate products/",
+        "navigate cart",
+        "cart item initial quantity 1",
+        "navigate checkout"
+      ],
+      "screens": [
+        {
+          "file": "mobile-home.jpg",
+          "url": "http://127.0.0.1:4173/forma/",
+          "width": 390,
+          "height": 844,
+          "sha256": "c52f26283ae13e391136e9c8d67d468070c4a9262a43aa7d9fa5a0eb9ef83039",
+          "referenceSha256": "c52f26283ae13e391136e9c8d67d468070c4a9262a43aa7d9fa5a0eb9ef83039",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-home.jpg",
+          "url": "http://127.0.0.1:4173/forma/",
+          "width": 1440,
+          "height": 960,
+          "sha256": "db5d989b795673259a0936610ae2d6f30b3fd5bb414c921b7e1b0dca4d7e1ae5",
+          "referenceSha256": "db5d989b795673259a0936610ae2d6f30b3fd5bb414c921b7e1b0dca4d7e1ae5",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-products.jpg",
+          "url": "http://127.0.0.1:4173/forma/products",
+          "width": 390,
+          "height": 844,
+          "sha256": "c8f69d0cc38628e943883975cdbac1a6055cc9c55e306bad1833e41d8387c6a4",
+          "referenceSha256": "d073a96fd98090f542438a456a394deddee9a9c173ce4b33a2900585b213acaa",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-products.jpg",
+          "url": "http://127.0.0.1:4173/forma/products",
+          "width": 1440,
+          "height": 960,
+          "sha256": "2dc2bcd0d6ad895797c968bd6b091ef51e7bf1e0b9703e18227df6c335689fe5",
+          "referenceSha256": "98d796e57ccd0bb72772b9641190413ba2b3fcaead6f1e57900637c55e4c3ba0",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-product.jpg",
+          "url": "http://127.0.0.1:4173/forma/products/walnut-lounge-chair",
+          "width": 390,
+          "height": 844,
+          "sha256": "577e236d9f85ee78ca324381a54c9f852328e3e2051b2c51e1886a678efc146a",
+          "referenceSha256": "577e236d9f85ee78ca324381a54c9f852328e3e2051b2c51e1886a678efc146a",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-product.jpg",
+          "url": "http://127.0.0.1:4173/forma/products/walnut-lounge-chair",
+          "width": 1440,
+          "height": 960,
+          "sha256": "6dfed3427d4e4ac3d49a1cb2bd6953b8221aec3d3bb5616e3fc82c6ee489ed4a",
+          "referenceSha256": "1daf198a2b16aa2d5435ad6ce9eff8a25b4f365e94a71e3dddd8c8a4804bd1c1",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-cart.jpg",
+          "url": "http://127.0.0.1:4173/forma/cart",
+          "width": 390,
+          "height": 844,
+          "sha256": "01bf591d2b1a82e5eb1c2c9ac2c77549e5e985c4ce6ba04218f52ea569677048",
+          "referenceSha256": "01bf591d2b1a82e5eb1c2c9ac2c77549e5e985c4ce6ba04218f52ea569677048",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-cart.jpg",
+          "url": "http://127.0.0.1:4173/forma/cart",
+          "width": 1440,
+          "height": 960,
+          "sha256": "06eb9c9712eb8ce943ecadc0d55e9872b76d892240bc6ccc613c7a91e94a8a64",
+          "referenceSha256": "06eb9c9712eb8ce943ecadc0d55e9872b76d892240bc6ccc613c7a91e94a8a64",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-checkout.jpg",
+          "url": "http://127.0.0.1:4173/forma/checkout",
+          "width": 390,
+          "height": 844,
+          "sha256": "992fc84507ca727287b41adc8387c828a4fdb732b1a53d8ce0a399f740526078",
+          "referenceSha256": "992fc84507ca727287b41adc8387c828a4fdb732b1a53d8ce0a399f740526078",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-checkout.jpg",
+          "url": "http://127.0.0.1:4173/forma/checkout",
+          "width": 1440,
+          "height": 960,
+          "sha256": "e1e23144e7a927824d31c09f4ab9875e685bc2370dce6fb37a9dba5aa59584d3",
+          "referenceSha256": "f616f0c663fd8b9ff7a697c1e12923084b2e5688cb32e7de60e0bc8c852f2e24",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        }
+      ],
+      "errors": [],
+      "status": "PASS"
+    },
+    "voltex": {
+      "routes": {
+        "home": {
+          "url": "http://127.0.0.1:4173/voltex/",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Sessizliğin gücü · Voltex",
+            "heading": "Sessizliğin gücü",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "products": {
+          "url": "http://127.0.0.1:4173/voltex/products",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Ürünler · Voltex",
+            "heading": "Tüm ürünler",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "product": {
+          "url": "http://127.0.0.1:4173/voltex/products/pulse-x1-over-ear-headphones",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Pulse X1 kulak üstü · Voltex",
+            "heading": "Pulse X1 kulak üstü",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "cart": {
+          "url": "http://127.0.0.1:4173/voltex/cart",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "cart · Voltex",
+            "heading": "Sepetim",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "checkout": {
+          "url": "http://127.0.0.1:4173/voltex/checkout",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "checkout · Voltex",
+            "heading": "Ödeme",
+            "h1": 1,
+            "description": true
+          }
+        }
+      },
+      "checks": [
+        "navigate products/",
+        "navigate cart",
+        "cart item initial quantity 1",
+        "navigate checkout"
+      ],
+      "screens": [
+        {
+          "file": "mobile-home.jpg",
+          "url": "http://127.0.0.1:4173/voltex/",
+          "width": 390,
+          "height": 844,
+          "sha256": "fad294435c1726bbcb36a3c602b417d7a7802955bc2a9f954c6d67bb47a72d6c",
+          "referenceSha256": "46457521e0ba21c80e3ddf119f74c4639017f4c4e74eea173477cb6102e12975",
+          "changed": 11,
+          "ratio": 0.0000334183983473083,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-home.jpg",
+          "url": "http://127.0.0.1:4173/voltex/",
+          "width": 1440,
+          "height": 960,
+          "sha256": "86ae22e997114f740efe2a3cc82ba236d5ffca2c49fc42ed518c485204aaed6f",
+          "referenceSha256": "bc1eb395429a0559d7d1caf8e524844900ac2d6f0f319840268111f6b11d5c07",
+          "changed": 26,
+          "ratio": 0.000018807870370370372,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-products.jpg",
+          "url": "http://127.0.0.1:4173/voltex/products",
+          "width": 390,
+          "height": 844,
+          "sha256": "9841d103439d1acd471dac5ddc3f21ea8f529dd8dfa5c8813c81b7f7b174bed1",
+          "referenceSha256": "9841d103439d1acd471dac5ddc3f21ea8f529dd8dfa5c8813c81b7f7b174bed1",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-products.jpg",
+          "url": "http://127.0.0.1:4173/voltex/products",
+          "width": 1440,
+          "height": 960,
+          "sha256": "09e669f051afa692c626982aa44ae99ceaaeeb88a6d32597de5b0db59833a00e",
+          "referenceSha256": "fc8f039f5308a3f371bd3de117223e104a50726aaa6acd4536395aa45215a8c4",
+          "changed": 220,
+          "ratio": 0.00015914351851851853,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-product.jpg",
+          "url": "http://127.0.0.1:4173/voltex/products/pulse-x1-over-ear-headphones",
+          "width": 390,
+          "height": 844,
+          "sha256": "9ea81eb4f016378c42d285f6744c167af2d63f7357370d8e26abf7b0246da795",
+          "referenceSha256": "8fbb3f9b7ceef94f2fb5375f61ff870beab4d6968160c74201fa5a82c3a3fff6",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-product.jpg",
+          "url": "http://127.0.0.1:4173/voltex/products/pulse-x1-over-ear-headphones",
+          "width": 1440,
+          "height": 960,
+          "sha256": "1b02500b1117d0da6fa81cd81e2c717da6b4e71417864b53c77d021907d868ad",
+          "referenceSha256": "1b02500b1117d0da6fa81cd81e2c717da6b4e71417864b53c77d021907d868ad",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-cart.jpg",
+          "url": "http://127.0.0.1:4173/voltex/cart",
+          "width": 390,
+          "height": 844,
+          "sha256": "eeb36975bbef1794b3b05603b5ae553c71b3aca8d486b4a34196722ae3232df9",
+          "referenceSha256": "eeb36975bbef1794b3b05603b5ae553c71b3aca8d486b4a34196722ae3232df9",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-cart.jpg",
+          "url": "http://127.0.0.1:4173/voltex/cart",
+          "width": 1440,
+          "height": 960,
+          "sha256": "4d1adb179489332fb61e2db06f1ab5da09ed94b0c98e624ba7722b9e254a874b",
+          "referenceSha256": "f65d33e6ef7e8264e6efe27fabb0e23c2de007281eacf26477a71d8a2c6169f9",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-checkout.jpg",
+          "url": "http://127.0.0.1:4173/voltex/checkout",
+          "width": 390,
+          "height": 844,
+          "sha256": "acb6b33e93055f0930035785ad7cdee691a985ab473d64bd27700222a2324144",
+          "referenceSha256": "acb6b33e93055f0930035785ad7cdee691a985ab473d64bd27700222a2324144",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-checkout.jpg",
+          "url": "http://127.0.0.1:4173/voltex/checkout",
+          "width": 1440,
+          "height": 960,
+          "sha256": "097cc9416ba7d601fe25d3fdcd01bf4a11eb9325584006840ac009008b6e47e4",
+          "referenceSha256": "33d55ed48666270a10fbfceee6338897e674b8c2a2b84254546dd0394434884f",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        }
+      ],
+      "errors": [],
+      "status": "PASS"
+    },
+    "velora": {
+      "routes": {
+        "home": {
+          "url": "http://127.0.0.1:4173/velora/",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Işığın izi · VELORA",
+            "heading": "Işığın izi",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "products": {
+          "url": "http://127.0.0.1:4173/velora/products",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Ürünler · VELORA",
+            "heading": "Tüm ürünler",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "product": {
+          "url": "http://127.0.0.1:4173/velora/products/solitaire-gold-ring",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Altın tektaş · VELORA",
+            "heading": "Altın tektaş",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "cart": {
+          "url": "http://127.0.0.1:4173/velora/cart",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "cart · VELORA",
+            "heading": "Sepetim",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "checkout": {
+          "url": "http://127.0.0.1:4173/velora/checkout",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "checkout · VELORA",
+            "heading": "Ödeme",
+            "h1": 1,
+            "description": true
+          }
+        }
+      },
+      "checks": [
+        "navigate products/",
+        "navigate cart",
+        "cart item initial quantity 1",
+        "navigate checkout"
+      ],
+      "screens": [
+        {
+          "file": "mobile-home.jpg",
+          "url": "http://127.0.0.1:4173/velora/",
+          "width": 390,
+          "height": 844,
+          "sha256": "99b32b26b9f17114292336a18eebcabd7677d166cce8b4184a115d04a9badcd7",
+          "referenceSha256": "99b32b26b9f17114292336a18eebcabd7677d166cce8b4184a115d04a9badcd7",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-home.jpg",
+          "url": "http://127.0.0.1:4173/velora/",
+          "width": 1440,
+          "height": 960,
+          "sha256": "38caf7e707833839da107d01072eb69e6d4f0a1d821dec97e29e58f9a1faa387",
+          "referenceSha256": "38caf7e707833839da107d01072eb69e6d4f0a1d821dec97e29e58f9a1faa387",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-products.jpg",
+          "url": "http://127.0.0.1:4173/velora/products",
+          "width": 390,
+          "height": 844,
+          "sha256": "c241274f5e59221cf2e757c8b5e99353ebd4b3a563e1db1023c9d7683c321a4f",
+          "referenceSha256": "1e3d77bc5eb3cf7aa58a03e4d01d2b6eb322196aeb784af9e31609900f8a2534",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-products.jpg",
+          "url": "http://127.0.0.1:4173/velora/products",
+          "width": 1440,
+          "height": 960,
+          "sha256": "6ee6f9553f8c78b63795a955cb47e3e620255e51c8171c2ef3a17259d33f1f0a",
+          "referenceSha256": "cc5f350d8018be7f035a363611b8c56b5632cf71912a384cc8eeb1248bb570d6",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-product.jpg",
+          "url": "http://127.0.0.1:4173/velora/products/solitaire-gold-ring",
+          "width": 390,
+          "height": 844,
+          "sha256": "2b2e1d5561fe1a2b9b2c9572f5d8bbb81ef9a032650011c782f9f21bc62c5890",
+          "referenceSha256": "2b2e1d5561fe1a2b9b2c9572f5d8bbb81ef9a032650011c782f9f21bc62c5890",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-product.jpg",
+          "url": "http://127.0.0.1:4173/velora/products/solitaire-gold-ring",
+          "width": 1440,
+          "height": 960,
+          "sha256": "d08cbf7ea362156f6b84c722ded1e3cc2e6158813084322af9afe3c242c1dc29",
+          "referenceSha256": "2ce5f3f79b466d844554af8e46bdce0cb17af3c63907faa10108bceb47f15e6f",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-cart.jpg",
+          "url": "http://127.0.0.1:4173/velora/cart",
+          "width": 390,
+          "height": 844,
+          "sha256": "4aec05a1b8a2d9bf39f319a227a12b3589b8fec219fd0921436acc281e37c620",
+          "referenceSha256": "4aec05a1b8a2d9bf39f319a227a12b3589b8fec219fd0921436acc281e37c620",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-cart.jpg",
+          "url": "http://127.0.0.1:4173/velora/cart",
+          "width": 1440,
+          "height": 960,
+          "sha256": "735f8cc6b65535129806dcb8cfca225ce6d18d4717812ab59fc9178ec2031310",
+          "referenceSha256": "ec1ed89566eb191929f3c169e9ad478b8d96138251bf0a6d93faf17034d21b8b",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-checkout.jpg",
+          "url": "http://127.0.0.1:4173/velora/checkout",
+          "width": 390,
+          "height": 844,
+          "sha256": "403d31f3b0cdca199691f09cbe4febd7f6acc6ccf877e0d1ed6b0c5006c812fe",
+          "referenceSha256": "403d31f3b0cdca199691f09cbe4febd7f6acc6ccf877e0d1ed6b0c5006c812fe",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-checkout.jpg",
+          "url": "http://127.0.0.1:4173/velora/checkout",
+          "width": 1440,
+          "height": 960,
+          "sha256": "58c5d92e5541bf3d8b1653fa4ed90deded1c71083cb0581dc3b7e9a53a2757c6",
+          "referenceSha256": "58c5d92e5541bf3d8b1653fa4ed90deded1c71083cb0581dc3b7e9a53a2757c6",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        }
+      ],
+      "errors": [],
+      "status": "PASS"
+    },
+    "verdant": {
+      "routes": {
+        "home": {
+          "url": "http://127.0.0.1:4173/verdant/",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Tarladan sofrana · Verdant",
+            "heading": "Tarladan sofrana",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "products": {
+          "url": "http://127.0.0.1:4173/verdant/products",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Ürünler · Verdant",
+            "heading": "Tüm ürünler",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "product": {
+          "url": "http://127.0.0.1:4173/verdant/products/vine-tomatoes",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Salkım domates · Verdant",
+            "heading": "Salkım domates",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "cart": {
+          "url": "http://127.0.0.1:4173/verdant/cart",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "cart · Verdant",
+            "heading": "Sepetim",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "checkout": {
+          "url": "http://127.0.0.1:4173/verdant/checkout",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "checkout · Verdant",
+            "heading": "Ödeme",
+            "h1": 1,
+            "description": true
+          }
+        }
+      },
+      "checks": [
+        "navigate products/",
+        "navigate cart",
+        "cart item initial quantity 1",
+        "navigate checkout"
+      ],
+      "screens": [
+        {
+          "file": "mobile-home.jpg",
+          "url": "http://127.0.0.1:4173/verdant/",
+          "width": 390,
+          "height": 844,
+          "sha256": "6b1caa058076895824f30e0881e79c2f608c449c0e46c8ae2ffb036d863b0124",
+          "referenceSha256": "6b1caa058076895824f30e0881e79c2f608c449c0e46c8ae2ffb036d863b0124",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-home.jpg",
+          "url": "http://127.0.0.1:4173/verdant/",
+          "width": 1440,
+          "height": 960,
+          "sha256": "b34b3688c7e3715044360abf99e9289894ae083ac60e5f497c57651aaa06a8ac",
+          "referenceSha256": "b34b3688c7e3715044360abf99e9289894ae083ac60e5f497c57651aaa06a8ac",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-products.jpg",
+          "url": "http://127.0.0.1:4173/verdant/products",
+          "width": 390,
+          "height": 844,
+          "sha256": "ed62a250f2573e122142c88470754bbb9276b02d16ef1a2ddc43783d14ea65ff",
+          "referenceSha256": "ed62a250f2573e122142c88470754bbb9276b02d16ef1a2ddc43783d14ea65ff",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-products.jpg",
+          "url": "http://127.0.0.1:4173/verdant/products",
+          "width": 1440,
+          "height": 960,
+          "sha256": "ac74afef708f25f6f3ce2f4fc193e33c2eca5920b6c74a6166c8b5dd4d17d0e3",
+          "referenceSha256": "ac74afef708f25f6f3ce2f4fc193e33c2eca5920b6c74a6166c8b5dd4d17d0e3",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-product.jpg",
+          "url": "http://127.0.0.1:4173/verdant/products/vine-tomatoes",
+          "width": 390,
+          "height": 844,
+          "sha256": "40b87ca93a0d0febf7477c53f2b8517455742e3d70920d694de605544cd9c20a",
+          "referenceSha256": "30ac98652353217e8fa8d26f42146d5d83b87e596216c783299aa3dfdb85c704",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-product.jpg",
+          "url": "http://127.0.0.1:4173/verdant/products/vine-tomatoes",
+          "width": 1440,
+          "height": 960,
+          "sha256": "f391c31c5d59d4ac46336ca970d0ad4767106e23fa493d6b8e2bd04cb6cb67d7",
+          "referenceSha256": "cbe441e0d1633d902fae55cfa3b255840d34cbbf1c11b2a28b4b1793060346d7",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-cart.jpg",
+          "url": "http://127.0.0.1:4173/verdant/cart",
+          "width": 390,
+          "height": 844,
+          "sha256": "06bd74d453cb96f31ff791c2bb3604328f42e85a07a55ab0a9bd472f86c26f72",
+          "referenceSha256": "e0bcdc0fc9e205408eadf16e521164cd4773cf42bc871fbd8634698f9d05de7e",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-cart.jpg",
+          "url": "http://127.0.0.1:4173/verdant/cart",
+          "width": 1440,
+          "height": 960,
+          "sha256": "f710eb0ef50b5365040a5a4a228bf23906b84a3d506244f4494cc908779f3c55",
+          "referenceSha256": "649bc12f539e1f404dadb13dfad0856f633ac514f09d7be871b5cde2728c5ad4",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-checkout.jpg",
+          "url": "http://127.0.0.1:4173/verdant/checkout",
+          "width": 390,
+          "height": 844,
+          "sha256": "3e6e79771cb62c26ac5ee2a5e5b0356b3649bac9f98dd2a38e8ba574a9916434",
+          "referenceSha256": "3e6e79771cb62c26ac5ee2a5e5b0356b3649bac9f98dd2a38e8ba574a9916434",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-checkout.jpg",
+          "url": "http://127.0.0.1:4173/verdant/checkout",
+          "width": 1440,
+          "height": 960,
+          "sha256": "da56a191af7b76bc0db528f443dcee246dcf6b5d3be5eabcf40dced51a3862f3",
+          "referenceSha256": "399adc55039366fc3b1e0cf1cefdbd58415d7aae8da784d7f46b16b3bc54d0b1",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        }
+      ],
+      "errors": [],
+      "status": "PASS"
+    },
+    "stride": {
+      "routes": {
+        "home": {
+          "url": "http://127.0.0.1:4173/stride/",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "RİTMİNİ BUL · STRIDE",
+            "heading": "RİTMİNİ\nBUL",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "products": {
+          "url": "http://127.0.0.1:4173/stride/products",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Ürünler · STRIDE",
+            "heading": "Tüm ürünler",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "product": {
+          "url": "http://127.0.0.1:4173/stride/products/lime-running-shoe",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Limon yeşili koşu ayakkabısı · STRIDE",
+            "heading": "Limon yeşili koşu ayakkabısı",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "cart": {
+          "url": "http://127.0.0.1:4173/stride/cart",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "cart · STRIDE",
+            "heading": "Sepetim",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "checkout": {
+          "url": "http://127.0.0.1:4173/stride/checkout",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "checkout · STRIDE",
+            "heading": "Ödeme",
+            "h1": 1,
+            "description": true
+          }
+        }
+      },
+      "checks": [
+        "navigate products/",
+        "navigate cart",
+        "cart item initial quantity 1",
+        "navigate checkout"
+      ],
+      "screens": [
+        {
+          "file": "mobile-home.jpg",
+          "url": "http://127.0.0.1:4173/stride/",
+          "width": 390,
+          "height": 844,
+          "sha256": "5f467005607748efbf7f3f099591e195deac3973099fa626968227ff0fcea0be",
+          "referenceSha256": "5f467005607748efbf7f3f099591e195deac3973099fa626968227ff0fcea0be",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-home.jpg",
+          "url": "http://127.0.0.1:4173/stride/",
+          "width": 1440,
+          "height": 960,
+          "sha256": "447bd17099674eb06e83648232d04a59f0d8a1660aafac9312434efe8839197d",
+          "referenceSha256": "447bd17099674eb06e83648232d04a59f0d8a1660aafac9312434efe8839197d",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-products.jpg",
+          "url": "http://127.0.0.1:4173/stride/products",
+          "width": 390,
+          "height": 844,
+          "sha256": "bc374a7fdc51b671d5494dd9e51c7d7cc46746842e09225b09d0fc4f0d1a356f",
+          "referenceSha256": "c090832be0f41ef98f80dd270bb56b6122157b585a2c263f0d35bdbbdbaefd1b",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-products.jpg",
+          "url": "http://127.0.0.1:4173/stride/products",
+          "width": 1440,
+          "height": 960,
+          "sha256": "dac6a742f6fc06c764be577d062aef27eedb7381e7f32b985490d45a8d322ca5",
+          "referenceSha256": "dac6a742f6fc06c764be577d062aef27eedb7381e7f32b985490d45a8d322ca5",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-product.jpg",
+          "url": "http://127.0.0.1:4173/stride/products/lime-running-shoe",
+          "width": 390,
+          "height": 844,
+          "sha256": "33bdb16138e36e5ab8f428d8590e85f2b156f92c34e517c99c6e04ebb6f1e2ce",
+          "referenceSha256": "33bdb16138e36e5ab8f428d8590e85f2b156f92c34e517c99c6e04ebb6f1e2ce",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-product.jpg",
+          "url": "http://127.0.0.1:4173/stride/products/lime-running-shoe",
+          "width": 1440,
+          "height": 960,
+          "sha256": "f8abb796584ad21c5e6918650519a12130708651f8dcd41b55dd2111f80fc751",
+          "referenceSha256": "71444c0b345472c0cfc6988b933470f34a81b9656068f734b25584c582853201",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-cart.jpg",
+          "url": "http://127.0.0.1:4173/stride/cart",
+          "width": 390,
+          "height": 844,
+          "sha256": "d575c9c4c5375477e364a55cf6dcc0f47f66f6f2ec6b7931ccd32dca3ff7ff3b",
+          "referenceSha256": "d575c9c4c5375477e364a55cf6dcc0f47f66f6f2ec6b7931ccd32dca3ff7ff3b",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-cart.jpg",
+          "url": "http://127.0.0.1:4173/stride/cart",
+          "width": 1440,
+          "height": 960,
+          "sha256": "914496b180d76425fdc0d0692e971bfefd2fbc8b64ae3be9829bf5da3f2d1cd3",
+          "referenceSha256": "914496b180d76425fdc0d0692e971bfefd2fbc8b64ae3be9829bf5da3f2d1cd3",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-checkout.jpg",
+          "url": "http://127.0.0.1:4173/stride/checkout",
+          "width": 390,
+          "height": 844,
+          "sha256": "8e8b8bb39f781de246113a5313edb5e80bfbd032d26fefb0c3b2d42f84621e66",
+          "referenceSha256": "8e8b8bb39f781de246113a5313edb5e80bfbd032d26fefb0c3b2d42f84621e66",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-checkout.jpg",
+          "url": "http://127.0.0.1:4173/stride/checkout",
+          "width": 1440,
+          "height": 960,
+          "sha256": "77f4e42de2e3af3b006c444540e72a6c7965e04bdac73e0ab336bf4260fdba87",
+          "referenceSha256": "77f4e42de2e3af3b006c444540e72a6c7965e04bdac73e0ab336bf4260fdba87",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        }
+      ],
+      "errors": [],
+      "status": "PASS"
+    },
+    "little-bloom": {
+      "routes": {
+        "home": {
+          "url": "http://127.0.0.1:4173/little-bloom/",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Oyun zamanı! · little bloom",
+            "heading": "Oyun zamanı!",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "products": {
+          "url": "http://127.0.0.1:4173/little-bloom/products",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Ürünler · little bloom",
+            "heading": "Tüm ürünler",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "product": {
+          "url": "http://127.0.0.1:4173/little-bloom/products/plush-rabbit",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Pelüş tavşan · little bloom",
+            "heading": "Pelüş tavşan",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "cart": {
+          "url": "http://127.0.0.1:4173/little-bloom/cart",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "cart · little bloom",
+            "heading": "Sepetim",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "checkout": {
+          "url": "http://127.0.0.1:4173/little-bloom/checkout",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "checkout · little bloom",
+            "heading": "Ödeme",
+            "h1": 1,
+            "description": true
+          }
+        }
+      },
+      "checks": [
+        "navigate products/",
+        "navigate cart",
+        "cart item initial quantity 1",
+        "navigate checkout"
+      ],
+      "screens": [
+        {
+          "file": "mobile-home.jpg",
+          "url": "http://127.0.0.1:4173/little-bloom/",
+          "width": 390,
+          "height": 844,
+          "sha256": "f932b8d1a7f985db7fca3fd58525d1017b87bca3b08928dbac589d41e4e273d6",
+          "referenceSha256": "f932b8d1a7f985db7fca3fd58525d1017b87bca3b08928dbac589d41e4e273d6",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-home.jpg",
+          "url": "http://127.0.0.1:4173/little-bloom/",
+          "width": 1440,
+          "height": 960,
+          "sha256": "2f9aaf5c5d733a748ef1678873352de4066ea86407b3e2287f89361c81e29edd",
+          "referenceSha256": "0a70d936bcc4aa6053304cdd4069235c96b2516ba96306631dd182a757273fe9",
+          "changed": 206,
+          "ratio": 0.0001490162037037037,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-products.jpg",
+          "url": "http://127.0.0.1:4173/little-bloom/products",
+          "width": 390,
+          "height": 844,
+          "sha256": "96973c9f27288b7af70c4fd254e1a2e18db376070d1221aafe1787904895eb22",
+          "referenceSha256": "96973c9f27288b7af70c4fd254e1a2e18db376070d1221aafe1787904895eb22",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-products.jpg",
+          "url": "http://127.0.0.1:4173/little-bloom/products",
+          "width": 1440,
+          "height": 960,
+          "sha256": "1f5d691eaeb35669c4e29199dc9f2006a1ca02f594447730b3a7c2e764383f41",
+          "referenceSha256": "1f5d691eaeb35669c4e29199dc9f2006a1ca02f594447730b3a7c2e764383f41",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-product.jpg",
+          "url": "http://127.0.0.1:4173/little-bloom/products/plush-rabbit",
+          "width": 390,
+          "height": 844,
+          "sha256": "a1a1f5f05d58aa27db7aa0738cfffa2724d1b579ba45a31fd8060ea4ec20a0ac",
+          "referenceSha256": "99f0cb76d29803a9e772d09346151e46751bc409fb4e97d2049c659864f6756e",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-product.jpg",
+          "url": "http://127.0.0.1:4173/little-bloom/products/plush-rabbit",
+          "width": 1440,
+          "height": 960,
+          "sha256": "120063ab5c298df6edf19b65cd0850574d6f7a35493afe00e67533aa8fb2bf53",
+          "referenceSha256": "a70677564c63be7f87712a92e633018efa808af8630f6b64c67f00703eb92839",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-cart.jpg",
+          "url": "http://127.0.0.1:4173/little-bloom/cart",
+          "width": 390,
+          "height": 844,
+          "sha256": "93257a5f4aefebbd648daec3f46886fe36119deb4fe68d64c4e6d12c2ac5f45c",
+          "referenceSha256": "93257a5f4aefebbd648daec3f46886fe36119deb4fe68d64c4e6d12c2ac5f45c",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-cart.jpg",
+          "url": "http://127.0.0.1:4173/little-bloom/cart",
+          "width": 1440,
+          "height": 960,
+          "sha256": "2424cc321b9999bc311d263129b4752564323681e4709925cd948784282adc22",
+          "referenceSha256": "2424cc321b9999bc311d263129b4752564323681e4709925cd948784282adc22",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-checkout.jpg",
+          "url": "http://127.0.0.1:4173/little-bloom/checkout",
+          "width": 390,
+          "height": 844,
+          "sha256": "26b2d5694717b6f6b38150a6e02e8b9e37cdff591eac5594519e619089c8fab7",
+          "referenceSha256": "26b2d5694717b6f6b38150a6e02e8b9e37cdff591eac5594519e619089c8fab7",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-checkout.jpg",
+          "url": "http://127.0.0.1:4173/little-bloom/checkout",
+          "width": 1440,
+          "height": 960,
+          "sha256": "782701313d77472c46ed2c4a4127952ce850a213b2dd0fe79d646556e60f385b",
+          "referenceSha256": "84630fced02537598ab029f2a9c625d723b2889cc13f734b19447be14d819ca5",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        }
+      ],
+      "errors": [],
+      "status": "PASS"
+    },
+    "nexora": {
+      "routes": {
+        "home": {
+          "url": "http://127.0.0.1:4173/nexora/",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Yeni sezon fırsatları · nexora",
+            "heading": "Yeni sezon fırsatları",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "products": {
+          "url": "http://127.0.0.1:4173/nexora/products",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Ürünler · nexora",
+            "heading": "Tüm ürünler",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "product": {
+          "url": "http://127.0.0.1:4173/nexora/products/white-wireless-earbuds",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Beyaz kablosuz kulaklık · nexora",
+            "heading": "Beyaz kablosuz kulaklık",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "cart": {
+          "url": "http://127.0.0.1:4173/nexora/cart",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "cart · nexora",
+            "heading": "Sepetim",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "checkout": {
+          "url": "http://127.0.0.1:4173/nexora/checkout",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "checkout · nexora",
+            "heading": "Ödeme",
+            "h1": 1,
+            "description": true
+          }
+        }
+      },
+      "checks": [
+        "navigate products/",
+        "navigate cart",
+        "cart item initial quantity 1",
+        "navigate checkout"
+      ],
+      "screens": [
+        {
+          "file": "mobile-home.jpg",
+          "url": "http://127.0.0.1:4173/nexora/",
+          "width": 390,
+          "height": 844,
+          "sha256": "ac30e502cfe54150361c261c63c3c0840fff4a9ae7f3f88fcf263c9897a387d7",
+          "referenceSha256": "a834ad7434532d0b1b0e506cda2ff7ff6aa80dd1540bbfca684a3eeffe8c32e9",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-home.jpg",
+          "url": "http://127.0.0.1:4173/nexora/",
+          "width": 1440,
+          "height": 960,
+          "sha256": "4e24464142866725ec1b401ae6d5f1c3bca5f1060ff81947595a56822687ce6e",
+          "referenceSha256": "de786abfdf73457825402b98750b18d1adcb942fc86ce3f954a47876463f3c6c",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-products.jpg",
+          "url": "http://127.0.0.1:4173/nexora/products",
+          "width": 390,
+          "height": 844,
+          "sha256": "8a731e73cfbfb8be76016be71da2354d9826ef485a85b89ad4b392064fadbd92",
+          "referenceSha256": "8a731e73cfbfb8be76016be71da2354d9826ef485a85b89ad4b392064fadbd92",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-products.jpg",
+          "url": "http://127.0.0.1:4173/nexora/products",
+          "width": 1440,
+          "height": 960,
+          "sha256": "3b6f0dc9cc90b3a1dba14da004a69de46a836e92c2240657ede6783b0b1d249a",
+          "referenceSha256": "c6a83e382378344b1083e5d6b052d9ddc41da703f6a88ba289c2ca149a8a3c0b",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-product.jpg",
+          "url": "http://127.0.0.1:4173/nexora/products/white-wireless-earbuds",
+          "width": 390,
+          "height": 844,
+          "sha256": "46eadf722f7e4f4f2743fc0ff2e4550f5390b232ec4351a110f4fcc587327790",
+          "referenceSha256": "46eadf722f7e4f4f2743fc0ff2e4550f5390b232ec4351a110f4fcc587327790",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-product.jpg",
+          "url": "http://127.0.0.1:4173/nexora/products/white-wireless-earbuds",
+          "width": 1440,
+          "height": 960,
+          "sha256": "3a1427592ce487818c1323d1a4f0e7eac5b45fd8f2aba858a96623788ca1d119",
+          "referenceSha256": "4f56a693adb1f4eebf2f59cb485f9ac5d97c5f0eaaa47d115530906087856077",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-cart.jpg",
+          "url": "http://127.0.0.1:4173/nexora/cart",
+          "width": 390,
+          "height": 844,
+          "sha256": "2338daeafce09b08b858d6bf0195d101b2ad8c8dc41024dcb73e228b99daf415",
+          "referenceSha256": "2338daeafce09b08b858d6bf0195d101b2ad8c8dc41024dcb73e228b99daf415",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-cart.jpg",
+          "url": "http://127.0.0.1:4173/nexora/cart",
+          "width": 1440,
+          "height": 960,
+          "sha256": "15ca02adf7230f35bf2aa129fadd145f9080d52a6679feddbbce8a639c557404",
+          "referenceSha256": "a7e1f2d665edaca717d19a852116247494bda933c09a423122102fb1bcdbb3b9",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-checkout.jpg",
+          "url": "http://127.0.0.1:4173/nexora/checkout",
+          "width": 390,
+          "height": 844,
+          "sha256": "566d918c850bc6c4bf299b863d4e5b8ee77723dd4d4a1909ee6d56baab5d9a48",
+          "referenceSha256": "566d918c850bc6c4bf299b863d4e5b8ee77723dd4d4a1909ee6d56baab5d9a48",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-checkout.jpg",
+          "url": "http://127.0.0.1:4173/nexora/checkout",
+          "width": 1440,
+          "height": 960,
+          "sha256": "7297c360ab1f9a2e0f853fef648184e5a18df9e06425bf1265709ce22e232b35",
+          "referenceSha256": "7297c360ab1f9a2e0f853fef648184e5a18df9e06425bf1265709ce22e232b35",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        }
+      ],
+      "errors": [],
+      "status": "PASS"
+    },
+    "axiom": {
+      "routes": {
+        "home": {
+          "url": "http://127.0.0.1:4173/axiom/",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Hassas makine parçaları · AXIOM",
+            "heading": "Hassas makine parçaları",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "products": {
+          "url": "http://127.0.0.1:4173/axiom/products",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Ürünler · AXIOM",
+            "heading": "Tüm ürünler",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "product": {
+          "url": "http://127.0.0.1:4173/axiom/products/steel-ball-bearing",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "Bilyalı rulman · AXIOM",
+            "heading": "Bilyalı rulman",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "cart": {
+          "url": "http://127.0.0.1:4173/axiom/cart",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "cart · AXIOM",
+            "heading": "Sepetim",
+            "h1": 1,
+            "description": true
+          }
+        },
+        "checkout": {
+          "url": "http://127.0.0.1:4173/axiom/checkout",
+          "widths": [
+            390,
+            1440
+          ],
+          "axe": {},
+          "meta": {
+            "title": "checkout · AXIOM",
+            "heading": "Ödeme",
+            "h1": 1,
+            "description": true
+          }
+        }
+      },
+      "checks": [
+        "navigate products/",
+        "navigate cart",
+        "cart item initial quantity 10",
+        "navigate checkout"
+      ],
+      "screens": [
+        {
+          "file": "mobile-home.jpg",
+          "url": "http://127.0.0.1:4173/axiom/",
+          "width": 390,
+          "height": 844,
+          "sha256": "fc6036ab4719af40b6b10c6af5098d413aa6ec87b9b0e51eb84e75d7706a2747",
+          "referenceSha256": "fc6036ab4719af40b6b10c6af5098d413aa6ec87b9b0e51eb84e75d7706a2747",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-home.jpg",
+          "url": "http://127.0.0.1:4173/axiom/",
+          "width": 1440,
+          "height": 960,
+          "sha256": "bdcfd36c86fa3780845944903bbd64f199a68fde4b588237d19c02f2084b8743",
+          "referenceSha256": "bdcfd36c86fa3780845944903bbd64f199a68fde4b588237d19c02f2084b8743",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-products.jpg",
+          "url": "http://127.0.0.1:4173/axiom/products",
+          "width": 390,
+          "height": 844,
+          "sha256": "e6ea1e1a41ca97d0ce0b151fe4bc2c890d4ee33c168bb13ee0ce47eef59b8ebb",
+          "referenceSha256": "e6ea1e1a41ca97d0ce0b151fe4bc2c890d4ee33c168bb13ee0ce47eef59b8ebb",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-products.jpg",
+          "url": "http://127.0.0.1:4173/axiom/products",
+          "width": 1440,
+          "height": 960,
+          "sha256": "dedd7d9660fb104dbe95dbfd8a361e9790d7f740889903e50015f518d05aba3c",
+          "referenceSha256": "dedd7d9660fb104dbe95dbfd8a361e9790d7f740889903e50015f518d05aba3c",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-product.jpg",
+          "url": "http://127.0.0.1:4173/axiom/products/steel-ball-bearing",
+          "width": 390,
+          "height": 844,
+          "sha256": "a8fc9e4ce1a97930fe2a532c8f4f7e82070950092f9744f7282038bdd2cfce72",
+          "referenceSha256": "a8fc9e4ce1a97930fe2a532c8f4f7e82070950092f9744f7282038bdd2cfce72",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-product.jpg",
+          "url": "http://127.0.0.1:4173/axiom/products/steel-ball-bearing",
+          "width": 1440,
+          "height": 960,
+          "sha256": "fea2d68175b1f4611fa408f1acb57f3ec68f2ddde7bef469441d903a48f62500",
+          "referenceSha256": "fea2d68175b1f4611fa408f1acb57f3ec68f2ddde7bef469441d903a48f62500",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-cart.jpg",
+          "url": "http://127.0.0.1:4173/axiom/cart",
+          "width": 390,
+          "height": 844,
+          "sha256": "223cb134e134e22dc2008ab021156050b0f33d4d82aa415d7c1d5573edf26206",
+          "referenceSha256": "223cb134e134e22dc2008ab021156050b0f33d4d82aa415d7c1d5573edf26206",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-cart.jpg",
+          "url": "http://127.0.0.1:4173/axiom/cart",
+          "width": 1440,
+          "height": 960,
+          "sha256": "38277ec7cb94e744f8026a0b131e61a0bf4cc830cd86a225047128b679b45fe1",
+          "referenceSha256": "aaa0a1d9efa704ed116488e3efe26d0b3b190a2298404ab1a30e5ed854e935dc",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "mobile-checkout.jpg",
+          "url": "http://127.0.0.1:4173/axiom/checkout",
+          "width": 390,
+          "height": 844,
+          "sha256": "0b6a6c1fe61239317004657fca549f4669d658185fd1963e1bcdef4de84ddbdc",
+          "referenceSha256": "0b6a6c1fe61239317004657fca549f4669d658185fd1963e1bcdef4de84ddbdc",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        },
+        {
+          "file": "desktop-checkout.jpg",
+          "url": "http://127.0.0.1:4173/axiom/checkout",
+          "width": 1440,
+          "height": 960,
+          "sha256": "b1e941fd97c7a803d7ac328dd02f2b54c5dae9b53297b9f36513ede8d483b9cd",
+          "referenceSha256": "281cc5e81b66a6962b252226854d13f59038eca38c7c18994ab459e2bc7430cc",
+          "changed": 0,
+          "ratio": 0,
+          "status": "PASS"
+        }
+      ],
+      "errors": [],
+      "status": "PASS"
+    }
+  },
+  "widths": [
+    390,
+    1440
+  ],
+  "tolerance": {
+    "channelDelta": 20,
+    "maxPixelRatio": 0.001
+  },
+  "browsers": {
+    "chrome": {
+      "version": "158.0.8127.108"
+    }
+  }
+}

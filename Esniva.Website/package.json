@@ -1,0 +1,31 @@
+{
+  "name": "esniva-website",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "node scripts/build.ts && node scripts/server.ts",
+    "build": "node scripts/build.ts",
+    "preview": "node scripts/server.ts",
+    "lint": "prettier --check src scripts tests",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/unit.ts",
+    "acceptance": "node scripts/build.ts && node tests/browser.mjs",
+    "performance": "node tests/performance.mjs",
+    "portable": "node scripts/build.ts && node scripts/portable.mjs",
+    "verify": "node tests/requests.mjs && node tests/production.mjs",
+    "visual": "node tests/visual.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.57.0",
+    "axe-core": "4.14.1",
+    "typescript": "6.0.3",
+    "@types/node": "26.6.12",
+    "chrome-launcher": "1.2.3",
+    "lighthouse": "13.8.0",
+    "prettier": "3.10.2"
+  }
+}

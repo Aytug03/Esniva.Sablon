@@ -1,0 +1,58 @@
+[
+  {
+    "route": "",
+    "width": 390,
+    "baseline": "1b03d50d4b6433b673dca519be5fcb0aec39aaf4d2be9ebe27bd596183ddb880",
+    "actual": "1d1b2943d015e7151adbd07d3126927b07b21d630c42926874e03f7f7771ee10",
+    "match": false
+  },
+  {
+    "route": "themes/aurel",
+    "width": 390,
+    "baseline": "7e98a74265de81a51376859480efdc20cc27b2419d4094f56b108a2cf1886f65",
+    "actual": "7e98a74265de81a51376859480efdc20cc27b2419d4094f56b108a2cf1886f65",
+    "match": true
+  },
+  {
+    "route": "platform",
+    "width": 390,
+    "baseline": "5e664871b4cb051f56f68608d0ce2c1db6052135d5a8eeeb635bef0f0facfbd1",
+    "actual": "5e664871b4cb051f56f68608d0ce2c1db6052135d5a8eeeb635bef0f0facfbd1",
+    "match": true
+  },
+  {
+    "route": "demo",
+    "width": 390,
+    "baseline": "fde586613a4376392b8640bf57eb9fa8471d4dea99b87b48a13cf61c25ab5d33",
+    "actual": "fde586613a4376392b8640bf57eb9fa8471d4dea99b87b48a13cf61c25ab5d33",
+    "match": true
+  },
+  {
+    "route": "",
+    "width": 1440,
+    "baseline": "9d27483e06a0d7e536a8553dc9c8a077178ddb5b48ad35cb1be460a480ebf319",
+    "actual": "19441a73182e2e9e6c32d884ab462090a8f2135e71b88cc87a289272963ebbd5",
+    "match": false
+  },
+  {
+    "route": "themes/aurel",
+    "width": 1440,
+    "baseline": "efa59454a1195aae7b2b476cebf53bb8703bda704aef7b4569a29011917edc73",
+    "actual": "fd93df2d9ef0ec0db510ac257899c87dfed0852f4e5bb46fc2f16400f170a3ec",
+    "match": false
+  },
+  {
+    "route": "platform",
+    "width": 1440,
+    "baseline": "05312d34e678016d85d131abecf160f106dbc52e9adcf672c4225968e264c5c8",
+    "actual": "b5d4f595c1276652004a36de85fb19aaf3f3d4ccd0e9363f45e8d57814d0bf97",
+    "match": false
+  },
+  {
+    "route": "demo",
+    "width": 1440,
+    "baseline": "0e2ac0c9691845b5a4d7593b604324925e9f690430aa438323c163dab839f5f2",
+    "actual": "6af21854c971e0c552208253ebfaae1bcb5a130ab6b783e67a2c2f1c0ed22adf",
+    "match": false
+  }
+]

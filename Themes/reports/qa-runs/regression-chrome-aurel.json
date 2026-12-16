@@ -1,0 +1,194 @@
+{
+  "routes": {
+    "home": {
+      "url": "http://127.0.0.1:4173/aurel/",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "Kışın çizgileri · AUREL",
+        "heading": "Kışın çizgileri",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "products": {
+      "url": "http://127.0.0.1:4173/aurel/products",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "Ürünler · AUREL",
+        "heading": "Tüm ürünler",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "product": {
+      "url": "http://127.0.0.1:4173/aurel/products/camel-trench-coat",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "Deve tüyü trençkot · AUREL",
+        "heading": "Deve tüyü trençkot",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "cart": {
+      "url": "http://127.0.0.1:4173/aurel/cart",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "cart · AUREL",
+        "heading": "Sepetim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "checkout": {
+      "url": "http://127.0.0.1:4173/aurel/checkout",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "checkout · AUREL",
+        "heading": "Ödeme",
+        "h1": 1,
+        "description": true
+      }
+    }
+  },
+  "checks": [
+    "navigate products/",
+    "navigate cart",
+    "cart item initial quantity 1",
+    "navigate checkout"
+  ],
+  "screens": [
+    {
+      "file": "mobile-home.jpg",
+      "url": "http://127.0.0.1:4173/aurel/",
+      "width": 390,
+      "height": 844,
+      "sha256": "f03aae088a84de4d1a7ee909a24ba95a2bc4a6e79efc94cdd28cc97783587f0f",
+      "referenceSha256": "f03aae088a84de4d1a7ee909a24ba95a2bc4a6e79efc94cdd28cc97783587f0f",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-home.jpg",
+      "url": "http://127.0.0.1:4173/aurel/",
+      "width": 1440,
+      "height": 960,
+      "sha256": "dd663b6e8896e545714b61604b7be02856bed5df811fccddfa2ef2c9c181c976",
+      "referenceSha256": "dd663b6e8896e545714b61604b7be02856bed5df811fccddfa2ef2c9c181c976",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-products.jpg",
+      "url": "http://127.0.0.1:4173/aurel/products",
+      "width": 390,
+      "height": 844,
+      "sha256": "0fe229e7aa60f0c1312987d3234824f8d2470931e869777763e0b2aac114a4bf",
+      "referenceSha256": "0fe229e7aa60f0c1312987d3234824f8d2470931e869777763e0b2aac114a4bf",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-products.jpg",
+      "url": "http://127.0.0.1:4173/aurel/products",
+      "width": 1440,
+      "height": 960,
+      "sha256": "73e9e263627aab7f08ae49a6ccbf808dcade57192de13149f24b0e8e017977ac",
+      "referenceSha256": "73e9e263627aab7f08ae49a6ccbf808dcade57192de13149f24b0e8e017977ac",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-product.jpg",
+      "url": "http://127.0.0.1:4173/aurel/products/camel-trench-coat",
+      "width": 390,
+      "height": 844,
+      "sha256": "5422beb876600316cef87dc76531220d385d1396d97ebc9a55b501c045108375",
+      "referenceSha256": "5422beb876600316cef87dc76531220d385d1396d97ebc9a55b501c045108375",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-product.jpg",
+      "url": "http://127.0.0.1:4173/aurel/products/camel-trench-coat",
+      "width": 1440,
+      "height": 960,
+      "sha256": "0e98ef1317af11561c7a4c3e1477860d15e8dc17f4c0b07d12e07b040018359c",
+      "referenceSha256": "0e98ef1317af11561c7a4c3e1477860d15e8dc17f4c0b07d12e07b040018359c",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-cart.jpg",
+      "url": "http://127.0.0.1:4173/aurel/cart",
+      "width": 390,
+      "height": 844,
+      "sha256": "1cf26b86a43bc0046a5648bb007a76ba630e780f13c0dc070a0a5040bc61ca5b",
+      "referenceSha256": "1cf26b86a43bc0046a5648bb007a76ba630e780f13c0dc070a0a5040bc61ca5b",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-cart.jpg",
+      "url": "http://127.0.0.1:4173/aurel/cart",
+      "width": 1440,
+      "height": 960,
+      "sha256": "a846401916bc3cc5133127cc3d47183681abdec6bf22c10b413183a0654f6073",
+      "referenceSha256": "a846401916bc3cc5133127cc3d47183681abdec6bf22c10b413183a0654f6073",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-checkout.jpg",
+      "url": "http://127.0.0.1:4173/aurel/checkout",
+      "width": 390,
+      "height": 844,
+      "sha256": "86b8d9cb8265d8962cf645881563ebd5ce3f5e8e8ac4701a7898b7ac24d6a24d",
+      "referenceSha256": "86b8d9cb8265d8962cf645881563ebd5ce3f5e8e8ac4701a7898b7ac24d6a24d",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-checkout.jpg",
+      "url": "http://127.0.0.1:4173/aurel/checkout",
+      "width": 1440,
+      "height": 960,
+      "sha256": "b0bf8003d0274c9c3070e7edc8741b4a0b373c16046bdb32080b759ea54f5fb3",
+      "referenceSha256": "b0bf8003d0274c9c3070e7edc8741b4a0b373c16046bdb32080b759ea54f5fb3",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "status": "PASS"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "lumea",
+  "name": "Luméa",
+  "version": "1.0.0-alpha.1",
+  "author": "Esniva Technologies",
+  "description": "Skin type · Ingredients · Routine sets",
+  "industry": "Beauty & skincare",
+  "compatibility": {
+    "foundation": "0.1.0",
+    "themeCode": "editorial",
+    "manifest": "provisional/1"
+  },
+  "sections": [
+    "hero",
+    "products",
+    "categories",
+    "collections",
+    "journal",
+    "newsletter",
+    "custom"
+  ],
+  "templates": [
+    "home",
+    "products",
+    "category",
+    "collection",
+    "product",
+    "search",
+    "cart",
+    "checkout",
+    "order-confirmation",
+    "login",
+    "register",
+    "forgot-password",
+    "account",
+    "orders",
+    "order",
+    "addresses",
+    "wishlist",
+    "about",
+    "contact",
+    "faq",
+    "blog",
+    "article",
+    "privacy",
+    "terms",
+    "shipping",
+    "404",
+    "empty",
+    "maintenance"
+  ],
+  "locales": ["tr-TR", "en-US"],
+  "previews": ["desktop-home.jpg", "mobile-home.jpg"],
+  "dependencies": [
+    "react",
+    "react-dom",
+    "lucide-react",
+    "@fontsource-variable/playfair-display",
+    "@fontsource-variable/dm-sans"
+  ],
+  "license": "Private • Esniva Technologies / demo media review required",
+  "defaults": {
+    "themeCode": "editorial",
+    "primaryColor": "#742338",
+    "backgroundColor": "#fffcfa",
+    "textColor": "#541d2b",
+    "font": "serif"
+  }
+}

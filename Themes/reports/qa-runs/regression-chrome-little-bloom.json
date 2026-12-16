@@ -1,0 +1,194 @@
+{
+  "routes": {
+    "home": {
+      "url": "http://127.0.0.1:4173/little-bloom/",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "Oyun zamanı! · little bloom",
+        "heading": "Oyun zamanı!",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "products": {
+      "url": "http://127.0.0.1:4173/little-bloom/products",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "Ürünler · little bloom",
+        "heading": "Tüm ürünler",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "product": {
+      "url": "http://127.0.0.1:4173/little-bloom/products/plush-rabbit",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "Pelüş tavşan · little bloom",
+        "heading": "Pelüş tavşan",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "cart": {
+      "url": "http://127.0.0.1:4173/little-bloom/cart",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "cart · little bloom",
+        "heading": "Sepetim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "checkout": {
+      "url": "http://127.0.0.1:4173/little-bloom/checkout",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "checkout · little bloom",
+        "heading": "Ödeme",
+        "h1": 1,
+        "description": true
+      }
+    }
+  },
+  "checks": [
+    "navigate products/",
+    "navigate cart",
+    "cart item initial quantity 1",
+    "navigate checkout"
+  ],
+  "screens": [
+    {
+      "file": "mobile-home.jpg",
+      "url": "http://127.0.0.1:4173/little-bloom/",
+      "width": 390,
+      "height": 844,
+      "sha256": "f932b8d1a7f985db7fca3fd58525d1017b87bca3b08928dbac589d41e4e273d6",
+      "referenceSha256": "f932b8d1a7f985db7fca3fd58525d1017b87bca3b08928dbac589d41e4e273d6",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-home.jpg",
+      "url": "http://127.0.0.1:4173/little-bloom/",
+      "width": 1440,
+      "height": 960,
+      "sha256": "2f9aaf5c5d733a748ef1678873352de4066ea86407b3e2287f89361c81e29edd",
+      "referenceSha256": "0a70d936bcc4aa6053304cdd4069235c96b2516ba96306631dd182a757273fe9",
+      "changed": 206,
+      "ratio": 0.0001490162037037037,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-products.jpg",
+      "url": "http://127.0.0.1:4173/little-bloom/products",
+      "width": 390,
+      "height": 844,
+      "sha256": "96973c9f27288b7af70c4fd254e1a2e18db376070d1221aafe1787904895eb22",
+      "referenceSha256": "96973c9f27288b7af70c4fd254e1a2e18db376070d1221aafe1787904895eb22",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-products.jpg",
+      "url": "http://127.0.0.1:4173/little-bloom/products",
+      "width": 1440,
+      "height": 960,
+      "sha256": "1f5d691eaeb35669c4e29199dc9f2006a1ca02f594447730b3a7c2e764383f41",
+      "referenceSha256": "1f5d691eaeb35669c4e29199dc9f2006a1ca02f594447730b3a7c2e764383f41",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-product.jpg",
+      "url": "http://127.0.0.1:4173/little-bloom/products/plush-rabbit",
+      "width": 390,
+      "height": 844,
+      "sha256": "a1a1f5f05d58aa27db7aa0738cfffa2724d1b579ba45a31fd8060ea4ec20a0ac",
+      "referenceSha256": "99f0cb76d29803a9e772d09346151e46751bc409fb4e97d2049c659864f6756e",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-product.jpg",
+      "url": "http://127.0.0.1:4173/little-bloom/products/plush-rabbit",
+      "width": 1440,
+      "height": 960,
+      "sha256": "120063ab5c298df6edf19b65cd0850574d6f7a35493afe00e67533aa8fb2bf53",
+      "referenceSha256": "a70677564c63be7f87712a92e633018efa808af8630f6b64c67f00703eb92839",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-cart.jpg",
+      "url": "http://127.0.0.1:4173/little-bloom/cart",
+      "width": 390,
+      "height": 844,
+      "sha256": "93257a5f4aefebbd648daec3f46886fe36119deb4fe68d64c4e6d12c2ac5f45c",
+      "referenceSha256": "93257a5f4aefebbd648daec3f46886fe36119deb4fe68d64c4e6d12c2ac5f45c",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-cart.jpg",
+      "url": "http://127.0.0.1:4173/little-bloom/cart",
+      "width": 1440,
+      "height": 960,
+      "sha256": "2424cc321b9999bc311d263129b4752564323681e4709925cd948784282adc22",
+      "referenceSha256": "2424cc321b9999bc311d263129b4752564323681e4709925cd948784282adc22",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-checkout.jpg",
+      "url": "http://127.0.0.1:4173/little-bloom/checkout",
+      "width": 390,
+      "height": 844,
+      "sha256": "26b2d5694717b6f6b38150a6e02e8b9e37cdff591eac5594519e619089c8fab7",
+      "referenceSha256": "26b2d5694717b6f6b38150a6e02e8b9e37cdff591eac5594519e619089c8fab7",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-checkout.jpg",
+      "url": "http://127.0.0.1:4173/little-bloom/checkout",
+      "width": 1440,
+      "height": 960,
+      "sha256": "782701313d77472c46ed2c4a4127952ce850a213b2dd0fe79d646556e60f385b",
+      "referenceSha256": "84630fced02537598ab029f2a9c625d723b2889cc13f734b19447be14d819ca5",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "status": "PASS"
+}

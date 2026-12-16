@@ -1,0 +1,912 @@
+{
+  "routes": {
+    "404": {
+      "url": "http://127.0.0.1:4173/nexora/404",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "404 · nexora",
+        "heading": "404 · Sayfa bulunamadı",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "home": {
+      "url": "http://127.0.0.1:4173/nexora/",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "mobile": {
+          "passedRules": 26,
+          "review": [],
+          "violations": []
+        },
+        "desktop": {
+          "passedRules": 26,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Yeni sezon fırsatları · nexora",
+        "heading": "Yeni sezon fırsatları",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "products": {
+      "url": "http://127.0.0.1:4173/nexora/products",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "mobile": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        },
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Ürünler · nexora",
+        "heading": "Tüm ürünler",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "product": {
+      "url": "http://127.0.0.1:4173/nexora/products/white-wireless-earbuds",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "mobile": {
+          "passedRules": 30,
+          "review": [],
+          "violations": []
+        },
+        "desktop": {
+          "passedRules": 31,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Beyaz kablosuz kulaklık · nexora",
+        "heading": "Beyaz kablosuz kulaklık",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "cart": {
+      "url": "http://127.0.0.1:4173/nexora/cart",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "mobile": {
+          "passedRules": 29,
+          "review": [],
+          "violations": []
+        },
+        "desktop": {
+          "passedRules": 30,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "cart · nexora",
+        "heading": "Sepetim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "checkout": {
+      "url": "http://127.0.0.1:4173/nexora/checkout",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "mobile": {
+          "passedRules": 31,
+          "review": [],
+          "violations": []
+        },
+        "desktop": {
+          "passedRules": 31,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "checkout · nexora",
+        "heading": "Ödeme",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "categories/0": {
+      "url": "http://127.0.0.1:4173/nexora/categories/0",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Elektronik · nexora",
+        "heading": "Elektronik",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "collections/0": {
+      "url": "http://127.0.0.1:4173/nexora/collections/0",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Haftanın seçkisi · nexora",
+        "heading": "Haftanın seçkisi",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "products?search=a": {
+      "url": "http://127.0.0.1:4173/nexora/products?search=a",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Ürünler · nexora",
+        "heading": "Arama · a",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "order-confirmation": {
+      "url": "http://127.0.0.1:4173/nexora/order-confirmation",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 30,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "order-confirmation · nexora",
+        "heading": "Sipariş onayı",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "login": {
+      "url": "http://127.0.0.1:4173/nexora/login",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "login · nexora",
+        "heading": "Giriş yap",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "register": {
+      "url": "http://127.0.0.1:4173/nexora/register",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "register · nexora",
+        "heading": "Hesap oluştur",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "forgot-password": {
+      "url": "http://127.0.0.1:4173/nexora/forgot-password",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 27,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "forgot-password · nexora",
+        "heading": "Şifremi unuttum",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "account": {
+      "url": "http://127.0.0.1:4173/nexora/account",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "account · nexora",
+        "heading": "Hesabım",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "orders": {
+      "url": "http://127.0.0.1:4173/nexora/orders",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 28,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "orders · nexora",
+        "heading": "Siparişlerim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "orders/123": {
+      "url": "http://127.0.0.1:4173/nexora/orders/123",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 30,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "orders · nexora",
+        "heading": "Sipariş detayı",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "addresses": {
+      "url": "http://127.0.0.1:4173/nexora/addresses",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "addresses · nexora",
+        "heading": "Adreslerim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "wishlist": {
+      "url": "http://127.0.0.1:4173/nexora/wishlist",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "wishlist · nexora",
+        "heading": "Favorileriniz boş",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "about": {
+      "url": "http://127.0.0.1:4173/nexora/about",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 26,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "about · nexora",
+        "heading": "Hakkımızda",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "contact": {
+      "url": "http://127.0.0.1:4173/nexora/contact",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 26,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "contact · nexora",
+        "heading": "İletişim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "faq": {
+      "url": "http://127.0.0.1:4173/nexora/faq",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 26,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "faq · nexora",
+        "heading": "Sık sorulan sorular",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "blog": {
+      "url": "http://127.0.0.1:4173/nexora/blog",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 26,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "blog · nexora",
+        "heading": "Yazılar",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "blog/0": {
+      "url": "http://127.0.0.1:4173/nexora/blog/0",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 26,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "Masa üstünde yer açmak · nexora",
+        "heading": "Masa üstünde yer açmak",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "privacy": {
+      "url": "http://127.0.0.1:4173/nexora/privacy",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "privacy · nexora",
+        "heading": "Gizlilik politikası",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "terms": {
+      "url": "http://127.0.0.1:4173/nexora/terms",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "terms · nexora",
+        "heading": "Kullanım koşulları",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "shipping": {
+      "url": "http://127.0.0.1:4173/nexora/shipping",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "shipping · nexora",
+        "heading": "Teslimat ve iade",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "empty": {
+      "url": "http://127.0.0.1:4173/nexora/empty",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "empty · nexora",
+        "heading": "Burada henüz ürün yok",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "maintenance": {
+      "url": "http://127.0.0.1:4173/nexora/maintenance",
+      "widths": [
+        320,
+        375,
+        390,
+        430,
+        768,
+        1024,
+        1280,
+        1920,
+        2560,
+        1440
+      ],
+      "axe": {
+        "desktop": {
+          "passedRules": 25,
+          "review": [],
+          "violations": []
+        }
+      },
+      "meta": {
+        "title": "maintenance · nexora",
+        "heading": "Kısa bir ara",
+        "h1": 1,
+        "description": true
+      }
+    }
+  },
+  "checks": [
+    "320px drawer and Escape",
+    "navigate products/",
+    "navigate cart",
+    "cart item initial quantity 1",
+    "cart quantities 1/2/1",
+    "navigate checkout",
+    "navigate order-confirmation",
+    "demo order submitted",
+    "pagination",
+    "mobile filter",
+    "navigate wishlist",
+    "wishlist",
+    "language and currency controls"
+  ],
+  "screens": [
+    {
+      "file": "mobile-home.jpg",
+      "url": "http://127.0.0.1:4173/nexora/",
+      "width": 390,
+      "height": 844,
+      "sha256": "a834ad7434532d0b1b0e506cda2ff7ff6aa80dd1540bbfca684a3eeffe8c32e9",
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-home.jpg",
+      "url": "http://127.0.0.1:4173/nexora/",
+      "width": 1440,
+      "height": 960,
+      "sha256": "de786abfdf73457825402b98750b18d1adcb942fc86ce3f954a47876463f3c6c",
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-products.jpg",
+      "url": "http://127.0.0.1:4173/nexora/products",
+      "width": 390,
+      "height": 844,
+      "sha256": "8a731e73cfbfb8be76016be71da2354d9826ef485a85b89ad4b392064fadbd92",
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-products.jpg",
+      "url": "http://127.0.0.1:4173/nexora/products",
+      "width": 1440,
+      "height": 960,
+      "sha256": "c6a83e382378344b1083e5d6b052d9ddc41da703f6a88ba289c2ca149a8a3c0b",
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-product.jpg",
+      "url": "http://127.0.0.1:4173/nexora/products/white-wireless-earbuds",
+      "width": 390,
+      "height": 844,
+      "sha256": "46eadf722f7e4f4f2743fc0ff2e4550f5390b232ec4351a110f4fcc587327790",
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-product.jpg",
+      "url": "http://127.0.0.1:4173/nexora/products/white-wireless-earbuds",
+      "width": 1440,
+      "height": 960,
+      "sha256": "4f56a693adb1f4eebf2f59cb485f9ac5d97c5f0eaaa47d115530906087856077",
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-cart.jpg",
+      "url": "http://127.0.0.1:4173/nexora/cart",
+      "width": 390,
+      "height": 844,
+      "sha256": "2338daeafce09b08b858d6bf0195d101b2ad8c8dc41024dcb73e228b99daf415",
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-cart.jpg",
+      "url": "http://127.0.0.1:4173/nexora/cart",
+      "width": 1440,
+      "height": 960,
+      "sha256": "a7e1f2d665edaca717d19a852116247494bda933c09a423122102fb1bcdbb3b9",
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-checkout.jpg",
+      "url": "http://127.0.0.1:4173/nexora/checkout",
+      "width": 390,
+      "height": 844,
+      "sha256": "566d918c850bc6c4bf299b863d4e5b8ee77723dd4d4a1909ee6d56baab5d9a48",
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-checkout.jpg",
+      "url": "http://127.0.0.1:4173/nexora/checkout",
+      "width": 1440,
+      "height": 960,
+      "sha256": "7297c360ab1f9a2e0f853fef648184e5a18df9e06425bf1265709ce22e232b35",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "status": "PASS"
+}

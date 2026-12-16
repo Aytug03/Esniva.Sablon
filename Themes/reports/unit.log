@@ -1,0 +1,51 @@
+npm notice run esniva-collection@1.0.0-alpha.1 test
+npm notice run tsx --test tests/*.test.tsx
+✔ registry is bijective (2.544ms)
+✔ aurel | localized catalog and media (90.8365ms)
+✔ aurel | settings validation and tenant contrast (1.3017ms)
+✔ aurel | server components, customization, isolation and SEO (53.696ms)
+✔ aurel | installed platform policy and composition (11.846ms)
+✔ voltex | localized catalog and media (66.7622ms)
+✔ voltex | settings validation and tenant contrast (0.4921ms)
+✔ voltex | server components, customization, isolation and SEO (28.1792ms)
+✔ voltex | installed platform policy and composition (2.0482ms)
+✔ forma | localized catalog and media (61.5789ms)
+✔ forma | settings validation and tenant contrast (0.4926ms)
+✔ forma | server components, customization, isolation and SEO (20.7248ms)
+✔ forma | installed platform policy and composition (1.5383ms)
+✔ lumea | localized catalog and media (80.9898ms)
+✔ lumea | settings validation and tenant contrast (0.8816ms)
+✔ lumea | server components, customization, isolation and SEO (25.7672ms)
+✔ lumea | installed platform policy and composition (1.6239ms)
+✔ verdant | localized catalog and media (86.0993ms)
+✔ verdant | settings validation and tenant contrast (0.6042ms)
+✔ verdant | server components, customization, isolation and SEO (28.1119ms)
+✔ verdant | installed platform policy and composition (1.8609ms)
+✔ velora | localized catalog and media (62.2114ms)
+✔ velora | settings validation and tenant contrast (0.3433ms)
+✔ velora | server components, customization, isolation and SEO (13.569ms)
+✔ velora | installed platform policy and composition (1.0213ms)
+✔ stride | localized catalog and media (71.6098ms)
+✔ stride | settings validation and tenant contrast (0.4966ms)
+✔ stride | server components, customization, isolation and SEO (20.5154ms)
+✔ stride | installed platform policy and composition (1.6107ms)
+✔ little-bloom | localized catalog and media (81.4759ms)
+✔ little-bloom | settings validation and tenant contrast (0.3672ms)
+✔ little-bloom | server components, customization, isolation and SEO (18.019ms)
+✔ little-bloom | installed platform policy and composition (1.5462ms)
+✔ nexora | localized catalog and media (76.2724ms)
+✔ nexora | settings validation and tenant contrast (0.3578ms)
+✔ nexora | server components, customization, isolation and SEO (18.1668ms)
+✔ nexora | installed platform policy and composition (1.0861ms)
+✔ axiom | localized catalog and media (62.5479ms)
+✔ axiom | settings validation and tenant contrast (0.3517ms)
+✔ axiom | server components, customization, isolation and SEO (15.1338ms)
+✔ axiom | installed platform policy and composition (1.0421ms)
+ℹ tests 41
+ℹ suites 0
+ℹ pass 41
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4804.1112

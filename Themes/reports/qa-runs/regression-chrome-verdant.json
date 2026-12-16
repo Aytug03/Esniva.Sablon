@@ -1,0 +1,194 @@
+{
+  "routes": {
+    "home": {
+      "url": "http://127.0.0.1:4173/verdant/",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "Tarladan sofrana · Verdant",
+        "heading": "Tarladan sofrana",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "products": {
+      "url": "http://127.0.0.1:4173/verdant/products",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "Ürünler · Verdant",
+        "heading": "Tüm ürünler",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "product": {
+      "url": "http://127.0.0.1:4173/verdant/products/vine-tomatoes",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "Salkım domates · Verdant",
+        "heading": "Salkım domates",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "cart": {
+      "url": "http://127.0.0.1:4173/verdant/cart",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "cart · Verdant",
+        "heading": "Sepetim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "checkout": {
+      "url": "http://127.0.0.1:4173/verdant/checkout",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "checkout · Verdant",
+        "heading": "Ödeme",
+        "h1": 1,
+        "description": true
+      }
+    }
+  },
+  "checks": [
+    "navigate products/",
+    "navigate cart",
+    "cart item initial quantity 1",
+    "navigate checkout"
+  ],
+  "screens": [
+    {
+      "file": "mobile-home.jpg",
+      "url": "http://127.0.0.1:4173/verdant/",
+      "width": 390,
+      "height": 844,
+      "sha256": "6b1caa058076895824f30e0881e79c2f608c449c0e46c8ae2ffb036d863b0124",
+      "referenceSha256": "6b1caa058076895824f30e0881e79c2f608c449c0e46c8ae2ffb036d863b0124",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-home.jpg",
+      "url": "http://127.0.0.1:4173/verdant/",
+      "width": 1440,
+      "height": 960,
+      "sha256": "b34b3688c7e3715044360abf99e9289894ae083ac60e5f497c57651aaa06a8ac",
+      "referenceSha256": "b34b3688c7e3715044360abf99e9289894ae083ac60e5f497c57651aaa06a8ac",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-products.jpg",
+      "url": "http://127.0.0.1:4173/verdant/products",
+      "width": 390,
+      "height": 844,
+      "sha256": "ed62a250f2573e122142c88470754bbb9276b02d16ef1a2ddc43783d14ea65ff",
+      "referenceSha256": "ed62a250f2573e122142c88470754bbb9276b02d16ef1a2ddc43783d14ea65ff",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-products.jpg",
+      "url": "http://127.0.0.1:4173/verdant/products",
+      "width": 1440,
+      "height": 960,
+      "sha256": "ac74afef708f25f6f3ce2f4fc193e33c2eca5920b6c74a6166c8b5dd4d17d0e3",
+      "referenceSha256": "ac74afef708f25f6f3ce2f4fc193e33c2eca5920b6c74a6166c8b5dd4d17d0e3",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-product.jpg",
+      "url": "http://127.0.0.1:4173/verdant/products/vine-tomatoes",
+      "width": 390,
+      "height": 844,
+      "sha256": "40b87ca93a0d0febf7477c53f2b8517455742e3d70920d694de605544cd9c20a",
+      "referenceSha256": "30ac98652353217e8fa8d26f42146d5d83b87e596216c783299aa3dfdb85c704",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-product.jpg",
+      "url": "http://127.0.0.1:4173/verdant/products/vine-tomatoes",
+      "width": 1440,
+      "height": 960,
+      "sha256": "f391c31c5d59d4ac46336ca970d0ad4767106e23fa493d6b8e2bd04cb6cb67d7",
+      "referenceSha256": "cbe441e0d1633d902fae55cfa3b255840d34cbbf1c11b2a28b4b1793060346d7",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-cart.jpg",
+      "url": "http://127.0.0.1:4173/verdant/cart",
+      "width": 390,
+      "height": 844,
+      "sha256": "06bd74d453cb96f31ff791c2bb3604328f42e85a07a55ab0a9bd472f86c26f72",
+      "referenceSha256": "e0bcdc0fc9e205408eadf16e521164cd4773cf42bc871fbd8634698f9d05de7e",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-cart.jpg",
+      "url": "http://127.0.0.1:4173/verdant/cart",
+      "width": 1440,
+      "height": 960,
+      "sha256": "f710eb0ef50b5365040a5a4a228bf23906b84a3d506244f4494cc908779f3c55",
+      "referenceSha256": "649bc12f539e1f404dadb13dfad0856f633ac514f09d7be871b5cde2728c5ad4",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-checkout.jpg",
+      "url": "http://127.0.0.1:4173/verdant/checkout",
+      "width": 390,
+      "height": 844,
+      "sha256": "3e6e79771cb62c26ac5ee2a5e5b0356b3649bac9f98dd2a38e8ba574a9916434",
+      "referenceSha256": "3e6e79771cb62c26ac5ee2a5e5b0356b3649bac9f98dd2a38e8ba574a9916434",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-checkout.jpg",
+      "url": "http://127.0.0.1:4173/verdant/checkout",
+      "width": 1440,
+      "height": 960,
+      "sha256": "da56a191af7b76bc0db528f443dcee246dcf6b5d3be5eabcf40dced51a3862f3",
+      "referenceSha256": "399adc55039366fc3b1e0cf1cefdbd58415d7aae8da784d7f46b16b3bc54d0b1",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "status": "PASS"
+}

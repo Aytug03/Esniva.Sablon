@@ -1,0 +1,3591 @@
+{
+  "run": "compat",
+  "date": "2026-12-13T20:26:21.936Z",
+  "base": "http://127.0.0.1:4173",
+  "status": "REVALIDATION_REQUIRED",
+  "themes": {
+    "aurel": {
+      "browsers": {
+        "chrome": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/aurel/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Kışın çizgileri · AUREL",
+                "heading": "Kışın çizgileri",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/aurel/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · AUREL",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/aurel/products/camel-trench-coat",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Deve tüyü trençkot · AUREL",
+                "heading": "Deve tüyü trençkot",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/aurel/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · AUREL",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/aurel/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · AUREL",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "msedge": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/aurel/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Kışın çizgileri · AUREL",
+                "heading": "Kışın çizgileri",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/aurel/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · AUREL",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/aurel/products/camel-trench-coat",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Deve tüyü trençkot · AUREL",
+                "heading": "Deve tüyü trençkot",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/aurel/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · AUREL",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/aurel/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · AUREL",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "firefox": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/aurel/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Kışın çizgileri · AUREL",
+                "heading": "Kışın çizgileri",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/aurel/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · AUREL",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/aurel/products/camel-trench-coat",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Deve tüyü trençkot · AUREL",
+                "heading": "Deve tüyü trençkot",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/aurel/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · AUREL",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/aurel/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · AUREL",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "webkit": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/aurel/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Kışın çizgileri · AUREL",
+                "heading": "Kışın çizgileri",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/aurel/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · AUREL",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/aurel/products/camel-trench-coat",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Deve tüyü trençkot · AUREL",
+                "heading": "Deve tüyü trençkot",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/aurel/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · AUREL",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/aurel/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · AUREL",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "safari": {
+          "status": "NOT_RUN"
+        }
+      },
+      "status": "REVALIDATION_REQUIRED"
+    },
+    "voltex": {
+      "browsers": {
+        "chrome": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/voltex/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Sessizliğin gücü · Voltex",
+                "heading": "Sessizliğin gücü",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/voltex/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · Voltex",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/voltex/products/pulse-x1-over-ear-headphones",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Pulse X1 kulak üstü · Voltex",
+                "heading": "Pulse X1 kulak üstü",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/voltex/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · Voltex",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/voltex/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · Voltex",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "msedge": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/voltex/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Sessizliğin gücü · Voltex",
+                "heading": "Sessizliğin gücü",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/voltex/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · Voltex",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/voltex/products/pulse-x1-over-ear-headphones",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Pulse X1 kulak üstü · Voltex",
+                "heading": "Pulse X1 kulak üstü",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/voltex/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · Voltex",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/voltex/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · Voltex",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "firefox": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/voltex/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Sessizliğin gücü · Voltex",
+                "heading": "Sessizliğin gücü",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/voltex/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · Voltex",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/voltex/products/pulse-x1-over-ear-headphones",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Pulse X1 kulak üstü · Voltex",
+                "heading": "Pulse X1 kulak üstü",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/voltex/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · Voltex",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/voltex/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · Voltex",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "webkit": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/voltex/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Sessizliğin gücü · Voltex",
+                "heading": "Sessizliğin gücü",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/voltex/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · Voltex",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/voltex/products/pulse-x1-over-ear-headphones",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Pulse X1 kulak üstü · Voltex",
+                "heading": "Pulse X1 kulak üstü",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/voltex/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · Voltex",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/voltex/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · Voltex",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "safari": {
+          "status": "NOT_RUN"
+        }
+      },
+      "status": "REVALIDATION_REQUIRED"
+    },
+    "forma": {
+      "browsers": {
+        "chrome": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/forma/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Evin sakin hâli · forma",
+                "heading": "Evin sakin hâli",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/forma/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · forma",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/forma/products/walnut-lounge-chair",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ceviz dinlenme koltuğu · forma",
+                "heading": "Ceviz dinlenme koltuğu",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/forma/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · forma",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/forma/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · forma",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "msedge": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/forma/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Evin sakin hâli · forma",
+                "heading": "Evin sakin hâli",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/forma/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · forma",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/forma/products/walnut-lounge-chair",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ceviz dinlenme koltuğu · forma",
+                "heading": "Ceviz dinlenme koltuğu",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/forma/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · forma",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/forma/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · forma",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "firefox": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/forma/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Evin sakin hâli · forma",
+                "heading": "Evin sakin hâli",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/forma/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · forma",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/forma/products/walnut-lounge-chair",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ceviz dinlenme koltuğu · forma",
+                "heading": "Ceviz dinlenme koltuğu",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/forma/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · forma",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/forma/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · forma",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "webkit": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/forma/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Evin sakin hâli · forma",
+                "heading": "Evin sakin hâli",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/forma/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · forma",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/forma/products/walnut-lounge-chair",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ceviz dinlenme koltuğu · forma",
+                "heading": "Ceviz dinlenme koltuğu",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/forma/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · forma",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/forma/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · forma",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "safari": {
+          "status": "NOT_RUN"
+        }
+      },
+      "status": "REVALIDATION_REQUIRED"
+    },
+    "lumea": {
+      "browsers": {
+        "chrome": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/lumea/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Işıltı ritüeli · Luméa",
+                "heading": "Işıltı ritüeli",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/lumea/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · Luméa",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/lumea/products/rose-water-serum",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Gül suyu serumu · Luméa",
+                "heading": "Gül suyu serumu",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/lumea/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · Luméa",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/lumea/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · Luméa",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "msedge": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/lumea/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Işıltı ritüeli · Luméa",
+                "heading": "Işıltı ritüeli",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/lumea/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · Luméa",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/lumea/products/rose-water-serum",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Gül suyu serumu · Luméa",
+                "heading": "Gül suyu serumu",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/lumea/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · Luméa",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/lumea/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · Luméa",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "firefox": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/lumea/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Işıltı ritüeli · Luméa",
+                "heading": "Işıltı ritüeli",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/lumea/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · Luméa",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/lumea/products/rose-water-serum",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Gül suyu serumu · Luméa",
+                "heading": "Gül suyu serumu",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/lumea/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · Luméa",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/lumea/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · Luméa",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "webkit": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/lumea/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Işıltı ritüeli · Luméa",
+                "heading": "Işıltı ritüeli",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/lumea/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · Luméa",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/lumea/products/rose-water-serum",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Gül suyu serumu · Luméa",
+                "heading": "Gül suyu serumu",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/lumea/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · Luméa",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/lumea/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · Luméa",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "safari": {
+          "status": "NOT_RUN"
+        }
+      },
+      "status": "REVALIDATION_REQUIRED"
+    },
+    "verdant": {
+      "browsers": {
+        "chrome": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/verdant/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Tarladan sofrana · Verdant",
+                "heading": "Tarladan sofrana",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/verdant/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · Verdant",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/verdant/products/vine-tomatoes",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Salkım domates · Verdant",
+                "heading": "Salkım domates",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/verdant/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · Verdant",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/verdant/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · Verdant",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "msedge": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/verdant/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Tarladan sofrana · Verdant",
+                "heading": "Tarladan sofrana",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/verdant/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · Verdant",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/verdant/products/vine-tomatoes",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Salkım domates · Verdant",
+                "heading": "Salkım domates",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/verdant/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · Verdant",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/verdant/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · Verdant",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "firefox": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/verdant/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Tarladan sofrana · Verdant",
+                "heading": "Tarladan sofrana",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/verdant/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · Verdant",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/verdant/products/vine-tomatoes",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Salkım domates · Verdant",
+                "heading": "Salkım domates",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/verdant/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · Verdant",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/verdant/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · Verdant",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "webkit": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/verdant/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Tarladan sofrana · Verdant",
+                "heading": "Tarladan sofrana",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/verdant/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · Verdant",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/verdant/products/vine-tomatoes",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Salkım domates · Verdant",
+                "heading": "Salkım domates",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/verdant/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · Verdant",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/verdant/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · Verdant",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "safari": {
+          "status": "NOT_RUN"
+        }
+      },
+      "status": "REVALIDATION_REQUIRED"
+    },
+    "velora": {
+      "browsers": {
+        "chrome": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/velora/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Işığın izi · VELORA",
+                "heading": "Işığın izi",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/velora/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · VELORA",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/velora/products/solitaire-gold-ring",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Altın tektaş · VELORA",
+                "heading": "Altın tektaş",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/velora/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · VELORA",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/velora/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · VELORA",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "msedge": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/velora/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Işığın izi · VELORA",
+                "heading": "Işığın izi",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/velora/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · VELORA",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/velora/products/solitaire-gold-ring",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Altın tektaş · VELORA",
+                "heading": "Altın tektaş",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/velora/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · VELORA",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/velora/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · VELORA",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "firefox": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/velora/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Işığın izi · VELORA",
+                "heading": "Işığın izi",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/velora/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · VELORA",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/velora/products/solitaire-gold-ring",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Altın tektaş · VELORA",
+                "heading": "Altın tektaş",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/velora/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · VELORA",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/velora/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · VELORA",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "webkit": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/velora/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Işığın izi · VELORA",
+                "heading": "Işığın izi",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/velora/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · VELORA",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/velora/products/solitaire-gold-ring",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Altın tektaş · VELORA",
+                "heading": "Altın tektaş",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/velora/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · VELORA",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/velora/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · VELORA",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "safari": {
+          "status": "NOT_RUN"
+        }
+      },
+      "status": "REVALIDATION_REQUIRED"
+    },
+    "stride": {
+      "browsers": {
+        "chrome": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/stride/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "RİTMİNİ BUL · STRIDE",
+                "heading": "RİTMİNİ\nBUL",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/stride/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · STRIDE",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/stride/products/lime-running-shoe",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Limon yeşili koşu ayakkabısı · STRIDE",
+                "heading": "Limon yeşili koşu ayakkabısı",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/stride/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · STRIDE",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/stride/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · STRIDE",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "msedge": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/stride/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "RİTMİNİ BUL · STRIDE",
+                "heading": "RİTMİNİ\nBUL",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/stride/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · STRIDE",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/stride/products/lime-running-shoe",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Limon yeşili koşu ayakkabısı · STRIDE",
+                "heading": "Limon yeşili koşu ayakkabısı",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/stride/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · STRIDE",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/stride/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · STRIDE",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "firefox": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/stride/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "RİTMİNİ BUL · STRIDE",
+                "heading": "RİTMİNİ\nBUL",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/stride/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · STRIDE",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/stride/products/lime-running-shoe",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Limon yeşili koşu ayakkabısı · STRIDE",
+                "heading": "Limon yeşili koşu ayakkabısı",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/stride/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · STRIDE",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/stride/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · STRIDE",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "webkit": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/stride/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "RİTMİNİ BUL · STRIDE",
+                "heading": "RİTMİNİ\nBUL",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/stride/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · STRIDE",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/stride/products/lime-running-shoe",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Limon yeşili koşu ayakkabısı · STRIDE",
+                "heading": "Limon yeşili koşu ayakkabısı",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/stride/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · STRIDE",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/stride/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · STRIDE",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "safari": {
+          "status": "NOT_RUN"
+        }
+      },
+      "status": "REVALIDATION_REQUIRED",
+      "retested": "2026-12-13T20:32:40.252Z"
+    },
+    "little-bloom": {
+      "browsers": {
+        "chrome": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/little-bloom/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Oyun zamanı! · little bloom",
+                "heading": "Oyun zamanı!",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/little-bloom/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · little bloom",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/little-bloom/products/plush-rabbit",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Pelüş tavşan · little bloom",
+                "heading": "Pelüş tavşan",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/little-bloom/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · little bloom",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/little-bloom/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · little bloom",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "msedge": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/little-bloom/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Oyun zamanı! · little bloom",
+                "heading": "Oyun zamanı!",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/little-bloom/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · little bloom",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/little-bloom/products/plush-rabbit",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Pelüş tavşan · little bloom",
+                "heading": "Pelüş tavşan",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/little-bloom/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · little bloom",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/little-bloom/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · little bloom",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "firefox": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/little-bloom/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Oyun zamanı! · little bloom",
+                "heading": "Oyun zamanı!",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/little-bloom/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · little bloom",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/little-bloom/products/plush-rabbit",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Pelüş tavşan · little bloom",
+                "heading": "Pelüş tavşan",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/little-bloom/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · little bloom",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/little-bloom/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · little bloom",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "webkit": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/little-bloom/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Oyun zamanı! · little bloom",
+                "heading": "Oyun zamanı!",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/little-bloom/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · little bloom",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/little-bloom/products/plush-rabbit",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Pelüş tavşan · little bloom",
+                "heading": "Pelüş tavşan",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/little-bloom/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · little bloom",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/little-bloom/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · little bloom",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "safari": {
+          "status": "NOT_RUN"
+        }
+      },
+      "status": "REVALIDATION_REQUIRED"
+    },
+    "nexora": {
+      "browsers": {
+        "chrome": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/nexora/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Yeni sezon fırsatları · nexora",
+                "heading": "Yeni sezon fırsatları",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/nexora/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · nexora",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/nexora/products/white-wireless-earbuds",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Beyaz kablosuz kulaklık · nexora",
+                "heading": "Beyaz kablosuz kulaklık",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/nexora/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · nexora",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/nexora/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · nexora",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "msedge": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/nexora/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Yeni sezon fırsatları · nexora",
+                "heading": "Yeni sezon fırsatları",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/nexora/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · nexora",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/nexora/products/white-wireless-earbuds",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Beyaz kablosuz kulaklık · nexora",
+                "heading": "Beyaz kablosuz kulaklık",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/nexora/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · nexora",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/nexora/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · nexora",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "firefox": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/nexora/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Yeni sezon fırsatları · nexora",
+                "heading": "Yeni sezon fırsatları",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/nexora/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · nexora",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/nexora/products/white-wireless-earbuds",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Beyaz kablosuz kulaklık · nexora",
+                "heading": "Beyaz kablosuz kulaklık",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/nexora/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · nexora",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/nexora/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · nexora",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "webkit": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/nexora/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Yeni sezon fırsatları · nexora",
+                "heading": "Yeni sezon fırsatları",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/nexora/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · nexora",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/nexora/products/white-wireless-earbuds",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Beyaz kablosuz kulaklık · nexora",
+                "heading": "Beyaz kablosuz kulaklık",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/nexora/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · nexora",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/nexora/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · nexora",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 1",
+            "cart quantities 1/2/1",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "safari": {
+          "status": "NOT_RUN"
+        }
+      },
+      "status": "REVALIDATION_REQUIRED"
+    },
+    "axiom": {
+      "browsers": {
+        "chrome": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/axiom/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Hassas makine parçaları · AXIOM",
+                "heading": "Hassas makine parçaları",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/axiom/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · AXIOM",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/axiom/products/steel-ball-bearing",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Bilyalı rulman · AXIOM",
+                "heading": "Bilyalı rulman",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/axiom/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · AXIOM",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/axiom/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · AXIOM",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 10",
+            "cart quantities 10/11/10",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "msedge": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/axiom/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Hassas makine parçaları · AXIOM",
+                "heading": "Hassas makine parçaları",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/axiom/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · AXIOM",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/axiom/products/steel-ball-bearing",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Bilyalı rulman · AXIOM",
+                "heading": "Bilyalı rulman",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/axiom/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · AXIOM",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/axiom/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · AXIOM",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 10",
+            "cart quantities 10/11/10",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "firefox": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/axiom/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Hassas makine parçaları · AXIOM",
+                "heading": "Hassas makine parçaları",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/axiom/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · AXIOM",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/axiom/products/steel-ball-bearing",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Bilyalı rulman · AXIOM",
+                "heading": "Bilyalı rulman",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/axiom/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · AXIOM",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/axiom/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · AXIOM",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 10",
+            "cart quantities 10/11/10",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "webkit": {
+          "routes": {
+            "home": {
+              "url": "http://127.0.0.1:4173/axiom/",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Hassas makine parçaları · AXIOM",
+                "heading": "Hassas makine parçaları",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "products": {
+              "url": "http://127.0.0.1:4173/axiom/products",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Ürünler · AXIOM",
+                "heading": "Tüm ürünler",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "product": {
+              "url": "http://127.0.0.1:4173/axiom/products/steel-ball-bearing",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "Bilyalı rulman · AXIOM",
+                "heading": "Bilyalı rulman",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "cart": {
+              "url": "http://127.0.0.1:4173/axiom/cart",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "cart · AXIOM",
+                "heading": "Sepetim",
+                "h1": 1,
+                "description": true
+              }
+            },
+            "checkout": {
+              "url": "http://127.0.0.1:4173/axiom/checkout",
+              "widths": [
+                390,
+                1440
+              ],
+              "axe": {},
+              "meta": {
+                "title": "checkout · AXIOM",
+                "heading": "Ödeme",
+                "h1": 1,
+                "description": true
+              }
+            }
+          },
+          "checks": [
+            "320px drawer and Escape",
+            "navigate products/",
+            "navigate cart",
+            "cart item initial quantity 10",
+            "cart quantities 10/11/10",
+            "navigate checkout",
+            "navigate order-confirmation",
+            "demo order submitted"
+          ],
+          "screens": [],
+          "errors": [],
+          "status": "PASS"
+        },
+        "safari": {
+          "status": "NOT_RUN"
+        }
+      },
+      "status": "REVALIDATION_REQUIRED"
+    }
+  },
+  "widths": [
+    390,
+    1440
+  ],
+  "browsers": {
+    "chrome": {
+      "version": "158.0.8127.108"
+    },
+    "msedge": {
+      "version": "160.0.4443.13"
+    },
+    "firefox": {
+      "version": "144.0.2"
+    },
+    "webkit": {
+      "version": "26.0"
+    },
+    "safari": {
+      "status": "NOT_RUN",
+      "reason": "Apple Safari unavailable. Playwright WebKit is a separate target."
+    }
+  }
+}

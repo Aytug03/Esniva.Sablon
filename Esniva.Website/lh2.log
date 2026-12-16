@@ -1,0 +1,25 @@
+http://127.0.0.1:4394
+{
+  desktop: {
+    scores: {
+      performance: 100,
+      accessibility: 100,
+      'best-practices': 100,
+      seo: 69
+    },
+    lcp: 485.03550000000007,
+    cls: 0.0008843970171905553,
+    error: undefined
+  },
+  mobile: {
+    scores: {
+      performance: 100,
+      accessibility: 100,
+      'best-practices': 100,
+      seo: 69
+    },
+    lcp: 1660.0868999999998,
+    cls: 0.001540638917683619,
+    error: undefined
+  }
+}

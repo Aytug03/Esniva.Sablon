@@ -1,0 +1,194 @@
+{
+  "routes": {
+    "home": {
+      "url": "http://127.0.0.1:4173/nexora/",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "Yeni sezon fırsatları · nexora",
+        "heading": "Yeni sezon fırsatları",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "products": {
+      "url": "http://127.0.0.1:4173/nexora/products",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "Ürünler · nexora",
+        "heading": "Tüm ürünler",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "product": {
+      "url": "http://127.0.0.1:4173/nexora/products/white-wireless-earbuds",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "Beyaz kablosuz kulaklık · nexora",
+        "heading": "Beyaz kablosuz kulaklık",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "cart": {
+      "url": "http://127.0.0.1:4173/nexora/cart",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "cart · nexora",
+        "heading": "Sepetim",
+        "h1": 1,
+        "description": true
+      }
+    },
+    "checkout": {
+      "url": "http://127.0.0.1:4173/nexora/checkout",
+      "widths": [
+        390,
+        1440
+      ],
+      "axe": {},
+      "meta": {
+        "title": "checkout · nexora",
+        "heading": "Ödeme",
+        "h1": 1,
+        "description": true
+      }
+    }
+  },
+  "checks": [
+    "navigate products/",
+    "navigate cart",
+    "cart item initial quantity 1",
+    "navigate checkout"
+  ],
+  "screens": [
+    {
+      "file": "mobile-home.jpg",
+      "url": "http://127.0.0.1:4173/nexora/",
+      "width": 390,
+      "height": 844,
+      "sha256": "ac30e502cfe54150361c261c63c3c0840fff4a9ae7f3f88fcf263c9897a387d7",
+      "referenceSha256": "a834ad7434532d0b1b0e506cda2ff7ff6aa80dd1540bbfca684a3eeffe8c32e9",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-home.jpg",
+      "url": "http://127.0.0.1:4173/nexora/",
+      "width": 1440,
+      "height": 960,
+      "sha256": "4e24464142866725ec1b401ae6d5f1c3bca5f1060ff81947595a56822687ce6e",
+      "referenceSha256": "de786abfdf73457825402b98750b18d1adcb942fc86ce3f954a47876463f3c6c",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-products.jpg",
+      "url": "http://127.0.0.1:4173/nexora/products",
+      "width": 390,
+      "height": 844,
+      "sha256": "8a731e73cfbfb8be76016be71da2354d9826ef485a85b89ad4b392064fadbd92",
+      "referenceSha256": "8a731e73cfbfb8be76016be71da2354d9826ef485a85b89ad4b392064fadbd92",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-products.jpg",
+      "url": "http://127.0.0.1:4173/nexora/products",
+      "width": 1440,
+      "height": 960,
+      "sha256": "3b6f0dc9cc90b3a1dba14da004a69de46a836e92c2240657ede6783b0b1d249a",
+      "referenceSha256": "c6a83e382378344b1083e5d6b052d9ddc41da703f6a88ba289c2ca149a8a3c0b",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-product.jpg",
+      "url": "http://127.0.0.1:4173/nexora/products/white-wireless-earbuds",
+      "width": 390,
+      "height": 844,
+      "sha256": "46eadf722f7e4f4f2743fc0ff2e4550f5390b232ec4351a110f4fcc587327790",
+      "referenceSha256": "46eadf722f7e4f4f2743fc0ff2e4550f5390b232ec4351a110f4fcc587327790",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-product.jpg",
+      "url": "http://127.0.0.1:4173/nexora/products/white-wireless-earbuds",
+      "width": 1440,
+      "height": 960,
+      "sha256": "3a1427592ce487818c1323d1a4f0e7eac5b45fd8f2aba858a96623788ca1d119",
+      "referenceSha256": "4f56a693adb1f4eebf2f59cb485f9ac5d97c5f0eaaa47d115530906087856077",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-cart.jpg",
+      "url": "http://127.0.0.1:4173/nexora/cart",
+      "width": 390,
+      "height": 844,
+      "sha256": "2338daeafce09b08b858d6bf0195d101b2ad8c8dc41024dcb73e228b99daf415",
+      "referenceSha256": "2338daeafce09b08b858d6bf0195d101b2ad8c8dc41024dcb73e228b99daf415",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-cart.jpg",
+      "url": "http://127.0.0.1:4173/nexora/cart",
+      "width": 1440,
+      "height": 960,
+      "sha256": "15ca02adf7230f35bf2aa129fadd145f9080d52a6679feddbbce8a639c557404",
+      "referenceSha256": "a7e1f2d665edaca717d19a852116247494bda933c09a423122102fb1bcdbb3b9",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "mobile-checkout.jpg",
+      "url": "http://127.0.0.1:4173/nexora/checkout",
+      "width": 390,
+      "height": 844,
+      "sha256": "566d918c850bc6c4bf299b863d4e5b8ee77723dd4d4a1909ee6d56baab5d9a48",
+      "referenceSha256": "566d918c850bc6c4bf299b863d4e5b8ee77723dd4d4a1909ee6d56baab5d9a48",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    },
+    {
+      "file": "desktop-checkout.jpg",
+      "url": "http://127.0.0.1:4173/nexora/checkout",
+      "width": 1440,
+      "height": 960,
+      "sha256": "7297c360ab1f9a2e0f853fef648184e5a18df9e06425bf1265709ce22e232b35",
+      "referenceSha256": "7297c360ab1f9a2e0f853fef648184e5a18df9e06425bf1265709ce22e232b35",
+      "changed": 0,
+      "ratio": 0,
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "status": "PASS"
+}

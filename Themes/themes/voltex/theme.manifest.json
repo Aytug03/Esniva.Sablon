@@ -1,0 +1,69 @@
+{
+  "id": "voltex",
+  "name": "Voltex",
+  "version": "1.0.0-alpha.1",
+  "author": "Esniva Technologies",
+  "description": "Comparison · Specifications · Brand filters",
+  "industry": "Electronics",
+  "compatibility": {
+    "foundation": "0.1.0",
+    "themeCode": "electronics",
+    "manifest": "provisional/1"
+  },
+  "sections": [
+    "hero",
+    "categories",
+    "products",
+    "collections",
+    "journal",
+    "newsletter",
+    "custom"
+  ],
+  "templates": [
+    "home",
+    "products",
+    "category",
+    "collection",
+    "product",
+    "search",
+    "cart",
+    "checkout",
+    "order-confirmation",
+    "login",
+    "register",
+    "forgot-password",
+    "account",
+    "orders",
+    "order",
+    "addresses",
+    "wishlist",
+    "about",
+    "contact",
+    "faq",
+    "blog",
+    "article",
+    "privacy",
+    "terms",
+    "shipping",
+    "404",
+    "empty",
+    "maintenance"
+  ],
+  "locales": ["tr-TR", "en-US"],
+  "previews": ["desktop-home.jpg", "mobile-home.jpg"],
+  "dependencies": [
+    "react",
+    "react-dom",
+    "lucide-react",
+    "@fontsource-variable/space-grotesk",
+    "@fontsource-variable/manrope"
+  ],
+  "license": "Private • Esniva Technologies / demo media review required",
+  "defaults": {
+    "themeCode": "electronics",
+    "primaryColor": "#1247ef",
+    "backgroundColor": "#ffffff",
+    "textColor": "#11141c",
+    "font": "sans-serif"
+  }
+}
